@@ -54,6 +54,10 @@ Są w `questions.json` – dopisuj własne w tym samym formacie (`k` to kategori
 ```json
 {"k": "Geografia", "q": "Treść pytania?", "a": ["niebieska", "pomarańczowa", "zielona", "żółta"], "c": 2}
 ```
+Kategorie (226 pytań): Geografia, Historia, Nauka, Przyroda, Sport, Kultura i sztuka, Kuchnia, Gry i technologie, Różności, Film, Piosenki, Znani ludzie, Polska, Kosmos, Ciało człowieka, Bajki i baśnie, Język polski, Wynalazki, Mitologia, Święta i tradycje, Marki. Nową kategorię tworzy się po prostu wpisując nową nazwę w `k`.
+
+Kolejność odpowiedzi serwer losuje w każdej grze (poza odpowiedziami liczbowymi, które zostają rosnąco), więc w pliku poprawna może stać na dowolnym miejscu.
+
 Jedna gra zużywa 16 pytań w rundach 1–4 i do 20 w finale; pokój pamięta użyte pytania, więc kolejne gry ich nie powtarzają, dopóki starczy bazy.
 
 ## Struktura

@@ -113,11 +113,18 @@ function publicState(room) {
 function broadcast(room) { room.lastActive = Date.now(); io.to(room.code).emit('state', publicState(room)); }
 
 /* ---------- przebieg gry ---------- */
+// Losowa kolejność odpowiedzi, żeby poprawna nie stała zawsze na tym samym kolorze.
+// Odpowiedzi liczbowe (lata, ilości) zostają w kolejności rosnącej.
+function mixAnswers(q) {
+  if (q.a.every(x => /^[\d\s.,]+(°C| km| mln)?$/.test(x))) return q;
+  const a = shuffle(q.a);
+  return { ...q, a, c: a.indexOf(q.a[q.c]) };
+}
 function startGame(room) {
   clearT(room);
   let pool = QUESTIONS.map((q, i) => i).filter(i => !room.used.has(i));
   if (pool.length < TOTAL_Q) { room.used.clear(); pool = QUESTIONS.map((q, i) => i); }
-  room.qs = shuffle(pool).slice(0, TOTAL_Q).map(i => { room.used.add(i); return QUESTIONS[i]; });
+  room.qs = shuffle(pool).slice(0, TOTAL_Q).map(i => { room.used.add(i); return mixAnswers(QUESTIONS[i]); });
   room.i = 0; room.finalists = []; room.winner = null; room.fans = []; room.ranking = [];
   for (const p of room.players.values()) { p.score = 0; p.step = 0; p.fpick = null; }
   nextQ(room);
