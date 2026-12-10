@@ -17,19 +17,23 @@ const STEAL = 300;
 const LADDER = 10;            // tyle szczebli trzeba pokonać w finale
 const FINAL_START = [2, 1, 0]; // przewaga za miejsce po rundach
 const ROUNDS = [
-  { type: 'fast', name: 'Szybkie palce', count: 4, time: 15,
+  // diff: trudność kolejnych pytań rundy (1 łatwe, 2 średnie, 3 trudne) – rośnie z każdą rundą.
+  { type: 'fast', name: 'Szybkie palce', count: 4, time: 15, diff: [1, 1, 1, 2],
     desc: 'Pytanie dla wszystkich. Liczy się dobra odpowiedź i czas – im szybciej, tym więcej punktów.' },
-  { type: 'buzz', name: 'Kto pierwszy, ten lepszy', count: 4, time: 20,
+  { type: 'buzz', name: 'Kto pierwszy, ten lepszy', count: 4, time: 20, diff: [1, 2, 2, 2],
     desc: 'Wciśnij czerwony buzzer i odpowiedz. Dobrze: +500, źle: −250 i szansę ma następny.' },
-  { type: 'bet', name: 'Zakłady', count: 4, time: 15,
+  { type: 'bet', name: 'Zakłady', count: 4, time: 15, diff: [2, 2, 3, 3],
     desc: 'Najpierw widzisz tylko kategorię. Postaw 100, 250, 500 albo 1000 punktów. Dobrze – wygrywasz stawkę, źle – ją tracisz.' },
-  { type: 'thief', name: 'Złodziej', count: 4, time: 20,
+  { type: 'thief', name: 'Złodziej', count: 4, time: 20, diff: [2, 3, 2, 3],
     desc: `Kto pierwszy dobrze odpowie, kradnie ${STEAL} punktów wybranemu graczowi. Masz jedną szansę na pytanie.` },
   { type: 'final', name: 'Wielki finał', count: 20, time: 15,
+    diff: Array.from({ length: 20 }, (_, i) => (i < 2 || i % 3 === 0 ? 2 : 3)),
     desc: `Trójka najlepszych wspina się na szczyt. Najszybsza dobra odpowiedź: 2 szczeble w górę, dobra: 1, zła: 1 w dół. Kto pierwszy dotrze na ${LADDER}. szczebel, wygrywa!` }
 ];
 const ROUND_STARTS = ROUNDS.reduce((a, r, k) => (a.push(k ? a[k - 1] + ROUNDS[k - 1].count : 0), a), []);
 const TOTAL_Q = ROUNDS.reduce((s, r) => s + r.count, 0);
+const PLAN = ROUNDS.flatMap(r => r.diff);
+const level = q => q.d || 2;
 const roundIdx = i => { let r = 0; ROUND_STARTS.forEach((s, k) => { if (i >= s) r = k; }); return r; };
 
 const app = express();
@@ -94,7 +98,8 @@ function publicState(room) {
     round: r ? { type: r.type, name: r.name, desc: r.desc, time: r.time, no: ROUNDS.indexOf(r) + 1 } : null, label,
     endAt: room.endAt || 0, holdEnd: room.holdEnd || 0,
     category: q && r && r.type === 'bet' ? q.k : null,
-    question: showQ ? { q: q.q, a: q.a, c: rev ? q.c : null, k: q.k } : null,
+    diff: q && r ? level(q) : null,
+    question: showQ ? { q: q.q, a: q.a, c: rev ? q.c : null, k: q.k, d: level(q) } : null,
     players: list(room).map(p => ({
       id: p.id, name: p.name, color: p.color, char: p.char, score: p.score, connected: p.connected,
       step: p.step, fpick: ph === 'end' ? p.fpick : null, picked: !!p.fpick,
@@ -114,17 +119,37 @@ function broadcast(room) { room.lastActive = Date.now(); io.to(room.code).emit('
 
 /* ---------- przebieg gry ---------- */
 // Losowa kolejność odpowiedzi, żeby poprawna nie stała zawsze na tym samym kolorze.
-// Odpowiedzi liczbowe (lata, ilości) zostają w kolejności rosnącej.
+// Odpowiedzi liczbowe z tą samą jednostką (lata, ilości, „3,05 m”) zostają w kolejności rosnącej.
+const NUM = /^(\d[\d\s.,]*?)\s*(\D.*)?$/;
 function mixAnswers(q) {
-  if (q.a.every(x => /^[\d\s.,]+(°C| km| mln)?$/.test(x))) return q;
+  const m = q.a.map(x => NUM.exec(x.trim()));
+  if (m.every(Boolean) && new Set(m.map(x => (x[2] || '').trim())).size === 1) return q;
   const a = shuffle(q.a);
   return { ...q, a, c: a.indexOf(q.a[q.c]) };
 }
+// Pytania na całą grę według planu trudności. Pytania nie powtarzają się w pokoju,
+// dopóki starczy ich na danym poziomie; kategorie nie powtarzają się w sąsiednich pytaniach.
+function pickQuestions(room) {
+  const ids = d => QUESTIONS.map((q, i) => i).filter(i => level(QUESTIONS[i]) === d);
+  const pools = [1, 2, 3].map(d => {
+    let p = ids(d).filter(i => !room.used.has(i));
+    if (p.length < PLAN.filter(x => x === d).length) { ids(d).forEach(i => room.used.delete(i)); p = ids(d); }
+    return shuffle(p);
+  });
+  const recent = [];
+  return PLAN.map(d => {
+    const order = d === 1 ? [1, 2, 3] : d === 2 ? [2, 3, 1] : [3, 2, 1];
+    const pool = pools[order.find(x => pools[x - 1].length) - 1];
+    const at = Math.max(0, pool.findIndex(i => !recent.includes(QUESTIONS[i].k)));
+    const [i] = pool.splice(at, 1);
+    recent.push(QUESTIONS[i].k); if (recent.length > 3) recent.shift();
+    room.used.add(i);
+    return mixAnswers(QUESTIONS[i]);
+  });
+}
 function startGame(room) {
   clearT(room);
-  let pool = QUESTIONS.map((q, i) => i).filter(i => !room.used.has(i));
-  if (pool.length < TOTAL_Q) { room.used.clear(); pool = QUESTIONS.map((q, i) => i); }
-  room.qs = shuffle(pool).slice(0, TOTAL_Q).map(i => { room.used.add(i); return mixAnswers(QUESTIONS[i]); });
+  room.qs = pickQuestions(room);
   room.i = 0; room.finalists = []; room.winner = null; room.fans = []; room.ranking = [];
   for (const p of room.players.values()) { p.score = 0; p.step = 0; p.fpick = null; }
   nextQ(room);

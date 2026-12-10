@@ -127,7 +127,7 @@ function render() {
     st = won ? 'Wygrałeś! Jesteś mistrzem!' : fan ? `Wygrał ${name(S.winner)} – dobrze typowałeś!` : `Wygrał ${name(S.winner)}. Zajmujesz ${S.ranking.indexOf(pid) + 1}. miejsce.`;
   } else if (ph === 'bet') {
     if (me.bet) st = 'Stawka przyjęta – za chwilę pytanie';
-    else { colOn = true; st = `Kategoria: ${S.category}. Ile stawiasz?`; }
+    else { colOn = true; st = `Kategoria: ${S.category}${S.diff ? ` (${['', 'łatwe', 'średnie', 'trudne'][S.diff]} pytanie)` : ''}. Ile stawiasz?`; }
     labels = S.bets.map(String);
   } else if (ph === 'finalists') {
     if (finalist) st = 'Jesteś w finale! Przygotuj się…';

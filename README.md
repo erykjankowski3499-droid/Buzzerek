@@ -50,15 +50,17 @@ Otwórz `http://localhost:3000/tv` na laptopie. Kod QR sam pokaże adres w sieci
 
 ## Pytania
 
-Są w `questions.json` – dopisuj własne w tym samym formacie (`k` to kategoria pokazywana w rundzie Zakłady, `c` to numer poprawnej odpowiedzi od 0):
+Są w `questions.json` – dopisuj własne w tym samym formacie (`k` to kategoria pokazywana w rundzie Zakłady, `d` to trudność: 1 łatwe, 2 średnie, 3 trudne, `c` to numer poprawnej odpowiedzi od 0):
 ```json
-{"k": "Geografia", "q": "Treść pytania?", "a": ["niebieska", "pomarańczowa", "zielona", "żółta"], "c": 2}
+{"k": "Geografia", "d": 2, "q": "Treść pytania?", "a": ["niebieska", "pomarańczowa", "zielona", "żółta"], "c": 2}
 ```
-Kategorie (341 pytań): Geografia, Historia, Nauka, Przyroda, Sport, Kultura i sztuka, Kuchnia, Gry i technologie, Różności, Film, Piosenki, Znani ludzie, Polska, Kosmos, Ciało człowieka, Bajki i baśnie, Język polski, Wynalazki, Mitologia, Święta i tradycje, Marki, Rozrywka, Świat, Zdrowie, Popkultura. Nową kategorię tworzy się po prostu wpisując nową nazwę w `k`.
+Kategorie (1127 pytań: 379 łatwych, 480 średnich, 268 trudnych): Geografia, Historia, Nauka, Przyroda, Sport, Kultura i sztuka, Kuchnia, Gry i technologie, Różności, Film, Piosenki, Znani ludzie, Polska, Kosmos, Ciało człowieka, Bajki i baśnie, Język polski, Wynalazki, Mitologia, Święta i tradycje, Marki, Rozrywka, Świat, Zdrowie, Popkultura. Nową kategorię tworzy się po prostu wpisując nową nazwę w `k`.
 
 Kolejność odpowiedzi serwer losuje w każdej grze (poza odpowiedziami liczbowymi, które zostają rosnąco), więc w pliku poprawna może stać na dowolnym miejscu.
 
-Jedna gra zużywa 16 pytań w rundach 1–4 i do 20 w finale; pokój pamięta użyte pytania, więc kolejne gry ich nie powtarzają, dopóki starczy bazy.
+Trudność rośnie z rundami: Szybkie palce to głównie łatwe pytania, Kto pierwszy – średnie, Zakłady i Złodziej – średnie i trudne, finał – przeważnie trudne. Ustawia to pole `diff` każdej rundy w `server.js`. Trudność widać na TV (gwiazdki obok kategorii), a w Zakładach także na telefonie przed postawieniem stawki. Pytanie bez `d` liczy się jako średnie.
+
+Jedna gra zużywa 16 pytań w rundach 1–4 i do 20 w finale; pokój pamięta użyte pytania, więc kolejne gry ich nie powtarzają, dopóki starczy pytań danego poziomu. Kategorie nie powtarzają się w sąsiednich pytaniach.
 
 ## Struktura
 

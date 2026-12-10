@@ -125,9 +125,12 @@ function lobby() {
 function intro() {
   return `<div class="introbox"><div class="mut">Runda ${S.round.no} z 5</div><h2>${esc(S.round.name)}</h2><p>${esc(S.round.desc)}</p></div>`;
 }
+const LEVELS = ['', 'Łatwe', 'Średnie', 'Trudne'];
+const stars = d => (d ? `<span class="lvl l${d}" title="${LEVELS[d]}">${'★'.repeat(d)}${'☆'.repeat(3 - d)}</span>` : '');
 function bet() {
   return `${top(esc(S.label))}${timer()}
     <div class="betbox"><div class="mut">Kategoria</div><h2>${esc(S.category || '')}</h2>
+    ${S.diff ? `<div class="lvlbig">${stars(S.diff)} ${LEVELS[S.diff]} pytanie</div>` : ''}
     <p>Obstawcie na telefonach: ${S.bets.map((b, k) => `<span class="chip ${COL[k]}">${b}</span>`).join(' ')}</p></div>`;
 }
 function banner() {
@@ -145,7 +148,7 @@ function question() {
   const q = S.question; if (!q) return '';
   const rev = S.phase === 'reveal' || S.phase === 'steal';
   const cat = q.k ? `<span class="cat">${esc(q.k)}</span>` : '';
-  return `${top(`${cat}${esc(S.label)}${S.phase === 'q' ? ' · <span id="sec">–</span> s' : ''}`)}${timer()}
+  return `${top(`${stars(q.d)}${cat}${esc(S.label)}${S.phase === 'q' ? ' · <span id="sec">–</span> s' : ''}`)}${timer()}
     <h2 class="q">${esc(q.q)}</h2>
     <ol class="ans">${q.a.map((t, k) => {
       const who = rev ? S.players.filter(p => p.ans === k).map(av).join('') : '';
