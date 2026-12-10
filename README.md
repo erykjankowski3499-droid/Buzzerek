@@ -54,7 +54,7 @@ Są w `questions.json` – dopisuj własne w tym samym formacie (`k` to kategori
 ```json
 {"k": "Geografia", "q": "Treść pytania?", "a": ["niebieska", "pomarańczowa", "zielona", "żółta"], "c": 2}
 ```
-Kategorie (266 pytań): Geografia, Historia, Nauka, Przyroda, Sport, Kultura i sztuka, Kuchnia, Gry i technologie, Różności, Film, Piosenki, Znani ludzie, Polska, Kosmos, Ciało człowieka, Bajki i baśnie, Język polski, Wynalazki, Mitologia, Święta i tradycje, Marki. Nową kategorię tworzy się po prostu wpisując nową nazwę w `k`.
+Kategorie (313 pytań): Geografia, Historia, Nauka, Przyroda, Sport, Kultura i sztuka, Kuchnia, Gry i technologie, Różności, Film, Piosenki, Znani ludzie, Polska, Kosmos, Ciało człowieka, Bajki i baśnie, Język polski, Wynalazki, Mitologia, Święta i tradycje, Marki, Rozrywka, Świat, Zdrowie. Nową kategorię tworzy się po prostu wpisując nową nazwę w `k`.
 
 Kolejność odpowiedzi serwer losuje w każdej grze (poza odpowiedziami liczbowymi, które zostają rosnąco), więc w pliku poprawna może stać na dowolnym miejscu.
 
