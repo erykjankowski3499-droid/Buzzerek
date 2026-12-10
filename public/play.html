@@ -26,21 +26,28 @@
   <section id="ctl" hidden style="width:100%;display:flex;flex-direction:column;align-items:center">
     <div class="me">
       <span class="who2"><span class="av" id="myav"></span><span id="myname"></span></span>
-      <span><span class="lives big" id="mylives" style="display:inline-flex;vertical-align:middle;margin-right:10px"></span><span class="sc" id="myscore">0</span></span>
+      <span class="sc" id="myscore">0</span>
     </div>
     <div class="status" id="status" aria-live="polite"></div>
-    <div class="pad">
+    <div class="charpick" id="charpick" hidden>
+      <button class="arrow" id="cprev" aria-label="Poprzednia postać">◀</button>
+      <div class="cp"><span class="cpe" id="cpe"></span><span><b id="cpn"></b><small id="cpt"></small></span></div>
+      <button class="arrow" id="cnext" aria-label="Następna postać">▶</button>
+    </div>
+    <div class="victims" id="victims" hidden></div>
+    <div class="pad" id="pad">
       <button class="red" id="red" aria-label="Czerwony buzzer" disabled></button>
-      <button class="cb blue" data-k="0" aria-label="Niebieski" disabled></button>
-      <button class="cb orange" data-k="1" aria-label="Pomarańczowy" disabled></button>
-      <button class="cb green" data-k="2" aria-label="Zielony" disabled></button>
-      <button class="cb yellow" data-k="3" aria-label="Żółty" disabled></button>
+      <button class="cb blue" data-k="0" aria-label="Niebieski" disabled><span></span></button>
+      <button class="cb orange" data-k="1" aria-label="Pomarańczowy" disabled><span></span></button>
+      <button class="cb green" data-k="2" aria-label="Zielony" disabled><span></span></button>
+      <button class="cb yellow" data-k="3" aria-label="Żółty" disabled><span></span></button>
     </div>
     <div class="vip" id="vip" hidden><button class="btn" id="start">Zaczynamy!</button></div>
     <button class="btn ghost" id="leave" style="margin-top:14px" hidden>Wyjdź z pokoju</button>
   </section>
 </main>
 <script src="/socket.io/socket.io.js"></script>
+<script src="/chars.js"></script>
 <script src="/play.js"></script>
 </body>
 </html>

@@ -7,17 +7,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three/three.module.js" } }</script>
 </head>
-<body>
-<div class="tvwrap">
-  <div class="tv" id="screen"><p class="mut">Łączenie z serwerem…</p></div>
-  <div class="foot">
-    <button class="btn ghost" id="sound">Włącz dźwięk</button>
-    <button class="btn ghost" id="fs">Pełny ekran</button>
-  </div>
+<body class="tvbody">
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="labels"></div>
+<main id="hud"><p class="mut">Łączenie z serwerem…</p></main>
+<div class="foot">
+  <button class="btn ghost sm" id="sound">Włącz dźwięk</button>
+  <button class="btn ghost sm" id="fs">Pełny ekran</button>
 </div>
-<div class="intro" id="intro" hidden><div><h2 id="ititle"></h2><p id="idesc"></p></div></div>
 <script src="/socket.io/socket.io.js"></script>
-<script src="/tv.js"></script>
+<script src="/chars.js"></script>
+<script type="module" src="/tv.js"></script>
 </body>
 </html>

@@ -3,7 +3,15 @@
 Teleturniej w stylu Buzz z PS2: telewizor pokazuje pytania, a telefony są kontrolerami (czerwony buzzer + 4 kolory).
 Gracze dołączają kodem pokoju albo skanując kod QR z ekranu.
 
-Rundy: **Szybkie palce** → **Kto pierwszy, ten lepszy** → **Bitwa na torty**. Od 1 do 8 graczy.
+Od 1 do 10 graczy. Każdy gra jedną z 10 postaci 3D, które stoją przy pulpitach w studiu na ekranie TV (postać wybiera się strzałkami na telefonie w poczekalni).
+
+## Rundy
+
+1. **Szybkie palce** – pytanie dla wszystkich, 4 odpowiedzi. Liczy się poprawność i czas: 200–1000 pkt.
+2. **Kto pierwszy, ten lepszy** – czerwony buzzer. Dobrze: +500, źle: −250 i szansę ma następny.
+3. **Zakłady** – najpierw tylko kategoria; każdy stawia 100/250/500/1000 pkt. Dobrze – wygrywasz stawkę, źle – ją tracisz.
+4. **Złodziej** – kto pierwszy dobrze odpowie, kradnie 300 pkt wybranemu graczowi (jedna próba na pytanie).
+5. **Wielki finał** – trójka z największą liczbą punktów wspina się po drabinie (start: 2, 1 i 0 szczebel). Najszybsza dobra odpowiedź: +2, dobra: +1, zła: −1. Kto pierwszy dotrze na 10. szczebel, wygrywa. Pozostali typują na telefonach zwycięzcę – trafni dostają tytuł najlepszego kibica.
 
 ## Wdrożenie na Railway
 
@@ -42,17 +50,21 @@ Otwórz `http://localhost:3000/tv` na laptopie. Kod QR sam pokaże adres w sieci
 
 ## Pytania
 
-Są w `questions.json` – dopisuj własne w tym samym formacie (`c` to numer poprawnej odpowiedzi od 0):
+Są w `questions.json` – dopisuj własne w tym samym formacie (`k` to kategoria pokazywana w rundzie Zakłady, `c` to numer poprawnej odpowiedzi od 0):
 ```json
-{"q": "Treść pytania?", "a": ["niebieska", "pomarańczowa", "zielona", "żółta"], "c": 2}
+{"k": "Geografia", "q": "Treść pytania?", "a": ["niebieska", "pomarańczowa", "zielona", "żółta"], "c": 2}
 ```
-Jedna gra zużywa 18 pytań; pokój pamięta użyte pytania, więc kolejne gry ich nie powtarzają, dopóki starczy bazy.
+Jedna gra zużywa 16 pytań w rundach 1–4 i do 20 w finale; pokój pamięta użyte pytania, więc kolejne gry ich nie powtarzają, dopóki starczy bazy.
 
 ## Struktura
 
 - `server.js` – serwer (Express + Socket.IO): pokoje, zasady rund, punktacja, liczniki czasu.
-- `public/tv.*` – ekran telewizora.
+- `public/tv.*` – ekran telewizora (interfejs nad sceną).
+- `public/stage.js` – scena 3D (three.js): studio, pulpity, postacie i ich animacje, drabiny finału, podium.
+- `public/chars.js` – lista 10 postaci (wspólna dla TV i telefonu).
 - `public/play.*` – kontroler na telefon.
 - `public/style.css` – wspólny wygląd.
+
+Ekran TV potrzebuje przeglądarki z WebGL (każda współczesna przeglądarka; na starszych Smart TV lepiej podłączyć laptop). Bez WebGL gra działa dalej, tylko zamiast sceny 3D pokazuje kafelki graczy.
 
 Stan gier jest w pamięci serwera – restart lub nowe wdrożenie kończy trwające gry.

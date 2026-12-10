@@ -9,24 +9,35 @@ const { Server } = require('socket.io');
 const QUESTIONS = require('./questions.json');
 
 const PORT = process.env.PORT || 3000;
-const MAX_PLAYERS = 8;
-const COLORS = ['#ffd12a', '#ff7eb0', '#6fd3ff', '#b6f36a', '#ff9f43', '#c49bff', '#4de3c1', '#ff6b6b'];
+const MAX_PLAYERS = 10;
+const CHAR_COUNT = 10;
+const COLORS = ['#ffd12a', '#ff7eb0', '#6fd3ff', '#b6f36a', '#ff9f43', '#c49bff', '#4de3c1', '#ff6b6b', '#f5f5f5', '#5b8cff'];
+const BETS = [100, 250, 500, 1000];
+const STEAL = 300;
+const LADDER = 10;            // tyle szczebli trzeba pokonać w finale
+const FINAL_START = [2, 1, 0]; // przewaga za miejsce po rundach
 const ROUNDS = [
   { type: 'fast', name: 'Szybkie palce', count: 4, time: 15,
-    desc: 'Wszyscy odpowiadają naraz. Im szybciej dobrze odpowiesz, tym więcej punktów.' },
+    desc: 'Pytanie dla wszystkich. Liczy się dobra odpowiedź i czas – im szybciej, tym więcej punktów.' },
   { type: 'buzz', name: 'Kto pierwszy, ten lepszy', count: 4, time: 20,
-    desc: 'Wciśnij czerwony buzzer i odpowiedz. Dobrze: +500, źle: −250.' },
-  { type: 'pie', name: 'Bitwa na torty', count: 10, time: 15,
-    desc: 'Kto pierwszy dobrze odpowie, rzuca tortem. Wciśnij czerwony, gdy celownik jest nad ofiarą. Dwa trafienia i odpadasz. Ostatni na placu boju: +1000.' }
+    desc: 'Wciśnij czerwony buzzer i odpowiedz. Dobrze: +500, źle: −250 i szansę ma następny.' },
+  { type: 'bet', name: 'Zakłady', count: 4, time: 15,
+    desc: 'Najpierw widzisz tylko kategorię. Postaw 100, 250, 500 albo 1000 punktów. Dobrze – wygrywasz stawkę, źle – ją tracisz.' },
+  { type: 'thief', name: 'Złodziej', count: 4, time: 20,
+    desc: `Kto pierwszy dobrze odpowie, kradnie ${STEAL} punktów wybranemu graczowi. Masz jedną szansę na pytanie.` },
+  { type: 'final', name: 'Wielki finał', count: 20, time: 15,
+    desc: `Trójka najlepszych wspina się na szczyt. Najszybsza dobra odpowiedź: 2 szczeble w górę, dobra: 1, zła: 1 w dół. Kto pierwszy dotrze na ${LADDER}. szczebel, wygrywa!` }
 ];
-const ROUND_STARTS = [0, ROUNDS[0].count, ROUNDS[0].count + ROUNDS[1].count];
+const ROUND_STARTS = ROUNDS.reduce((a, r, k) => (a.push(k ? a[k - 1] + ROUNDS[k - 1].count : 0), a), []);
 const TOTAL_Q = ROUNDS.reduce((s, r) => s + r.count, 0);
+const roundIdx = i => { let r = 0; ROUND_STARTS.forEach((s, k) => { if (i >= s) r = k; }); return r; };
 
 const app = express();
 const server = http.createServer(app);
 const io = new Server(server, { pingInterval: 10000, pingTimeout: 8000 });
 
 app.use(express.static(path.join(__dirname, 'public')));
+app.use('/vendor/three', express.static(path.join(__dirname, 'node_modules', 'three', 'build'), { maxAge: '7d' }));
 app.get('/tv', (req, res) => res.sendFile(path.join(__dirname, 'public', 'tv.html')));
 app.get('/play', (req, res) => res.sendFile(path.join(__dirname, 'public', 'play.html')));
 app.get('/health', (req, res) => res.send('ok'));
@@ -58,7 +69,7 @@ function newCode() {
 function createRoom() {
   const room = {
     code: newCode(), hostToken: rid(), players: new Map(), phase: 'lobby', used: new Set(),
-    timers: [], holdTimer: null, lastActive: Date.now(), i: 0
+    timers: [], holdTimer: null, lastActive: Date.now(), i: 0, finalists: [], winner: null, fans: [], ranking: []
   };
   rooms.set(room.code, room);
   return room;
@@ -67,30 +78,36 @@ const T = (room, fn, ms) => room.timers.push(setTimeout(() => { try { fn(); } ca
 function clearT(room) { room.timers.forEach(clearTimeout); room.timers = []; clearTimeout(room.holdTimer); room.holdTimer = null; }
 const list = room => [...room.players.values()];
 const online = room => list(room).filter(p => p.connected);
-const alive = room => list(room).filter(p => p.lives > 0);
-const roundIdx = i => (i < ROUND_STARTS[1] ? 0 : i < ROUND_STARTS[2] ? 1 : 2);
+const isFinalist = (room, id) => room.finalists.includes(id);
 
 function publicState(room) {
-  const r = room.r, q = room.q;
-  const rev = room.phase === 'reveal' || room.phase === 'aim';
+  const r = room.r, q = room.q, ph = room.phase;
+  const rev = ph === 'reveal' || ph === 'steal';
   let label = '';
-  if (r) label = r.type === 'pie' ? `Tort nr ${room.i - ROUND_STARTS[2] + 1}` : `Pytanie ${room.i + 1}/${ROUND_STARTS[2]}`;
+  if (r) {
+    const ri = ROUNDS.indexOf(r);
+    label = r.type === 'final' ? `Pytanie finałowe ${room.i - ROUND_STARTS[ri] + 1}` : `Pytanie ${room.i - ROUND_STARTS[ri] + 1}/${r.count}`;
+  }
+  const showQ = q && (ph === 'q' || rev);
   return {
-    code: room.code, phase: room.phase, serverNow: Date.now(),
-    round: r ? { type: r.type, name: r.name, desc: r.desc, time: r.time } : null, label,
+    code: room.code, phase: ph, serverNow: Date.now(),
+    round: r ? { type: r.type, name: r.name, desc: r.desc, time: r.time, no: ROUNDS.indexOf(r) + 1 } : null, label,
     endAt: room.endAt || 0, holdEnd: room.holdEnd || 0,
-    question: q && room.phase !== 'intro' && room.phase !== 'lobby' && room.phase !== 'end'
-      ? { q: q.q, a: q.a, c: rev ? q.c : null } : null,
+    category: q && r && r.type === 'bet' ? q.k : null,
+    question: showQ ? { q: q.q, a: q.a, c: rev ? q.c : null, k: q.k } : null,
     players: list(room).map(p => ({
-      id: p.id, name: p.name, color: p.color, score: p.score, lives: p.lives, connected: p.connected,
+      id: p.id, name: p.name, color: p.color, char: p.char, score: p.score, connected: p.connected,
+      step: p.step, fpick: ph === 'end' ? p.fpick : null, picked: !!p.fpick,
       answered: !!(room.ans && room.ans[p.id]),
       ans: rev && room.ans && room.ans[p.id] ? room.ans[p.id].a : null,
+      bet: room.bets && room.bets[p.id] !== undefined ? (rev ? room.bets[p.id] : true) : null,
       gain: (room.gain && room.gain[p.id]) || 0
     })),
     vip: list(room)[0] ? list(room)[0].id : null,
     holder: room.holder || null, out: room.out ? [...room.out] : [],
-    thrower: room.thrower || null, aim: room.aim || null, hit: room.hit || null,
-    bonus: room.bonus || null
+    thief: room.thief || null, victim: room.victim || null, fastest: room.fastest || null,
+    finalists: room.finalists, winner: room.winner, fans: ph === 'end' ? room.fans : [],
+    ranking: ph === 'end' ? room.ranking : [], ladder: LADDER, bets: BETS, steal: STEAL
   };
 }
 function broadcast(room) { room.lastActive = Date.now(); io.to(room.code).emit('state', publicState(room)); }
@@ -101,36 +118,80 @@ function startGame(room) {
   let pool = QUESTIONS.map((q, i) => i).filter(i => !room.used.has(i));
   if (pool.length < TOTAL_Q) { room.used.clear(); pool = QUESTIONS.map((q, i) => i); }
   room.qs = shuffle(pool).slice(0, TOTAL_Q).map(i => { room.used.add(i); return QUESTIONS[i]; });
-  room.i = 0; room.bonus = null;
-  for (const p of room.players.values()) { p.score = 0; p.lives = 2; }
+  room.i = 0; room.finalists = []; room.winner = null; room.fans = []; room.ranking = [];
+  for (const p of room.players.values()) { p.score = 0; p.step = 0; p.fpick = null; }
   nextQ(room);
+}
+function resetQ(room) {
+  room.ans = {}; room.gain = {}; room.out = new Set(); room.bets = {};
+  room.holder = null; room.thief = null; room.victim = null; room.fastest = null;
+  room.endAt = 0; room.holdEnd = 0;
 }
 function nextQ(room) {
   clearT(room);
+  if (room.i >= room.qs.length || room.winner) return endGame(room);
   const ri = roundIdx(room.i);
-  if (room.i >= room.qs.length || (ri === 2 && alive(room).length <= 1)) return endGame(room);
   room.r = ROUNDS[ri]; room.q = room.qs[room.i];
-  room.ans = {}; room.gain = {}; room.out = new Set();
-  room.holder = null; room.thrower = null; room.aim = null; room.hit = null; room.endAt = 0; room.holdEnd = 0;
-  if (ROUND_STARTS.includes(room.i)) {
+  resetQ(room);
+  if (ROUND_STARTS[ri] === room.i) {
+    if (room.r.type === 'final') return announceFinal(room);
     room.phase = 'intro'; broadcast(room);
-    T(room, () => begin(room), room.r.type === 'pie' ? 5000 : 3500);
+    T(room, () => begin(room), 5000);
   } else begin(room);
 }
 function begin(room) {
+  if (room.r.type === 'bet') {
+    room.phase = 'bet'; room.endAt = Date.now() + 10000;
+    T(room, () => startQ(room), 10000);
+    return broadcast(room);
+  }
+  startQ(room);
+}
+function startQ(room) {
+  clearT(room);
   room.phase = 'q'; room.endAt = Date.now() + room.r.time * 1000;
   T(room, () => reveal(room), room.r.time * 1000);
   broadcast(room);
 }
-// Gracze, od których czekamy na odpowiedź w tej chwili.
-function waitingFor(room) {
-  return online(room).filter(p => !(room.r.type === 'pie' && p.lives <= 0));
-}
-function answerFast(room, p, k) {
-  if (room.ans[p.id]) return;
-  room.ans[p.id] = { a: k, t: Date.now() - (room.endAt - room.r.time * 1000) };
-  if (waitingFor(room).every(x => room.ans[x.id])) return reveal(room);
+// Finał: trójka z największą liczbą punktów; reszta obstawia zwycięzcę.
+function announceFinal(room) {
+  const rk = list(room).sort((a, b) => b.score - a.score);
+  const conn = rk.filter(p => p.connected);
+  const pick = (conn.length >= Math.min(3, rk.length) ? conn : rk).slice(0, 3);
+  room.finalists = pick.map(p => p.id);
+  for (const p of list(room)) { p.step = 0; p.fpick = null; }
+  pick.forEach((p, k) => { p.step = FINAL_START[k]; });
+  const fansCount = list(room).length - pick.length;
+  const ms = fansCount ? 15000 : 8000;
+  room.phase = 'finalists'; room.endAt = Date.now() + ms;
   broadcast(room);
+  T(room, () => {
+    room.phase = 'intro'; room.endAt = 0; broadcast(room);
+    T(room, () => begin(room), 6000);
+  }, ms);
+}
+// Gracze, od których czekamy na ruch w tej chwili.
+function waitingFor(room) {
+  const t = room.r && room.r.type;
+  return online(room).filter(p => (t !== 'final' || isFinalist(room, p.id)) && !room.out.has(p.id));
+}
+function checkDone(room) {
+  const w = waitingFor(room);
+  if (room.phase === 'bet') {
+    if (w.length && w.every(p => room.bets[p.id] !== undefined)) { clearT(room); T(room, () => startQ(room), 900); }
+    return;
+  }
+  if (room.phase !== 'q') return;
+  const t = room.r.type;
+  if (t === 'buzz') { if (!room.holder && w.length === 0) reveal(room); return; }
+  if (w.every(p => room.ans[p.id])) reveal(room);
+}
+function answerAll(room, p, k) {
+  if (room.ans[p.id]) return;
+  if (room.r.type === 'final' && !isFinalist(room, p.id)) return;
+  room.ans[p.id] = { a: k, t: Date.now() - (room.endAt - room.r.time * 1000) };
+  broadcast(room);
+  checkDone(room);
 }
 function buzzIn(room, p) {
   if (room.holder || room.out.has(p.id)) return;
@@ -144,81 +205,127 @@ function answerBuzz(room, p, k) {
   room.ans[p.id] = { a: k };
   if (k === room.q.c) { room.gain[p.id] = 500; p.score += 500; return reveal(room); }
   room.gain[p.id] = -250; p.score -= 250; room.out.add(p.id); room.holder = null; room.holdEnd = 0;
-  if (waitingFor(room).every(x => room.out.has(x.id))) return reveal(room);
   broadcast(room);
+  checkDone(room);
 }
-function answerPie(room, p, k) {
-  if (room.ans[p.id] || p.lives <= 0) return;
+function answerThief(room, p, k) {
+  if (room.ans[p.id]) return;
   room.ans[p.id] = { a: k };
-  if (k === room.q.c) { room.thrower = p.id; room.gain[p.id] = 250; p.score += 250; return startAim(room); }
+  if (k === room.q.c) return startSteal(room, p);
   room.out.add(p.id);
-  if (waitingFor(room).every(x => room.out.has(x.id))) return reveal(room);
   broadcast(room);
+  checkDone(room);
 }
-function startAim(room) {
+function startSteal(room, p) {
   clearT(room);
-  room.phase = 'aim';
-  room.aimList = alive(room).map(p => p.id);
-  const n = room.aimList.length;
-  room.aimSpeed = n >= 4 ? 650 : n === 3 ? 520 : 380;
-  room.aimPos = Math.random() * n | 0; room.aim = room.aimList[room.aimPos];
-  room.aimEnd = Date.now() + 9000;
+  room.thief = p.id;
+  const victims = list(room).filter(x => x.id !== p.id);
+  if (!victims.length) { room.gain[p.id] = STEAL; p.score += STEAL; return showReveal(room); }
+  room.phase = 'steal'; room.endAt = Date.now() + 10000;
   broadcast(room);
-  T(room, () => stepAim(room), room.aimSpeed);
+  // Złodziej się nie zdecydował – zabieramy najbogatszemu.
+  T(room, () => doSteal(room, victims.slice().sort((a, b) => b.score - a.score)[0].id), 10000);
 }
-function stepAim(room) {
-  if (room.phase !== 'aim') return;
-  if (Date.now() >= room.aimEnd) return throwPie(room);
-  room.aimPos = (room.aimPos + 1) % room.aimList.length; room.aim = room.aimList[room.aimPos];
-  broadcast(room);
-  T(room, () => stepAim(room), room.aimSpeed);
-}
-function throwPie(room) {
-  if (room.phase !== 'aim') return;
+function doSteal(room, vid) {
+  const th = room.players.get(room.thief), v = room.players.get(vid);
+  if (room.phase !== 'steal' || !th || !v || v.id === th.id) return;
   clearT(room);
-  room.hit = room.aim; const h = room.players.get(room.hit);
-  if (h) h.lives = Math.max(0, h.lives - 1);
-  room.phase = 'reveal'; broadcast(room);
-  T(room, () => { room.i++; nextQ(room); }, 5000);
+  v.score -= STEAL; th.score += STEAL;
+  room.gain[th.id] = STEAL; room.gain[v.id] = -STEAL; room.victim = v.id;
+  showReveal(room, 6500);
 }
 function reveal(room) {
   if (room.phase !== 'q') return;
   clearT(room);
-  if (room.r.type === 'fast') {
+  const r = room.r, c = room.q.c;
+  if (r.type === 'fast') {
     for (const [id, x] of Object.entries(room.ans)) {
-      if (x.a !== room.q.c) continue;
-      const g = Math.round(200 + 800 * Math.max(0, 1 - x.t / (room.r.time * 1000)));
+      if (x.a !== c) continue;
+      const g = Math.round(200 + 800 * Math.max(0, 1 - x.t / (r.time * 1000)));
       room.gain[id] = g; const p = room.players.get(id); if (p) p.score += g;
     }
+  } else if (r.type === 'bet') {
+    for (const p of list(room)) {
+      if (room.bets[p.id] === undefined && !p.connected) continue;
+      if (room.bets[p.id] === undefined) room.bets[p.id] = BETS[0];
+      const stake = room.bets[p.id];
+      const g = room.ans[p.id] && room.ans[p.id].a === c ? stake : -stake;
+      room.gain[p.id] = g; p.score += g;
+    }
+  } else if (r.type === 'final') return revealFinal(room);
+  showReveal(room);
+}
+function revealFinal(room) {
+  const c = room.q.c;
+  const good = room.finalists.filter(id => room.ans[id] && room.ans[id].a === c).sort((a, b) => room.ans[a].t - room.ans[b].t);
+  room.fastest = good[0] || null;
+  for (const id of room.finalists) {
+    const p = room.players.get(id), x = room.ans[id];
+    if (!p || !x) continue;
+    const d = x.a !== c ? -1 : id === room.fastest ? 2 : 1;
+    const nxt = Math.max(0, Math.min(LADDER, p.step + d));
+    room.gain[id] = nxt - p.step; p.step = nxt;
   }
+  const top = room.finalists.map(id => room.players.get(id)).filter(p => p && p.step >= LADDER);
+  if (top.length) {
+    top.sort((a, b) => (room.ans[a.id] ? room.ans[a.id].t : 1e9) - (room.ans[b.id] ? room.ans[b.id].t : 1e9));
+    room.winner = top[0].id;
+  }
+  showReveal(room, room.winner ? 5000 : 6000);
+}
+function showReveal(room, ms = 5500) {
   room.holder = null; room.phase = 'reveal'; broadcast(room);
-  T(room, () => { room.i++; nextQ(room); }, 5500);
+  T(room, () => { room.i++; nextQ(room); }, ms);
 }
 function endGame(room) {
   clearT(room);
-  const a = alive(room);
-  if (room.players.size > 1 && a.length === 1) { a[0].score += 1000; room.bonus = a[0].id; }
+  const byScore = (a, b) => b.score - a.score;
+  if (room.finalists.length) {
+    const fin = room.finalists.map(id => room.players.get(id)).filter(Boolean)
+      .sort((a, b) => (b.id === room.winner) - (a.id === room.winner) || b.step - a.step || byScore(a, b));
+    if (!room.winner && fin[0]) room.winner = fin[0].id;
+    const rest = list(room).filter(p => !isFinalist(room, p.id)).sort(byScore);
+    room.ranking = [...fin, ...rest].map(p => p.id);
+    room.fans = rest.filter(p => p.fpick && p.fpick === room.winner).map(p => p.id);
+  } else room.ranking = list(room).sort(byScore).map(p => p.id);
   room.phase = 'end'; room.q = null; broadcast(room);
 }
 function press(room, p, btn) {
   if (!room.r) return;
-  const type = room.r.type;
+  const type = room.r.type, ph = room.phase;
   if (btn === 'red') {
-    if (room.phase === 'aim' && room.thrower === p.id) return throwPie(room);
-    if (room.phase === 'q' && type === 'buzz') return buzzIn(room, p);
+    if (ph === 'q' && type === 'buzz') buzzIn(room, p);
     return;
   }
   const k = Number(btn);
-  if (!Number.isInteger(k) || k < 0 || k > 3 || room.phase !== 'q') return;
-  if (type === 'fast') answerFast(room, p, k);
-  else if (type === 'buzz') answerBuzz(room, p, k);
-  else answerPie(room, p, k);
+  if (!Number.isInteger(k) || k < 0 || k > 3) return;
+  if (ph === 'bet') {
+    if (room.bets[p.id] !== undefined) return;
+    room.bets[p.id] = BETS[k]; broadcast(room); return checkDone(room);
+  }
+  if (ph === 'finalists') {
+    if (isFinalist(room, p.id) || !room.finalists[k]) return;
+    p.fpick = room.finalists[k]; return broadcast(room);
+  }
+  if (ph !== 'q') return;
+  if (type === 'buzz') answerBuzz(room, p, k);
+  else if (type === 'thief') answerThief(room, p, k);
+  else answerAll(room, p, k);
+}
+function freeChar(room, from, dir, self) {
+  const used = new Set(list(room).filter(x => x !== self).map(x => x.char));
+  for (let s = 0; s < CHAR_COUNT; s++) {
+    const c = ((from + dir * s) % CHAR_COUNT + CHAR_COUNT) % CHAR_COUNT;
+    if (!used.has(c)) return c;
+  }
+  return from;
 }
 
 /* ---------- połączenia ---------- */
 io.on('connection', socket => {
   const getRoom = () => rooms.get(socket.data.code);
   const ack = (cb, v) => { if (typeof cb === 'function') cb(v); };
+  const me = () => { const room = getRoom(); return room && socket.data.role === 'player' ? [room, room.players.get(socket.data.pid)] : [room, null]; };
 
   socket.on('host:create', (_, cb) => {
     const room = createRoom();
@@ -242,16 +349,23 @@ io.on('connection', socket => {
     let p = room.players.get(pid);
     if (!p) {
       if (room.phase !== 'lobby' && room.phase !== 'end') return ack(cb, { ok: false, error: 'Gra już trwa – poczekaj na następną.' });
-      if (room.players.size >= MAX_PLAYERS) return ack(cb, { ok: false, error: 'Pokój jest pełny.' });
+      if (room.players.size >= MAX_PLAYERS) return ack(cb, { ok: false, error: `Pokój jest pełny (maks. ${MAX_PLAYERS} graczy).` });
       const clean = String(name || '').trim().replace(/\s+/g, ' ').slice(0, 12) || 'Gracz';
       const usedColors = new Set(list(room).map(x => x.color));
-      p = { id: pid, name: clean, color: COLORS.find(c => !usedColors.has(c)) || COLORS[0], score: 0, lives: 2, connected: true };
+      p = { id: pid, name: clean, color: COLORS.find(c => !usedColors.has(c)) || COLORS[0], score: 0, step: 0, fpick: null, connected: true };
+      p.char = freeChar(room, Math.random() * CHAR_COUNT | 0, 1, p);
       room.players.set(pid, p);
     }
     p.connected = true; p.socketId = socket.id;
     socket.data = { role: 'player', code: room.code, pid };
     socket.join(room.code);
     ack(cb, { ok: true, pid, code: room.code });
+    broadcast(room);
+  });
+  socket.on('player:char', dir => {
+    const [room, p] = me(); if (!p || (room.phase !== 'lobby' && room.phase !== 'end')) return;
+    const d = dir < 0 ? -1 : 1;
+    p.char = freeChar(room, p.char + d, d, p);
     broadcast(room);
   });
   socket.on('player:leave', () => {
@@ -268,13 +382,16 @@ io.on('connection', socket => {
   });
   socket.on('game:lobby', () => {
     const room = getRoom(); if (!room || socket.data.role !== 'host') return;
-    clearT(room); room.phase = 'lobby'; room.r = null; room.q = null;
+    clearT(room); room.phase = 'lobby'; room.r = null; room.q = null; room.finalists = []; room.winner = null;
     broadcast(room);
   });
   socket.on('press', btn => {
-    const room = getRoom(); if (!room || socket.data.role !== 'player') return;
-    const p = room.players.get(socket.data.pid); if (!p) return;
+    const [room, p] = me(); if (!p) return;
     press(room, p, btn);
+  });
+  socket.on('steal', vid => {
+    const [room, p] = me(); if (!p || room.thief !== p.id) return;
+    doSteal(room, String(vid));
   });
   socket.on('disconnect', () => {
     const room = getRoom(); if (!room) return;
@@ -284,8 +401,8 @@ io.on('connection', socket => {
         p.connected = false;
         if (room.phase === 'lobby') room.players.delete(p.id);
         // Nie czekaj w nieskończoność na kogoś, kto wyszedł.
-        if (room.phase === 'q' && room.r.type === 'fast' && waitingFor(room).length && waitingFor(room).every(x => room.ans[x.id])) reveal(room);
         if (room.phase === 'q' && room.holder === p.id) answerBuzz(room, p, -1);
+        else checkDone(room);
       }
     }
     broadcast(room);

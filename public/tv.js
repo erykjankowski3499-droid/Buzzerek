@@ -1,21 +1,36 @@
-{
+import { createStage, labelHtml } from '/stage.js';
+
 const socket = io();
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const COL = ['blue', 'orange', 'green', 'yellow'];
+const CHARS = window.CHARS;
 let S = null, prev = null, offset = 0, joinUrl = '';
+
+/* scena 3D albo – gdy przeglądarka nie ma WebGL – zwykłe kafelki */
+const stage = createStage($('#stage'), $('#labels'));
+if (!stage) { document.body.classList.add('flat'); }
+function drawStage() {
+  if (!S) return;
+  const hud = $('#hud').getBoundingClientRect();
+  const frac = Math.min(0.7, (hud.bottom + 12) / window.innerHeight);
+  if (stage) stage.update(S, frac);
+  else $('#labels').innerHTML = S.players.map(p => `<div class="plate">${labelHtml(p, S)}</div>`).join('');
+}
+window.addEventListener('resize', drawStage);
 
 /* dźwięk */
 let ac = null;
-function beep(f, d = .12, t = 'square', v = .08) {
+function beep(f, d = .12, t = 'square', v = .08, delay = 0) {
   if (!ac) return;
   try {
-    const o = ac.createOscillator(), g = ac.createGain();
-    o.type = t; o.frequency.value = f;
-    g.gain.setValueAtTime(v, ac.currentTime); g.gain.exponentialRampToValueAtTime(.001, ac.currentTime + d);
-    o.connect(g).connect(ac.destination); o.start(); o.stop(ac.currentTime + d);
+    const o = ac.createOscillator(), g = ac.createGain(), t0 = ac.currentTime + delay;
+    o.type = t; o.frequency.setValueAtTime(f, t0);
+    g.gain.setValueAtTime(v, t0); g.gain.exponentialRampToValueAtTime(.001, t0 + d);
+    o.connect(g).connect(ac.destination); o.start(t0); o.stop(t0 + d);
   } catch (e) {}
 }
+const tune = (notes, step = .14, type = 'square') => notes.forEach((f, i) => beep(f, step * 1.2, type, .08, i * step));
 function enableSound() {
   try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); $('#sound').hidden = true; beep(660); } catch (e) {}
 }
@@ -26,12 +41,13 @@ $('#fs').onclick = () => { try { document.fullscreenElement ? document.exitFulls
 function saveHost(r) { try { sessionStorage.setItem('buzz_host', JSON.stringify({ code: r.code, token: r.token })); } catch (e) {} }
 function create() { socket.emit('host:create', {}, r => { if (r && r.ok) { saveHost(r); setJoinUrl(r.code); } }); }
 socket.on('connect', () => {
+  $('#lost') && $('#lost').remove();
   let saved = null;
   try { saved = JSON.parse(sessionStorage.getItem('buzz_host') || 'null'); } catch (e) {}
   if (saved) socket.emit('host:resume', saved, r => { if (r && r.ok) setJoinUrl(r.code); else create(); });
   else create();
 });
-socket.on('disconnect', () => { $('#screen').insertAdjacentHTML('afterbegin', '<p class="mut" id="lost">Utracono połączenie – łączę ponownie…</p>'); });
+socket.on('disconnect', () => { document.body.insertAdjacentHTML('beforeend', '<p class="lost" id="lost">Utracono połączenie – łączę ponownie…</p>'); });
 
 async function setJoinUrl(code) {
   let origin = location.origin;
@@ -51,126 +67,121 @@ socket.on('state', st => {
 
 function sounds(a, b) {
   if (!a) return;
-  if (a.players.length < b.players.length && b.phase === 'lobby') beep(520 + b.players.length * 60, .1, 'triangle');
+  if (a.players.length < b.players.length && b.phase === 'lobby') tune([520, 780], .09, 'triangle');
   if (a.phase !== b.phase) {
-    if (b.phase === 'intro') { beep(440, .15); setTimeout(() => beep(660, .3), 180); }
+    if (b.phase === 'intro') tune([392, 523, 659, 784], .13);
+    if (b.phase === 'bet') tune([600, 500], .12, 'triangle');
     if (b.phase === 'q') beep(880, .08, 'triangle');
-    if (b.phase === 'aim') beep(990, .25, 'triangle');
-    if (b.phase === 'reveal') b.hit ? beep(110, .5, 'sawtooth', .12) : beep(700, .25, 'triangle');
-    if (b.phase === 'end') { beep(523, .15); setTimeout(() => beep(659, .15), 160); setTimeout(() => beep(784, .4), 320); }
+    if (b.phase === 'steal') tune([300, 400, 300, 400], .1, 'sawtooth');
+    if (b.phase === 'finalists') tune([262, 330, 392, 523, 392, 523, 659], .16);
+    if (b.phase === 'reveal') {
+      if (b.winner) tune([523, 659, 784, 1047, 784, 1047], .15);
+      else if (b.victim) tune([700, 500, 300], .12, 'sawtooth');
+      else beep(700, .25, 'triangle');
+    }
+    if (b.phase === 'end') tune([523, 659, 784, 1047], .18);
   }
   if (b.holder && b.holder !== a.holder) beep(880, .35, 'sawtooth');
   if (b.out.length > a.out.length) beep(150, .35, 'sawtooth');
-  if (b.phase === 'q' && b.players.filter(p => p.answered).length > a.players.filter(p => p.answered).length) beep(760, .05);
-  if (b.phase === 'aim' && a.phase === 'aim' && a.aim !== b.aim) beep(320, .03);
+  const cnt = s => s.players.filter(p => p.answered || p.bet || p.picked).length;
+  if (cnt(b) > cnt(a)) beep(760, .05);
 }
 
-const av = (p, big) => `<span class="av" style="background:${p.color}">${esc(p.name[0].toUpperCase())}</span>`;
-const byId = id => S.players.find(p => p.id === id);
+const byId = id => S.players.find(p => p.id === id) || { name: '?', color: '#888', char: 0 };
+const av = p => `<span class="av" style="background:${p.color}">${esc((CHARS[p.char] || CHARS[0]).emoji)}</span>`;
+const nm = p => `<b style="color:${p.color}">${esc(p.name)}</b>`;
+const timer = () => `<div class="bar"><i id="bar"></i></div>`;
+const top = (right = '') => `<div class="top"><b>Runda ${S.round.no} · ${esc(S.round.name)}</b><span>${right}</span></div>`;
 
 function render() {
   if (!S) return;
-  const intro = $('#intro');
-  intro.hidden = S.phase !== 'intro';
-  if (S.phase === 'intro') { $('#ititle').textContent = S.round.name; $('#idesc').textContent = S.round.desc; }
-  if (S.phase === 'lobby') return renderLobby();
-  if (S.phase === 'end') return renderEnd();
-  if (S.phase === 'intro') return;
-  renderGame();
+  const h = $('#hud');
+  h.className = 'ph-' + S.phase;
+  const fn = { lobby: lobby, intro: intro, bet: bet, q: question, steal: question, reveal: question, finalists: finalists, end: end }[S.phase];
+  h.innerHTML = fn ? fn() : '';
+  if (S.phase === 'lobby') $('#start').onclick = () => { enableSound(); socket.emit('game:start'); };
+  if (S.phase === 'end') { $('#again').onclick = () => socket.emit('game:start'); $('#lobby').onclick = () => socket.emit('game:lobby'); }
+  tick();
+  drawStage();
 }
 
-function renderLobby() {
+function lobby() {
   const qr = joinUrl ? `<div class="qr"><img alt="Kod QR do dołączenia" src="/qr.svg?t=${encodeURIComponent(joinUrl)}"></div>` : '';
-  const slots = S.players.map(p => `<div class="slot on ${p.connected ? '' : 'off'}">${av(p)}<span>${esc(p.name)}</span></div>`).join('')
-    + (S.players.length < 8 ? `<div class="slot">Czekamy na graczy…</div>` : '');
-  $('#screen').innerHTML = `
+  const n = S.players.length;
+  return `
     <div class="lobby">
-      <div>
-        <div class="joinurl mut">Zeskanuj kod QR albo wejdź na <b style="color:var(--ink)">${esc(joinUrl.replace(/\/play\?code=.*/, '/play') || '…')}</b> i wpisz kod:</div>
-        <div class="code">${esc(S.code)}</div>
-        <button class="btn" id="start" ${S.players.length ? '' : 'disabled'}>Zaczynamy!</button>
-        <span class="mut" style="margin-left:12px">Grę może też zacząć pierwszy gracz z telefonu.</span>
-      </div>
       ${qr}
-    </div>
-    <div class="slots">${slots}</div>`;
-  $('#start').onclick = () => { enableSound(); socket.emit('game:start'); };
+      <div>
+        <h1 class="logo">Buzz<span>!</span></h1>
+        <div class="joinurl">Zeskanuj kod albo wejdź na <b>${esc(joinUrl.replace(/\/play\?code=.*/, '/play') || '…')}</b> i wpisz:</div>
+        <div class="code">${esc(S.code)}</div>
+        <div class="row">
+          <button class="btn" id="start" ${n ? '' : 'disabled'}>Zaczynamy!</button>
+          <span class="mut">${n}/10 graczy · grę może też zacząć pierwszy gracz z telefonu</span>
+        </div>
+      </div>
+    </div>`;
 }
-
-function chip(p) {
-  const ph = S.phase, pie = S.round && S.round.type === 'pie', type = S.round && S.round.type;
-  const cls = [];
-  let st = '', c = '';
-  if (!p.connected) cls.push('off');
-  if (pie) {
-    if (p.lives <= 0 && S.hit !== p.id) cls.push('dead');
-    if (ph === 'aim' && S.aim === p.id) cls.push('aim');
-    if (ph === 'reveal' && S.hit === p.id) cls.push('hit');
-  }
-  if (ph === 'reveal') {
-    if (pie && S.hit === p.id) { st = p.lives > 0 ? 'Trafiony!' : 'Odpada!'; c = 'r'; }
-    else { const g = p.gain; st = g > 0 ? '+' + g : g < 0 ? '−' + (-g) : ''; c = g > 0 ? 'g' : g < 0 ? 'r' : ''; }
-  } else if (ph === 'aim') { if (S.thrower === p.id) { st = 'ma tort'; c = 'y'; } }
-  else if (ph === 'q') {
-    if (type === 'fast') { st = p.answered ? '✓ odpowiedział' : 'myśli…'; c = p.answered ? 'y' : ''; }
-    else if (type === 'buzz') { st = S.holder === p.id ? 'BUZZ!' : S.out.includes(p.id) ? '✗ −250' : ''; c = 'r'; }
-    else { st = p.lives <= 0 ? 'odpadł' : S.out.includes(p.id) ? '✗ źle' : ''; c = 'r'; }
-  }
-  if (S.holder === p.id && ph === 'q') cls.push('buzzed');
-  const lives = pie ? `<div class="lives">${[0, 1].map(n => `<i class="${n < p.lives ? '' : 'x'}"></i>`).join('')}</div>` : '';
-  return `<div class="pl ${cls.join(' ')}">${av(p)}<div class="n">${esc(p.name)}</div><div class="s">${p.score}</div>${lives}<div class="st ${c}">${st}</div></div>`;
+function intro() {
+  return `<div class="introbox"><div class="mut">Runda ${S.round.no} z 5</div><h2>${esc(S.round.name)}</h2><p>${esc(S.round.desc)}</p></div>`;
+}
+function bet() {
+  return `${top(esc(S.label))}${timer()}
+    <div class="betbox"><div class="mut">Kategoria</div><h2>${esc(S.category || '')}</h2>
+    <p>Obstawcie na telefonach: ${S.bets.map((b, k) => `<span class="chip ${COL[k]}">${b}</span>`).join(' ')}</p></div>`;
 }
 function banner() {
-  if (S.phase === 'q' && S.holder) return `<div class="hold">${esc(byId(S.holder).name)} wcisnął buzzer! Odpowiada… <span id="ht"></span></div>`;
-  if (!S.round || S.round.type !== 'pie') return '';
-  if (S.phase === 'aim') return `<div class="hold pie">${esc(byId(S.thrower).name)} ma tort! Celuje…</div>`;
-  if (S.phase === 'reveal') {
-    if (!S.hit) return `<div class="hold pie">Nikt nie odpowiedział dobrze – tort zostaje u prowadzącego.</div>`;
-    const t = byId(S.thrower), h = byId(S.hit);
-    const who = S.hit === S.thrower ? `${esc(t.name)} trafia… samego siebie!` : `${esc(t.name)} trafia ${esc(h.name)}!`;
-    return `<div class="hold pie">${who}${h.lives <= 0 ? ` ${esc(h.name)} odpada z bitwy.` : ''}</div>`;
-  }
+  const ph = S.phase, t = S.round.type;
+  if (ph === 'q' && S.holder) return `<div class="hold">${nm(byId(S.holder))} wcisnął buzzer! Odpowiada… <span id="ht"></span></div>`;
+  if (ph === 'steal') return `<div class="hold thief">${nm(byId(S.thief))} odpowiada pierwszy i wybiera, komu ukraść ${S.steal} pkt… <span id="ht"></span></div>`;
+  if (ph !== 'reveal') return '';
+  if (S.winner) return `<div class="hold win">${nm(byId(S.winner))} jest na szczycie!</div>`;
+  if (S.victim) return `<div class="hold thief">${nm(byId(S.thief))} okrada ${nm(byId(S.victim))} z ${S.steal} pkt!</div>`;
+  if (t === 'thief') return `<div class="hold">${S.thief ? `${nm(byId(S.thief))} zgarnia ${S.steal} pkt!` : 'Nikt nie odpowiedział dobrze – nikt nie kradnie.'}</div>`;
+  if (t === 'final') return `<div class="hold">${S.fastest ? `Najszybszy: ${nm(byId(S.fastest))} – dwa szczeble w górę!` : 'Nikt nie odpowiedział dobrze.'}</div>`;
   return '';
 }
-function renderGame() {
-  const q = S.question; if (!q) return;
-  const rev = S.phase === 'reveal' || S.phase === 'aim';
-  $('#screen').innerHTML = `
-    <div class="top"><b>${esc(S.round.name)}</b><span>${esc(S.label)} · <span id="sec">–</span> s</span></div>
-    <div class="bar"><i id="bar"></i></div>
+function question() {
+  const q = S.question; if (!q) return '';
+  const rev = S.phase === 'reveal' || S.phase === 'steal';
+  const cat = q.k ? `<span class="cat">${esc(q.k)}</span>` : '';
+  return `${top(`${cat}${esc(S.label)}${S.phase === 'q' ? ' · <span id="sec">–</span> s' : ''}`)}${timer()}
     <h2 class="q">${esc(q.q)}</h2>
     <ol class="ans">${q.a.map((t, k) => {
-      const who = rev ? S.players.filter(p => p.ans === k).map(p => av(p)).join('') : '';
+      const who = rev ? S.players.filter(p => p.ans === k).map(av).join('') : '';
       return `<li class="${rev ? (k === q.c ? 'ok' : 'dim') : ''}"><b class="dot ${COL[k]}"></b><span>${esc(t)}</span><em class="who">${who}</em></li>`;
     }).join('')}</ol>
-    ${banner()}
-    <div class="board">${S.players.map(chip).join('')}</div>`;
-  tick();
+    ${banner()}`;
 }
-function renderEnd() {
-  const rk = S.players.slice().sort((a, b) => b.score - a.score);
-  const order = [1, 0, 2].filter(x => rk[x]), h = [200, 150, 110];
-  const bonus = S.bonus ? `<p style="color:var(--yellow);font-weight:600;font-size:22px">Ostatni na placu boju: ${esc(byId(S.bonus).name)} (+1000)</p>` : '';
-  $('#screen').innerHTML = `
-    <div class="center">
-      <h1>Koniec gry!</h1>
-      <div class="podium">${order.map(x => { const p = rk[x];
-        return `<div class="pod">${av(p)}<div>${esc(p.name)}</div><div class="mut" style="font-size:16px">${p.score} pkt</div><div class="blk" style="height:${h[x]}px">${x + 1}</div></div>`; }).join('')}</div>
-      ${bonus}
-      <ul class="rest">${rk.slice(3).map((p, x) => `<li><span>${x + 4}. ${esc(p.name)}</span><span>${p.score} pkt</span></li>`).join('')}</ul>
-      <button class="btn" id="again">Zagraj jeszcze raz</button>
-      <button class="btn ghost" id="lobby">Wróć do poczekalni</button>
-    </div>`;
-  $('#again').onclick = () => socket.emit('game:start');
-  $('#lobby').onclick = () => socket.emit('game:lobby');
+function finalists() {
+  const fin = S.finalists.map(byId);
+  const fans = S.players.length - fin.length;
+  return `<div class="introbox"><div class="mut">Runda 5 z 5</div><h2>Wielki finał!</h2>
+    <p>Do finału wchodzą: ${fin.map(p => `${av(p)} ${nm(p)}`).join(', ')}</p>
+    ${fans ? `<p class="small">Pozostali: wybierzcie na telefonach, kto wygra. Za trafny typ – tytuł najlepszego kibica! <span class="mut">(${S.players.filter(p => p.picked).length}/${fans}) · <span id="sec">–</span> s</span></p>` : ''}
+    </div>${timer()}`;
 }
+function end() {
+  const w = byId(S.winner);
+  const rest = S.ranking.slice(3).map((id, k) => { const p = byId(id); return `<li>${k + 4}. <b>${esc(p.name)}</b> · ${p.score} pkt</li>`; }).join('');
+  const fans = S.fans.map(byId);
+  return `<div class="endbox">
+    <h1 class="logo">Wygrywa ${nm(w)}!</h1>
+    ${fans.length ? `<p>Najlepsi kibice: ${fans.map(nm).join(', ')}</p>` : ''}
+    ${rest ? `<ul class="rest">${rest}</ul>` : ''}
+    <div class="row center"><button class="btn" id="again">Zagraj jeszcze raz</button><button class="btn ghost" id="lobby">Wróć do poczekalni</button></div>
+  </div>`;
+}
+
 function tick() {
-  if (!S || S.phase !== 'q') { const b = $('#bar'); if (b) b.style.width = '0%'; return; }
-  const now = Date.now() + offset, left = Math.max(0, S.endAt - now);
+  if (!S) return;
+  const timed = ['q', 'bet', 'steal', 'finalists'].includes(S.phase) && S.endAt;
   const bar = $('#bar'), sec = $('#sec'), ht = $('#ht');
-  if (bar) bar.style.width = (left / (S.round.time * 10)) + '%';
+  if (!timed) { if (bar) bar.style.width = '0%'; return; }
+  const now = Date.now() + offset, left = Math.max(0, S.endAt - now);
+  const total = S.phase === 'q' ? S.round.time * 1000 : S.phase === 'finalists' ? (S.players.length > S.finalists.length ? 15000 : 8000) : 10000;
+  if (bar) bar.style.width = Math.min(100, left / total * 100) + '%';
   if (sec) sec.textContent = Math.ceil(left / 1000);
-  if (ht && S.holdEnd) ht.textContent = Math.max(0, Math.ceil((S.holdEnd - now) / 1000)) + ' s';
+  if (ht) ht.textContent = Math.max(0, Math.ceil(((S.phase === 'steal' ? S.endAt : S.holdEnd) - now) / 1000)) + ' s';
 }
 setInterval(tick, 100);
-}

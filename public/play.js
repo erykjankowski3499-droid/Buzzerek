@@ -65,62 +65,107 @@ socket.on('state', st => {
 
 function feedback(a, b) {
   if (!a) return;
-  const me = pid;
-  if (b.phase === 'aim' && a.phase !== 'aim' && b.thrower === me) vib([40, 40, 40]);
+  const me = (b.players.find(p => p.id === pid) || {});
+  if (b.phase === 'steal' && a.phase !== 'steal' && b.thief === pid) vib([40, 40, 40]);
   if (b.phase === 'reveal' && a.phase !== 'reveal') {
-    if (b.hit === me) vib([150, 60, 150]);
-    else { const g = (b.players.find(p => p.id === me) || {}).gain || 0; if (g > 0) vib(60); else if (g < 0) vib([60, 40, 60]); }
+    if (b.victim === pid) vib([150, 60, 150]);
+    else if (me.gain > 0) vib(60); else if (me.gain < 0) vib([60, 40, 60]);
   }
-  if (b.phase === 'intro' && a.phase !== 'intro') vib(30);
+  if (b.phase !== a.phase && ['intro', 'bet', 'finalists'].includes(b.phase)) vib(30);
+}
+
+const CHARS = window.CHARS;
+const btns = [...document.querySelectorAll('.cb')];
+function setButtons(on, labels) {
+  btns.forEach((b, k) => {
+    const lab = labels ? labels[k] : '';
+    b.disabled = !on || (labels && !lab);
+    b.hidden = !!labels && !lab;
+    b.querySelector('span').textContent = lab || '';
+  });
 }
 
 function render() {
   const me = S.players.find(p => p.id === pid);
   if (!me) return backToJoin('Wypadłeś z pokoju – dołącz ponownie.');
-  $('#myav').style.background = me.color; $('#myav').textContent = me.name[0].toUpperCase();
-  $('#myname').textContent = me.name; $('#myscore').textContent = me.score;
-  const pie = S.round && S.round.type === 'pie' && S.phase !== 'lobby' && S.phase !== 'end';
-  $('#mylives').innerHTML = pie ? [0, 1].map(n => `<i class="${n < me.lives ? '' : 'x'}"></i>`).join('') : '';
+  const ch = CHARS[me.char] || CHARS[0];
+  $('#myav').style.background = me.color; $('#myav').textContent = ch.emoji;
+  $('#myname').textContent = me.name;
 
-  const type = S.round && S.round.type, ph = S.phase;
+  const type = S.round && S.round.type, ph = S.phase, fin = S.finalists || [];
+  const inFinal = fin.length && (type === 'final' || ph === 'finalists');
+  const finalist = fin.includes(pid);
+  $('#myscore').textContent = inFinal && finalist && ph !== 'end' ? `szczebel ${me.step}/${S.ladder}` : me.score;
   const name = id => (S.players.find(p => p.id === id) || { name: '?' }).name;
-  let st = '', redOn = false, colOn = false;
+  let st = '', redOn = false, colOn = false, labels = null;
   const isVip = S.vip === pid;
-  $('#vip').hidden = !(isVip && (ph === 'lobby' || ph === 'end'));
+  const lobbyish = ph === 'lobby' || ph === 'end';
+  $('#vip').hidden = !(isVip && lobbyish);
   $('#start').textContent = ph === 'end' ? 'Zagraj jeszcze raz' : 'Zaczynamy!';
-  $('#leave').hidden = !(ph === 'lobby' || ph === 'end');
+  $('#leave').hidden = !lobbyish;
+  $('#charpick').hidden = !lobbyish;
+  $('#cpe').textContent = ch.emoji; $('#cpn').textContent = ch.name; $('#cpt').textContent = ch.title;
 
-  if (ph === 'lobby') st = isVip ? `Jesteś w pokoju ${S.code}. Gdy wszyscy dołączą, wciśnij „Zaczynamy!”` : `Jesteś w pokoju ${S.code}. Czekamy na start…`;
-  else if (ph === 'intro') st = S.round.name + '!';
-  else if (ph === 'end') st = 'Koniec gry! Zobacz wyniki na telewizorze.';
-  else if (ph === 'aim') {
-    if (S.thrower === pid) { redOn = true; st = 'Rzucaj! Czerwony, gdy celownik jest nad ofiarą'; }
-    else st = `${name(S.thrower)} celuje… uważaj!`;
+  // lista ofiar dla złodzieja
+  const vic = $('#victims');
+  const stealing = ph === 'steal' && S.thief === pid;
+  vic.hidden = !stealing;
+  $('#pad').hidden = stealing;
+  if (stealing) {
+    const key = S.players.map(p => p.id + p.score).join();
+    if (vic.dataset.key !== key) {
+      vic.dataset.key = key;
+      vic.innerHTML = S.players.filter(p => p.id !== pid).map(p => `<button data-id="${p.id}" style="background:${p.color}">${esc(p.name)} · ${p.score}</button>`).join('');
+      vic.querySelectorAll('button').forEach(b => b.onclick = () => { socket.emit('steal', b.dataset.id); vib(80); vic.querySelectorAll('button').forEach(x => x.disabled = true); });
+    }
+  } else vic.dataset.key = '';
+
+  if (ph === 'lobby') st = isVip ? `Pokój ${S.code}. Wybierz postać, a gdy wszyscy dołączą – „Zaczynamy!”` : `Pokój ${S.code}. Wybierz postać i czekaj na start…`;
+  else if (ph === 'intro') st = `Runda ${S.round.no}: ${S.round.name}!`;
+  else if (ph === 'end') {
+    const won = S.winner === pid, fan = S.fans.includes(pid);
+    st = won ? 'Wygrałeś! Jesteś mistrzem!' : fan ? `Wygrał ${name(S.winner)} – dobrze typowałeś!` : `Wygrał ${name(S.winner)}. Zajmujesz ${S.ranking.indexOf(pid) + 1}. miejsce.`;
+  } else if (ph === 'bet') {
+    if (me.bet) st = 'Stawka przyjęta – za chwilę pytanie';
+    else { colOn = true; st = `Kategoria: ${S.category}. Ile stawiasz?`; }
+    labels = S.bets.map(String);
+  } else if (ph === 'finalists') {
+    if (finalist) st = 'Jesteś w finale! Przygotuj się…';
+    else {
+      labels = fin.map(name);
+      colOn = !me.picked;
+      st = me.picked ? 'Typ oddany – trzymaj kciuki!' : 'Kto wygra finał? Wybierz swojego faworyta';
+    }
+  } else if (ph === 'steal') {
+    st = stealing ? `Komu kradniesz ${S.steal} pkt?` : `${name(S.thief)} wybiera, komu ukraść punkty…`;
   } else if (ph === 'reveal') {
-    if (type === 'pie' && S.hit === pid) st = me.lives > 0 ? 'Oberwałeś tortem!' : 'Oberwałeś i odpadasz!';
-    else if (type === 'pie' && S.thrower === pid && S.hit) st = S.hit === pid ? 'Ups…' : `Trafiony: ${name(S.hit)}!`;
+    if (inFinal && !finalist) st = S.winner ? `${name(S.winner)} na szczycie!` : 'Kibicuj!';
+    else if (S.victim === pid) st = `${name(S.thief)} ukradł Ci ${S.steal} pkt!`;
+    else if (inFinal) { const g = me.gain; st = S.winner === pid ? 'Jesteś na szczycie!' : g > 0 ? `Dobrze! +${g} w górę` : g < 0 ? 'Pudło! Szczebel w dół' : 'Bez zmian'; }
     else { const g = me.gain; st = g > 0 ? `Dobrze! +${g}` : g < 0 ? `Pudło! −${-g}` : myPick !== null ? 'Niestety źle' : 'Bez punktów'; }
   } else if (ph === 'q') {
-    if (type === 'fast') { colOn = myPick === null && !me.answered; st = colOn ? 'Wybierz kolor odpowiedzi!' : `Zablokowano: ${myPick !== null ? CNAME[myPick] : 'odpowiedź wysłana'}`; }
-    else if (type === 'buzz') {
+    if (type === 'buzz') {
       if (S.out.includes(pid)) st = 'Odpadasz w tym pytaniu';
       else if (S.holder === pid) { colOn = true; st = 'Twoja kolej – odpowiadaj!'; }
       else if (S.holder) st = `${name(S.holder)} odpowiada…`;
       else { redOn = true; st = 'Wciśnij czerwony!'; }
-    } else {
-      if (me.lives <= 0) st = 'Odpadłeś – kibicuj!';
-      else if (me.answered || myPick !== null) st = 'Źle – czekaj na kolejne pytanie';
-      else { colOn = true; st = 'Odpowiedz pierwszy i zdobądź tort!'; }
+    } else if (type === 'final' && !finalist) {
+      st = 'Finał trwa – kibicuj na telewizorze!';
+    } else if (type === 'thief' && S.out.includes(pid)) st = 'Źle – czekaj na kolejne pytanie';
+    else {
+      colOn = myPick === null && !me.answered;
+      st = colOn ? (type === 'thief' ? 'Odpowiedz pierwszy i kradnij!' : 'Wybierz kolor odpowiedzi!') : 'Odpowiedź wysłana';
     }
   }
   const red = $('#red');
   red.disabled = !redOn; red.classList.toggle('live', redOn);
-  document.querySelectorAll('.cb').forEach((b, k) => {
-    b.disabled = !colOn;
-    b.classList.toggle('pick', myPick === k && (type !== 'buzz' || ph === 'reveal'));
-  });
+  setButtons(colOn, labels);
+  btns.forEach((b, k) => b.classList.toggle('pick', myPick === k && (type !== 'buzz' || ph === 'reveal') && ph !== 'finalists' && ph !== 'bet'));
   $('#status').textContent = st;
 }
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+$('#cprev').onclick = () => socket.emit('player:char', -1);
+$('#cnext').onclick = () => socket.emit('player:char', 1);
 
 $('#red').addEventListener('pointerdown', e => {
   e.preventDefault(); if ($('#red').disabled) return;
@@ -129,7 +174,8 @@ $('#red').addEventListener('pointerdown', e => {
 });
 document.querySelectorAll('.cb').forEach(b => b.addEventListener('pointerdown', e => {
   e.preventDefault(); if (b.disabled) return;
-  const k = +b.dataset.k; myPick = k;
+  const k = +b.dataset.k;
+  if (S && S.phase === 'q') myPick = k;
   socket.emit('press', k); vib(30);
   document.querySelectorAll('.cb').forEach(x => x.disabled = true);
   b.classList.add('pick');
