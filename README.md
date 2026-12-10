@@ -60,7 +60,11 @@ Kolejność odpowiedzi serwer losuje w każdej grze (poza odpowiedziami liczbowy
 
 Trudność rośnie z rundami: Szybkie palce to głównie łatwe pytania, Kto pierwszy – średnie, Zakłady i Złodziej – średnie i trudne, finał – przeważnie trudne. Ustawia to pole `diff` każdej rundy w `server.js`. Trudność widać na TV (gwiazdki obok kategorii), a w Zakładach także na telefonie przed postawieniem stawki. Pytanie bez `d` liczy się jako średnie.
 
-Jedna gra zużywa 16 pytań w rundach 1–4 i do 20 w finale; pokój pamięta użyte pytania, więc kolejne gry ich nie powtarzają, dopóki starczy pytań danego poziomu. Kategorie nie powtarzają się w sąsiednich pytaniach.
+Jedna gra zużywa 16 pytań w rundach 1–4 i do 20 w finale. Pytania nie powtarzają się między grami – także w nowym pokoju i po restarcie serwera:
+- serwer pamięta, kiedy każde pytanie ostatnio padło (we wszystkich pokojach) i zapisuje to w pliku `.history.json` (inną ścieżkę ustawia zmienna `HISTORY_FILE`; na Railway plik znika przy nowym wdrożeniu, chyba że podepniesz wolumen),
+- przeglądarka TV trzyma własną historię w localStorage i wysyła ją przy zakładaniu pokoju, więc pamięć zostaje nawet po wdrożeniu nowej wersji.
+
+Losowanie bierze najpierw pytania, które jeszcze nie padły, a gdy na danym poziomie się skończą – te najdawniej użyte. Przy obecnej bazie około 15 gier mija bez żadnej powtórki (najszybciej kończą się trudne pytania). Kategorie nie powtarzają się w sąsiednich pytaniach.
 
 ## Struktura
 

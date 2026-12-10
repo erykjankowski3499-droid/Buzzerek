@@ -2,6 +2,7 @@
 const express = require('express');
 const http = require('http');
 const path = require('path');
+const fs = require('fs');
 const os = require('os');
 const crypto = require('crypto');
 const QRCode = require('qrcode');
@@ -72,7 +73,7 @@ function newCode() {
 }
 function createRoom() {
   const room = {
-    code: newCode(), hostToken: rid(), players: new Map(), phase: 'lobby', used: new Set(),
+    code: newCode(), hostToken: rid(), players: new Map(), phase: 'lobby', seen: new Map(),
     timers: [], holdTimer: null, lastActive: Date.now(), i: 0, finalists: [], winner: null, fans: [], ranking: []
   };
   rooms.set(room.code, room);
@@ -127,29 +128,50 @@ function mixAnswers(q) {
   const a = shuffle(q.a);
   return { ...q, a, c: a.indexOf(q.a[q.c]) };
 }
-// Pytania na całą grę według planu trudności. Pytania nie powtarzają się w pokoju,
-// dopóki starczy ich na danym poziomie; kategorie nie powtarzają się w sąsiednich pytaniach.
+/* Historia pytań. Każde pytanie ma stały identyfikator (skrót treści), więc historia
+   przetrwa dopisywanie pytań. Pamiętają ją: serwer (wszystkie pokoje, plik HISTORY_FILE)
+   oraz przeglądarka TV (localStorage), która wysyła ją przy zakładaniu pokoju –
+   dzięki temu nowa gra, nowy pokój czy restart serwera nie zaczynają od tych samych pytań. */
+const QID = QUESTIONS.map(q => crypto.createHash('sha1').update(q.q).digest('hex').slice(0, 10));
+const HISTORY_FILE = process.env.HISTORY_FILE || path.join(__dirname, '.history.json');
+const seenGlobal = new Map(); // qid -> kiedy ostatnio padło (ms)
+try { for (const [id, t] of Object.entries(JSON.parse(fs.readFileSync(HISTORY_FILE, 'utf8')))) seenGlobal.set(id, +t || 0); } catch (e) {}
+let saveTimer = null;
+function saveHistory() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => fs.writeFile(HISTORY_FILE, JSON.stringify(Object.fromEntries(seenGlobal)), () => {}), 2000);
+}
+// Lista od TV: od najstarszego do najnowszego. Zamieniamy ją na „czasy” starsze od każdego wpisu serwera.
+function tvHistory(list) {
+  const m = new Map();
+  if (Array.isArray(list)) list.slice(-3000).forEach((id, k) => { if (typeof id === 'string') m.set(id.slice(0, 10), k + 1); });
+  return m;
+}
+// Pytania na całą grę według planu trudności. Najpierw te, które nigdy nie padły,
+// potem najdawniej użyte (w obrębie nich kolejność losowa); kategorie nie powtarzają się obok siebie.
 function pickQuestions(room) {
-  const ids = d => QUESTIONS.map((q, i) => i).filter(i => level(QUESTIONS[i]) === d);
+  const last = i => Math.max(seenGlobal.get(QID[i]) || 0, room.seen.get(QID[i]) || 0);
   const pools = [1, 2, 3].map(d => {
-    let p = ids(d).filter(i => !room.used.has(i));
-    if (p.length < PLAN.filter(x => x === d).length) { ids(d).forEach(i => room.used.delete(i)); p = ids(d); }
-    return shuffle(p);
+    const p = shuffle(QUESTIONS.map((q, i) => i).filter(i => level(QUESTIONS[i]) === d));
+    const t = new Map(p.map(i => [i, last(i)]));
+    return p.sort((a, b) => t.get(a) - t.get(b)); // sortowanie stabilne – remisy zostają wymieszane
   });
-  const recent = [];
+  const recent = [], now = Date.now();
   return PLAN.map(d => {
     const order = d === 1 ? [1, 2, 3] : d === 2 ? [2, 3, 1] : [3, 2, 1];
     const pool = pools[order.find(x => pools[x - 1].length) - 1];
-    const at = Math.max(0, pool.findIndex(i => !recent.includes(QUESTIONS[i].k)));
+    const at = Math.max(0, pool.slice(0, 40).findIndex(i => !recent.includes(QUESTIONS[i].k)));
     const [i] = pool.splice(at, 1);
     recent.push(QUESTIONS[i].k); if (recent.length > 3) recent.shift();
-    room.used.add(i);
-    return mixAnswers(QUESTIONS[i]);
+    seenGlobal.set(QID[i], now); room.seen.set(QID[i], now);
+    return { ...mixAnswers(QUESTIONS[i]), id: QID[i] };
   });
 }
 function startGame(room) {
   clearT(room);
   room.qs = pickQuestions(room);
+  saveHistory();
+  io.to(room.code).emit('history:add', room.qs.map(q => q.id)); // TV dopisuje do swojej historii
   room.i = 0; room.finalists = []; room.winner = null; room.fans = []; room.ranking = [];
   for (const p of room.players.values()) { p.score = 0; p.step = 0; p.fpick = null; }
   nextQ(room);
@@ -359,16 +381,18 @@ io.on('connection', socket => {
   const ack = (cb, v) => { if (typeof cb === 'function') cb(v); };
   const me = () => { const room = getRoom(); return room && socket.data.role === 'player' ? [room, room.players.get(socket.data.pid)] : [room, null]; };
 
-  socket.on('host:create', (_, cb) => {
+  socket.on('host:create', ({ history } = {}, cb) => {
     const room = createRoom();
+    room.seen = tvHistory(history);
     socket.data = { role: 'host', code: room.code };
     socket.join(room.code);
     ack(cb, { ok: true, code: room.code, token: room.hostToken });
     broadcast(room);
   });
-  socket.on('host:resume', ({ code, token } = {}, cb) => {
+  socket.on('host:resume', ({ code, token, history } = {}, cb) => {
     const room = rooms.get(String(code || '').toUpperCase());
     if (!room || room.hostToken !== token) return ack(cb, { ok: false });
+    for (const [id, t] of tvHistory(history)) if (!room.seen.has(id)) room.seen.set(id, t);
     socket.data = { role: 'host', code: room.code };
     socket.join(room.code);
     ack(cb, { ok: true, code: room.code, token: room.hostToken });

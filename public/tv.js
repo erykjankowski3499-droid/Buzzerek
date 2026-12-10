@@ -39,12 +39,18 @@ $('#fs').onclick = () => { try { document.fullscreenElement ? document.exitFulls
 
 /* pokój */
 function saveHost(r) { try { sessionStorage.setItem('buzz_host', JSON.stringify({ code: r.code, token: r.token })); } catch (e) {} }
-function create() { socket.emit('host:create', {}, r => { if (r && r.ok) { saveHost(r); setJoinUrl(r.code); } }); }
+// Historia pytań w tej przeglądarce – serwer omija je przy losowaniu w kolejnych grach.
+const HKEY = 'buzz_history';
+const history = () => { try { return JSON.parse(localStorage.getItem(HKEY) || '[]'); } catch (e) { return []; } };
+socket.on('history:add', ids => {
+  try { const h = history().filter(x => !ids.includes(x)).concat(ids); localStorage.setItem(HKEY, JSON.stringify(h.slice(-3000))); } catch (e) {}
+});
+function create() { socket.emit('host:create', { history: history() }, r => { if (r && r.ok) { saveHost(r); setJoinUrl(r.code); } }); }
 socket.on('connect', () => {
   $('#lost') && $('#lost').remove();
   let saved = null;
   try { saved = JSON.parse(sessionStorage.getItem('buzz_host') || 'null'); } catch (e) {}
-  if (saved) socket.emit('host:resume', saved, r => { if (r && r.ok) setJoinUrl(r.code); else create(); });
+  if (saved) socket.emit('host:resume', { ...saved, history: history() }, r => { if (r && r.ok) setJoinUrl(r.code); else create(); });
   else create();
 });
 socket.on('disconnect', () => { document.body.insertAdjacentHTML('beforeend', '<p class="lost" id="lost">Utracono połączenie – łączę ponownie…</p>'); });
