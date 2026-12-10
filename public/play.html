@@ -24,7 +24,7 @@
     </form>
   </section>
 
-  <section id="ctl" hidden style="width:100%;display:flex;flex-direction:column;align-items:center">
+  <section id="ctl" hidden>
     <div class="me">
       <span class="who2"><span class="av" id="myav"></span><span id="myname"></span></span>
       <span class="sc" id="myscore">0</span>
@@ -35,8 +35,8 @@
         <p class="hint" id="cvhint">Przeciągnij, by obrócić · dotknij, by się ucieszyć</p></div>
       <div class="presets" id="presets" aria-label="Gotowe postacie"></div>
       <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="traits" id="traits"></div>
       <div class="opts" id="opts"></div>
-      <button class="btn ghost sm" id="rand">🎲 Losuj wygląd</button>
     </div>
     <div class="victims" id="victims" hidden></div>
     <div class="pad" id="pad">
@@ -47,7 +47,7 @@
       <button class="cb yellow" data-k="3" aria-label="Żółty" disabled><span></span></button>
     </div>
     <div class="vip" id="vip" hidden><button class="btn" id="start">Zaczynamy!</button></div>
-    <button class="btn ghost" id="leave" style="margin-top:14px" hidden>Wyjdź z pokoju</button>
+    <button class="btn ghost" id="leave" hidden>Wyjdź z pokoju</button>
   </section>
 </main>
 <script src="/socket.io/socket.io.js"></script>

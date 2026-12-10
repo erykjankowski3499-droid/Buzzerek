@@ -34,7 +34,7 @@ Port ustawia Railway (zmienna `PORT`), nic nie trzeba konfigurować. Ścieżka `
 ## Jak grać
 
 1. Na telewizorze (laptop przez HDMI, Smart TV z przeglądarką) otwórz `https://twoj-adres/tv` – pojawi się kod pokoju i QR.
-2. Kliknij **Włącz dźwięk** i **Pełny ekran**.
+2. Kliknij **Włącz dźwięk** (albo cokolwiek na ekranie TV) i **Pełny ekran**. W tle gra muzyka dopasowana do fazy gry – wyłączysz ją przyciskiem **Muzyka** w rogu.
 3. Gracze skanują QR albo wchodzą na `https://twoj-adres/play` i wpisują kod.
 4. Start wciska TV albo pierwszy gracz z telefonu.
 
@@ -73,6 +73,7 @@ Losowanie bierze najpierw pytania, które jeszcze nie padły, a gdy na danym poz
 - `public/stage.js` – scena 3D (three.js): studio, pulpity, postacie i ich animacje, drabiny finału, podium.
 - `public/postac.js` – konfigurowalny model postaci (opcje, palety, gotowe wzory, animacje).
 - `public/look.js` – zamiana wyglądu gracza (`{p: wzór, ...zmiany}`) na pełną konfigurację postaci.
+- `public/music.js` – muzyka w tle na TV, generowana na żywo (Web Audio), zmienia nastrój z fazą gry.
 - `public/creator.js` – kreator postaci na telefonie (podgląd 3D, zakładki, kolory, losowanie).
 - `public/play.*` – kontroler na telefon.
 - `public/style.css` – wspólny wygląd.

@@ -17,7 +17,7 @@ const TABS = [
 const hex = c => '#' + c.toString(16).padStart(6, '0');
 const pick = a => a[Math.random() * a.length | 0];
 
-let look = null, tab = 0, lastEdit = 0, visible = false, sendTimer = null;
+let look = null, tab = 0, traitOf = [0, 0, 0, 0], lastEdit = 0, visible = false, sendTimer = null;
 
 /* ---------- podgląd 3D ---------- */
 let renderer = null;
@@ -86,23 +86,30 @@ function optionList(k) {
   if (SIZE_KEYS[k]) return SIZE_KEYS[k].map((v, i) => [v, SIZE_NAMES[k][i]]);
   return OPTIONS[k];
 }
-function row(k, label, cfg) {
-  if ((k === 'hatC' && cfg.hat === 'brak') || (k === 'accC' && cfg.acc === 'brak')) return '';
+// Jedna cecha naraz: dzięki temu cały kreator mieści się na ekranie razem z podglądem postaci.
+function control(k, label, cfg) {
   if (PAL[k]) {
-    return `<div class="orow col"><span class="ol">${label}</span><div class="sw">${PALETTES[PAL[k]].map(c =>
-      `<button style="background:${hex(c)}" data-k="${k}" data-v="${c}" class="${cfg[k] === c ? 'on' : ''}" aria-label="${label} ${hex(c)}"></button>`).join('')}</div></div>`;
+    return `<div class="sw" role="group" aria-label="${label}">${PALETTES[PAL[k]].map(c =>
+      `<button style="background:${hex(c)}" data-k="${k}" data-v="${c}" class="${cfg[k] === c ? 'on' : ''}" aria-label="${label} ${hex(c)}"></button>`).join('')}</div>`;
   }
   const list = optionList(k), i = Math.max(0, list.findIndex(o => o[0] === cfg[k]));
-  return `<div class="orow"><span class="ol">${label}</span><div class="ostep">
-    <button data-k="${k}" data-step="-1" aria-label="${label}: poprzednie">‹</button><b>${list[i][1]}</b>
-    <button data-k="${k}" data-step="1" aria-label="${label}: następne">›</button></div></div>`;
+  return `<div class="ostep">
+    <button data-k="${k}" data-step="-1" aria-label="${label}: poprzednie">‹</button><b>${list[i][1]}<small>${i + 1}/${list.length}</small></b>
+    <button data-k="${k}" data-step="1" aria-label="${label}: następne">›</button></div>`;
 }
+const traits = cfg => TABS[tab][1].filter(([k]) => !((k === 'hatC' && cfg.hat === 'brak') || (k === 'accC' && cfg.acc === 'brak')));
 function draw() {
   const cfg = resolveLook(look);
   const plain = Object.keys(look).length === 1;
-  $('#presets').innerHTML = PRESETS.map((p, i) => `<button data-p="${i}" class="${plain && look.p === i ? 'on' : ''}">${p.name}</button>`).join('');
+  $('#presets').innerHTML = `<button id="rand" aria-label="Losuj wygląd">🎲</button>` +
+    PRESETS.map((p, i) => `<button data-p="${i}" class="${plain && look.p === i ? 'on' : ''}">${p.name}</button>`).join('');
   $('#tabs').innerHTML = TABS.map((t, i) => `<button data-t="${i}" class="${i === tab ? 'on' : ''}" role="tab" aria-selected="${i === tab}">${t[0]}</button>`).join('');
-  $('#opts').innerHTML = TABS[tab][1].map(([k, l]) => row(k, l, cfg)).join('');
+  const list = traits(cfg);
+  if (traitOf[tab] >= list.length) traitOf[tab] = 0;
+  const cur = traitOf[tab];
+  $('#traits').innerHTML = list.length > 1 ? list.map(([, l], i) => `<button data-tr="${i}" class="${i === cur ? 'on' : ''}">${l}</button>`).join('') : '';
+  $('#traits').hidden = list.length < 2;
+  $('#opts').innerHTML = control(list[cur][0], list[cur][1], cfg);
 }
 function change(next, withCheer) {
   look = next; lastEdit = Date.now();
@@ -114,6 +121,7 @@ function change(next, withCheer) {
 box.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b || !look) return;
   if (b.dataset.p !== undefined) return change({ p: +b.dataset.p }, true);
+  if (b.dataset.tr !== undefined) { traitOf[tab] = +b.dataset.tr; return draw(); }
   if (b.dataset.t !== undefined) { tab = +b.dataset.t; draw(); if (TABS[tab][0] === 'Radość') cheer(); return; }
   if (b.id === 'rand') return change(randomLook(), true);
   const k = b.dataset.k; if (!k) return;

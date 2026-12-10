@@ -1,4 +1,5 @@
 import { createStage, labelHtml } from '/stage.js';
+import { createMusic, moodForState } from '/music.js';
 
 const socket = io();
 const $ = s => document.querySelector(s);
@@ -29,11 +30,31 @@ function beep(f, d = .12, t = 'square', v = .08, delay = 0) {
     o.connect(g).connect(ac.destination); o.start(t0); o.stop(t0 + d);
   } catch (e) {}
 }
-const tune = (notes, step = .14, type = 'square') => notes.forEach((f, i) => beep(f, step * 1.2, type, .08, i * step));
+const tune = (notes, step = .14, type = 'square') => {
+  if (music) music.duck(notes.length * step + .3);
+  notes.forEach((f, i) => beep(f, step * 1.2, type, .08, i * step));
+};
+// muzyka w tle (music.js); wybór wł./wył. zapamiętany w przeglądarce
+let music = null;
+const musicPref = () => { try { return localStorage.getItem('buzz_music') !== 'off'; } catch (e) { return true; } };
+function showMusicBtn() { $('#music').hidden = !music; if (music) $('#music').textContent = music.on ? 'Muzyka: wł.' : 'Muzyka: wył.'; }
 function enableSound() {
-  try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); $('#sound').hidden = true; beep(660); } catch (e) {}
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); $('#sound').hidden = true;
+    if (!music) { music = createMusic(ac); music.setMood(moodForState(S)); if (musicPref()) music.start(); else beep(660); }
+    showMusicBtn();
+  } catch (e) {}
 }
 $('#sound').onclick = enableSound;
+// przeglądarka pozwala grać dopiero po geście – pierwsze kliknięcie/klawisz na TV włącza dźwięk
+addEventListener('pointerdown', () => { if (!ac) enableSound(); }, { once: true });
+addEventListener('keydown', () => { if (!ac) enableSound(); }, { once: true });
+$('#music').onclick = e => {
+  e.stopPropagation(); if (!music) return;
+  music.on ? music.stop() : music.start();
+  try { localStorage.setItem('buzz_music', music.on ? 'on' : 'off'); } catch (e) {}
+  showMusicBtn();
+};
 $('#fs').onclick = () => { try { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); } catch (e) {} };
 
 /* pokój */
@@ -66,6 +87,7 @@ async function setJoinUrl(code) {
 socket.on('state', st => {
   offset = st.serverNow - Date.now();
   prev = S; S = st;
+  if (music) music.setMood(moodForState(S));
   sounds(prev, S);
   render();
 });

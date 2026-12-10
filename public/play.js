@@ -32,7 +32,7 @@ window.addEventListener('creator:ready', () => S && render());
 const lastCode = store.get('buzz_code'), lastName = store.get('buzz_name');
 if (lastCode && lastName && (!params.get('code') || params.get('code').toUpperCase() === lastCode)) {
   socket.once('connect', () => join(lastCode, lastName, r => {
-    if (r && r.ok) { joined = r.code; $('#join').hidden = true; $('#ctl').hidden = false; keepAwake(); }
+    if (r && r.ok) { joined = r.code; $('#join').hidden = true; $('#ctl').hidden = false; document.body.classList.add('inroom'); keepAwake(); }
   }));
 }
 $('#f').addEventListener('submit', e => {
@@ -44,7 +44,7 @@ $('#f').addEventListener('submit', e => {
   join(code, name, r => {
     if (!r || !r.ok) { $('#err').textContent = (r && r.error) || 'Nie udało się dołączyć.'; return; }
     joined = r.code; store.set('buzz_code', r.code); store.set('buzz_name', name);
-    $('#join').hidden = true; $('#ctl').hidden = false; keepAwake(); vib(40);
+    $('#join').hidden = true; $('#ctl').hidden = false; document.body.classList.add('inroom'); keepAwake(); vib(40);
   });
 });
 // Po zerwaniu połączenia (np. wygaszony ekran) wracamy do tego samego pokoju jako ten sam gracz.
@@ -53,6 +53,7 @@ socket.on('connect', () => {
 });
 socket.on('disconnect', () => { if (joined) $('#status').textContent = 'Łączę ponownie…'; });
 function backToJoin(msg) {
+  document.body.classList.remove('inroom', 'lobbyish');
   joined = null; S = null; $('#ctl').hidden = true; $('#join').hidden = false; $('#err').textContent = msg || '';
 }
 $('#leave').onclick = () => { socket.emit('player:leave'); store.del('buzz_code'); backToJoin(''); };
@@ -105,6 +106,7 @@ function render() {
   $('#vip').hidden = !(isVip && lobbyish);
   $('#start').textContent = ph === 'end' ? 'Zagraj jeszcze raz' : 'Zaczynamy!';
   $('#leave').hidden = !lobbyish;
+  document.body.classList.toggle('lobbyish', lobbyish);
   window.dispatchEvent(new CustomEvent('look:state', { detail: { look: me.look, visible: lobbyish } }));
 
   // lista ofiar dla złodzieja
