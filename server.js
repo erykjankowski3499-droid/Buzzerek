@@ -1,5 +1,6 @@
 // Buzz online – serwer gry: pokoje z kodem, ekran TV i telefony jako kontrolery.
 const express = require('express');
+const compression = require('compression');
 const http = require('http');
 const path = require('path');
 const fs = require('fs');
@@ -11,7 +12,11 @@ const QUESTIONS = require('./questions.json');
 
 const PORT = process.env.PORT || 3000;
 const MAX_PLAYERS = 10;
-const CHAR_COUNT = 10;
+const PRESET_COUNT = 10;      // gotowe postacie w public/postac.js
+// Wygląd z kreatora (public/look.js): numer gotowej postaci + zmienione cechy.
+const LOOK_STYLE = ['hair', 'hat', 'eyes', 'mouth', 'outfit', 'acc', 'glasses', 'facial', 'cheer'];
+const LOOK_COLOR = ['skin', 'hairC', 'hatC', 'eyeC', 'mouthC', 'outfitC', 'accC'];
+const LOOK_SIZE = ['wide', 'headW'];
 const COLORS = ['#ffd12a', '#ff7eb0', '#6fd3ff', '#b6f36a', '#ff9f43', '#c49bff', '#4de3c1', '#ff6b6b', '#f5f5f5', '#5b8cff'];
 const BETS = [100, 250, 500, 1000];
 const STEAL = 300;
@@ -41,6 +46,7 @@ const app = express();
 const server = http.createServer(app);
 const io = new Server(server, { pingInterval: 10000, pingTimeout: 8000 });
 
+app.use(compression());
 app.use(express.static(path.join(__dirname, 'public')));
 app.use('/vendor/three', express.static(path.join(__dirname, 'node_modules', 'three', 'build'), { maxAge: '7d' }));
 app.get('/tv', (req, res) => res.sendFile(path.join(__dirname, 'public', 'tv.html')));
@@ -102,7 +108,7 @@ function publicState(room) {
     diff: q && r ? level(q) : null,
     question: showQ ? { q: q.q, a: q.a, c: rev ? q.c : null, k: q.k, d: level(q) } : null,
     players: list(room).map(p => ({
-      id: p.id, name: p.name, color: p.color, char: p.char, score: p.score, connected: p.connected,
+      id: p.id, name: p.name, color: p.color, look: p.look, score: p.score, connected: p.connected,
       step: p.step, fpick: ph === 'end' ? p.fpick : null, picked: !!p.fpick,
       answered: !!(room.ans && room.ans[p.id]),
       ans: rev && room.ans && room.ans[p.id] ? room.ans[p.id].a : null,
@@ -366,13 +372,22 @@ function press(room, p, btn) {
   else if (type === 'thief') answerThief(room, p, k);
   else answerAll(room, p, k);
 }
-function freeChar(room, from, dir, self) {
-  const used = new Set(list(room).filter(x => x !== self).map(x => x.char));
-  for (let s = 0; s < CHAR_COUNT; s++) {
-    const c = ((from + dir * s) % CHAR_COUNT + CHAR_COUNT) % CHAR_COUNT;
-    if (!used.has(c)) return c;
-  }
-  return from;
+function cleanLook(raw) {
+  if (!raw || typeof raw !== 'object') return null;
+  const l = {};
+  const p = Number(raw.p);
+  l.p = Number.isInteger(p) && p >= 0 && p < PRESET_COUNT ? p : 0;
+  for (const k of LOOK_STYLE) if (typeof raw[k] === 'string' && /^[a-z]{1,12}$/.test(raw[k])) l[k] = raw[k];
+  for (const k of LOOK_COLOR) if (Number.isInteger(raw[k]) && raw[k] >= 0 && raw[k] <= 0xffffff) l[k] = raw[k];
+  for (const k of LOOK_SIZE) if (typeof raw[k] === 'number' && raw[k] >= 0.85 && raw[k] <= 1.2) l[k] = Math.round(raw[k] * 100) / 100;
+  return l;
+}
+// Nowy gracz bez zapisanej postaci dostaje gotową, której nikt jeszcze nie ma.
+function freePreset(room) {
+  const used = new Set(list(room).map(x => x.look && x.look.p));
+  const start = Math.random() * PRESET_COUNT | 0;
+  for (let s = 0; s < PRESET_COUNT; s++) { const k = (start + s) % PRESET_COUNT; if (!used.has(k)) return k; }
+  return start;
 }
 
 /* ---------- połączenia ---------- */
@@ -398,7 +413,7 @@ io.on('connection', socket => {
     ack(cb, { ok: true, code: room.code, token: room.hostToken });
     broadcast(room);
   });
-  socket.on('player:join', ({ code, name, pid } = {}, cb) => {
+  socket.on('player:join', ({ code, name, pid, look } = {}, cb) => {
     const room = rooms.get(String(code || '').trim().toUpperCase());
     if (!room) return ack(cb, { ok: false, error: 'Nie ma pokoju o takim kodzie.' });
     pid = String(pid || '').slice(0, 40) || rid();
@@ -409,7 +424,7 @@ io.on('connection', socket => {
       const clean = String(name || '').trim().replace(/\s+/g, ' ').slice(0, 12) || 'Gracz';
       const usedColors = new Set(list(room).map(x => x.color));
       p = { id: pid, name: clean, color: COLORS.find(c => !usedColors.has(c)) || COLORS[0], score: 0, step: 0, fpick: null, connected: true };
-      p.char = freeChar(room, Math.random() * CHAR_COUNT | 0, 1, p);
+      p.look = cleanLook(look) || { p: freePreset(room) };
       room.players.set(pid, p);
     }
     p.connected = true; p.socketId = socket.id;
@@ -418,10 +433,10 @@ io.on('connection', socket => {
     ack(cb, { ok: true, pid, code: room.code });
     broadcast(room);
   });
-  socket.on('player:char', dir => {
+  socket.on('player:look', raw => {
     const [room, p] = me(); if (!p || (room.phase !== 'lobby' && room.phase !== 'end')) return;
-    const d = dir < 0 ? -1 : 1;
-    p.char = freeChar(room, p.char + d, d, p);
+    const l = cleanLook(raw); if (!l) return;
+    p.look = l;
     broadcast(room);
   });
   socket.on('player:leave', () => {

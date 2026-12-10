@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three/three.module.js" } }</script>
 </head>
 <body>
 <main class="phone">
@@ -29,10 +30,13 @@
       <span class="sc" id="myscore">0</span>
     </div>
     <div class="status" id="status" aria-live="polite"></div>
-    <div class="charpick" id="charpick" hidden>
-      <button class="arrow" id="cprev" aria-label="Poprzednia postać">◀</button>
-      <div class="cp"><span class="cpe" id="cpe"></span><span><b id="cpn"></b><small id="cpt"></small></span></div>
-      <button class="arrow" id="cnext" aria-label="Następna postać">▶</button>
+    <div class="creator" id="creator" hidden>
+      <div class="cview"><canvas id="cv" aria-label="Podgląd twojej postaci"></canvas>
+        <p class="hint" id="cvhint">Przeciągnij, by obrócić · dotknij, by się ucieszyć</p></div>
+      <div class="presets" id="presets" aria-label="Gotowe postacie"></div>
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="opts" id="opts"></div>
+      <button class="btn ghost sm" id="rand">🎲 Losuj wygląd</button>
     </div>
     <div class="victims" id="victims" hidden></div>
     <div class="pad" id="pad">
@@ -47,7 +51,7 @@
   </section>
 </main>
 <script src="/socket.io/socket.io.js"></script>
-<script src="/chars.js"></script>
 <script src="/play.js"></script>
+<script type="module" src="/creator.js"></script>
 </body>
 </html>

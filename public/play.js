@@ -21,9 +21,13 @@ function vib(p) { try { navigator.vibrate && navigator.vibrate(p); } catch (e) {
 async function keepAwake() { try { wake = await navigator.wakeLock.request('screen'); } catch (e) {} }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && joined) keepAwake(); });
 
+function savedLook() { try { return JSON.parse(store.get('buzz_look') || 'null'); } catch (e) { return null; } }
 function join(code, name, cb) {
-  socket.emit('player:join', { code, name, pid }, r => cb && cb(r));
+  socket.emit('player:join', { code, name, pid, look: savedLook() }, r => cb && cb(r));
 }
+// Kreator postaci (creator.js) zgłasza nowy wygląd – zapamiętujemy go też na następne gry.
+window.addEventListener('look:set', e => { store.set('buzz_look', JSON.stringify(e.detail)); socket.emit('player:look', e.detail); });
+window.addEventListener('creator:ready', () => S && render());
 // Po odświeżeniu strony spróbuj od razu wrócić do ostatniego pokoju.
 const lastCode = store.get('buzz_code'), lastName = store.get('buzz_name');
 if (lastCode && lastName && (!params.get('code') || params.get('code').toUpperCase() === lastCode)) {
@@ -74,7 +78,6 @@ function feedback(a, b) {
   if (b.phase !== a.phase && ['intro', 'bet', 'finalists'].includes(b.phase)) vib(30);
 }
 
-const CHARS = window.CHARS;
 const btns = [...document.querySelectorAll('.cb')];
 function setButtons(on, labels) {
   btns.forEach((b, k) => {
@@ -88,8 +91,7 @@ function setButtons(on, labels) {
 function render() {
   const me = S.players.find(p => p.id === pid);
   if (!me) return backToJoin('Wypadłeś z pokoju – dołącz ponownie.');
-  const ch = CHARS[me.char] || CHARS[0];
-  $('#myav').style.background = me.color; $('#myav').textContent = ch.emoji;
+  $('#myav').style.background = me.color; $('#myav').textContent = me.name.slice(0, 1).toUpperCase();
   $('#myname').textContent = me.name;
 
   const type = S.round && S.round.type, ph = S.phase, fin = S.finalists || [];
@@ -103,14 +105,13 @@ function render() {
   $('#vip').hidden = !(isVip && lobbyish);
   $('#start').textContent = ph === 'end' ? 'Zagraj jeszcze raz' : 'Zaczynamy!';
   $('#leave').hidden = !lobbyish;
-  $('#charpick').hidden = !lobbyish;
-  $('#cpe').textContent = ch.emoji; $('#cpn').textContent = ch.name; $('#cpt').textContent = ch.title;
+  window.dispatchEvent(new CustomEvent('look:state', { detail: { look: me.look, visible: lobbyish } }));
 
   // lista ofiar dla złodzieja
   const vic = $('#victims');
   const stealing = ph === 'steal' && S.thief === pid;
   vic.hidden = !stealing;
-  $('#pad').hidden = stealing;
+  $('#pad').hidden = stealing || lobbyish;
   if (stealing) {
     const key = S.players.map(p => p.id + p.score).join();
     if (vic.dataset.key !== key) {
@@ -120,7 +121,7 @@ function render() {
     }
   } else vic.dataset.key = '';
 
-  if (ph === 'lobby') st = isVip ? `Pokój ${S.code}. Wybierz postać, a gdy wszyscy dołączą – „Zaczynamy!”` : `Pokój ${S.code}. Wybierz postać i czekaj na start…`;
+  if (ph === 'lobby') st = isVip ? `Pokój ${S.code}. Stwórz postać, a gdy wszyscy dołączą – „Zaczynamy!”` : `Pokój ${S.code}. Stwórz postać i czekaj na start…`;
   else if (ph === 'intro') st = `Runda ${S.round.no}: ${S.round.name}!`;
   else if (ph === 'end') {
     const won = S.winner === pid, fan = S.fans.includes(pid);
@@ -164,8 +165,6 @@ function render() {
   $('#status').textContent = st;
 }
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-$('#cprev').onclick = () => socket.emit('player:char', -1);
-$('#cnext').onclick = () => socket.emit('player:char', 1);
 
 $('#red').addEventListener('pointerdown', e => {
   e.preventDefault(); if ($('#red').disabled) return;

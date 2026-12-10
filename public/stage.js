@@ -1,7 +1,7 @@
 // Scena 3D studia: pulpity, 10 postaci, wieże finału i podium. Rysowana pod interfejsem TV.
 import * as THREE from 'three';
-
-const CHARS = window.CHARS;
+import { buildCharacter as buildPostac } from '/postac.js';
+import { resolveLook } from '/look.js';
 const STEP_H = 0.28;          // wysokość jednego szczebla w finale
 const TAU = Math.PI * 2;
 
@@ -41,144 +41,32 @@ function ball(r, mat, x, y, z, parent, sx = 1, sy = 1, sz = 1) {
   const m = mesh(G.sphere, mat, x, y, z, parent); m.scale.set(r * sx, r * sy, r * sz); return m;
 }
 
-/* ---------- postać ---------- */
-function buildCharacter(ci) {
-  const c = CHARS[ci] || CHARS[0];
-  const skin = toon(c.skin), shirt = toon(c.shirt), pants = toon(c.pants), hair = toon(c.hair);
-  const dark = toon('#1b1b22'), white = toon('#ffffff');
-  const root = new THREE.Group(), body = new THREE.Group();
-  root.add(body);
-
-  // nogi i buty
-  for (const sx of [-1, 1]) {
-    mesh(G.capsule(0.095, 0.42), pants, sx * 0.12, 0.34, 0, body);
-    mesh(G.box(0.17, 0.09, 0.28), dark, sx * 0.12, 0.05, 0.05, body);
-  }
-  // tułów
-  const torso = mesh(G.capsule(0.28, 0.36), shirt, 0, 0.95, 0, body);
-  torso.scale.set(1, 1, 0.78);
-  // ręce na zawiasach w barkach
-  const arms = [-1, 1].map(sx => {
-    const pivot = new THREE.Group(); pivot.position.set(sx * 0.33, 1.27, 0); body.add(pivot);
-    mesh(G.capsule(0.075, 0.36), shirt, 0, -0.24, 0, pivot);
-    ball(0.09, ci === 4 ? toon('#5d6873') : skin, 0, -0.52, 0, pivot);
-    return pivot;
+/* ---------- postać (postac.js) ---------- */
+const CS = 0.82;   // skala postaci z kreatora względem sceny
+// Buduje postać z kreatora: materiały zamienia na rysunkowe (jak reszta studia),
+// pulpit z postac.js usuwa (scena ma własny), a do pozowania wystawia jej stawy.
+function buildCharacter(look) {
+  const cfg = resolveLook(look);
+  const built = buildPostac(THREE, cfg);
+  built.root.remove(built.podium);
+  built.root.traverse(o => {
+    if (!o.isMesh) return;
+    const m = o.material;
+    if (m.emissiveIntensity > 0 && m.emissive && m.emissive.getHex()) return;
+    o.material = toon('#' + m.color.getHexString(), m.side === THREE.DoubleSide ? { side: THREE.DoubleSide } : {});
+    m.dispose();
   });
-  // głowa
-  const head = new THREE.Group(); head.position.set(0, 1.42, 0); body.add(head);
-  mesh(G.cyl(0.09, 0.1, 0.12), skin, 0, 0.02, 0, head);
-  const robot = c.id === 'robot';
-  if (robot) {
-    mesh(G.box(0.56, 0.5, 0.5), toon('#c3ccd6'), 0, 0.33, 0, head);
-  } else ball(0.3, skin, 0, 0.33, 0, head);
-  // oczy
-  const eyes = new THREE.Group(); eyes.position.set(0, 0.37, robot ? 0.25 : 0.24); head.add(eyes);
-  for (const sx of [-1, 1]) {
-    if (robot) mesh(G.box(0.12, 0.08, 0.02), glow('#3ee6ff', 2.2), sx * 0.12, 0, 0.01, eyes);
-    else {
-      ball(0.075, white, sx * 0.1, 0, 0, eyes, 1, 1.15, 0.6);
-      ball(0.038, dark, sx * 0.1, -0.005, 0.045, eyes);
-    }
-  }
-  // nos i usta
-  if (!robot) ball(0.045, skin, 0, 0.29, 0.3, head);
-  const mouth = mesh(G.torus(0.075, 0.018, Math.PI), robot ? glow('#3ee6ff', 1.6) : toon('#7a2230'), 0, 0.2, robot ? 0.26 : 0.27, head);
-
-  const hairCap = (col = hair, tilt = -0.25, r = 0.315) => { const h = mesh(G.cap(r), col, 0, 0.35, -0.01, head); h.rotation.x = tilt; return h; };
-  const mustache = col => { for (const sx of [-1, 1]) { const m = mesh(G.capsule(0.03, 0.09), col, sx * 0.065, 0.245, 0.285, head); m.rotation.z = sx * 1.25; } };
-
-  switch (c.id) {
-    case 'astro': {
-      hairCap();
-      const helmet = new THREE.Mesh(G.sphere, new THREE.MeshPhysicalMaterial({ color: '#cfe8ff', transparent: true, opacity: 0.22, roughness: 0.05, metalness: 0, depthWrite: false }));
-      helmet.scale.setScalar(0.44); helmet.position.set(0, 0.33, 0); head.add(helmet);
-      const ring = mesh(G.torus(0.3, 0.05), toon('#9aa7b5'), 0, 0.03, 0, head); ring.rotation.x = Math.PI / 2;
-      mesh(G.box(0.42, 0.5, 0.2), toon('#d7dde5'), 0, 1.0, -0.27, body);
-      mesh(G.box(0.16, 0.1, 0.02), glow('#ff4d6d', 1.2), -0.1, 1.08, 0.23, body);
-      mesh(G.box(0.08, 0.1, 0.02), glow('#3ee6ff', 1.2), 0.1, 1.08, 0.23, body);
-      break;
-    }
-    case 'pirate': {
-      const band = hairCap(toon('#1f1f26'), -0.15, 0.32);
-      band.scale.set(1, 0.9, 1);
-      for (let k = 0; k < 5; k++) ball(0.025, white, Math.cos(k * 1.3) * 0.2, 0.55 + (k % 2) * 0.05, Math.sin(k * 1.3) * 0.15 + 0.08, head);
-      const knot = mesh(G.cone(0.07, 0.2), toon('#1f1f26'), 0.02, 0.4, -0.33, head); knot.rotation.x = -2.2;
-      mesh(G.cyl(0.07, 0.07, 0.02), dark, 0.1, 0.37, 0.3, head).rotation.x = Math.PI / 2;
-      const strap = mesh(G.torus(0.31, 0.012), dark, 0, 0.42, 0, head); strap.rotation.set(Math.PI / 2 - 0.35, 0, 0.35);
-      ball(0.17, hair, 0, 0.13, 0.17, head, 1, 0.85, 0.8);
-      mesh(G.torus(0.03, 0.008), toon('#ffcf40'), -0.3, 0.23, 0.02, head).rotation.y = Math.PI / 2;
-      break;
-    }
-    case 'chef': {
-      mesh(G.cyl(0.25, 0.23, 0.32), white, 0, 0.66, -0.02, head);
-      ball(0.3, white, 0, 0.86, -0.02, head, 1, 0.62, 1);
-      hairCap(hair, -0.6, 0.31);
-      mustache(dark);
-      const tie = mesh(G.cone(0.09, 0.18), toon('#d62d3c'), 0, 1.3, 0.2, body); tie.rotation.x = Math.PI;
-      break;
-    }
-    case 'rock': {
-      hairCap();
-      for (let k = 0; k < 7; k++) {
-        const a = -0.9 + k * 0.3, sp = mesh(G.cone(0.08, 0.3, 10), hair, Math.sin(a) * 0.22, 0.6 + Math.cos(a) * 0.05, -0.05 - Math.abs(a) * 0.05, head);
-        sp.rotation.z = -a * 0.8; sp.rotation.x = -0.3;
-      }
-      for (const sx of [-1, 1]) mesh(G.box(0.17, 0.09, 0.03), dark, sx * 0.1, 0.375, 0.29, head);
-      mesh(G.box(0.08, 0.02, 0.02), dark, 0, 0.39, 0.3, head);
-      mesh(G.torus(0.035, 0.01), toon('#ffcf40'), 0.3, 0.24, 0.02, head).rotation.y = Math.PI / 2;
-      for (let k = 0; k < 4; k++) ball(0.03, toon('#cfd6df'), -0.12 + k * 0.08, 1.28, 0.21, body);
-      break;
-    }
-    case 'robot': {
-      mesh(G.cyl(0.015, 0.015, 0.25), toon('#7f8c99'), 0, 0.7, 0, head);
-      ball(0.05, glow('#ff4d6d', 2), 0, 0.84, 0, head);
-      for (const sx of [-1, 1]) mesh(G.cyl(0.07, 0.07, 0.06), toon('#7f8c99'), sx * 0.3, 0.33, 0, head).rotation.z = Math.PI / 2;
-      mesh(G.box(0.3, 0.2, 0.02), glow('#3ee6ff', 0.6), 0, 1.02, 0.22, body);
-      break;
-    }
-    case 'wizard': {
-      hairCap(hair, -0.1, 0.32);
-      ball(0.27, hair, 0, 0.2, -0.12, head, 1.05, 1.2, 0.6);
-      mesh(G.cyl(0.42, 0.42, 0.03), shirt, 0, 0.56, 0, head);
-      const hat = mesh(G.cone(0.27, 0.62), shirt, 0, 0.88, -0.03, head); hat.rotation.x = -0.18;
-      const star = mesh(new THREE.OctahedronGeometry(0.07), glow('#ffd12a', 1.4), 0.12, 0.8, 0.17, head); star.userData.spin = true;
-      break;
-    }
-    case 'detect': {
-      hairCap();
-      mesh(G.cyl(0.42, 0.42, 0.03), toon('#4a3a2a'), 0, 0.56, 0, head);
-      mesh(G.cyl(0.24, 0.27, 0.22), toon('#4a3a2a'), 0, 0.67, 0, head);
-      mesh(G.cyl(0.272, 0.272, 0.05), dark, 0, 0.6, 0, head);
-      mustache(hair);
-      for (const sx of [-1, 1]) { const l = mesh(G.box(0.12, 0.3, 0.04), toon('#b0915f'), sx * 0.13, 1.18, 0.2, body); l.rotation.z = sx * 0.35; }
-      break;
-    }
-    case 'sport': {
-      hairCap(hair, -0.3, 0.31);
-      const hb = mesh(G.torus(0.305, 0.035), toon('#e8262d'), 0, 0.46, 0, head); hb.rotation.x = Math.PI / 2 - 0.12;
-      mesh(G.box(0.16, 0.16, 0.02), white, 0, 1.08, 0.23, body);
-      for (const sx of [-1, 1]) mesh(G.box(0.03, 0.5, 0.02), white, sx * 0.18, 0.95, 0.22, body);
-      break;
-    }
-    case 'granny': {
-      hairCap(hair, -0.2, 0.32);
-      ball(0.13, hair, 0, 0.6, -0.2, head);
-      for (const sx of [-1, 1]) mesh(G.torus(0.065, 0.012), toon('#6b4a2e'), sx * 0.1, 0.37, 0.3, head);
-      mesh(G.box(0.07, 0.015, 0.015), toon('#6b4a2e'), 0, 0.38, 0.31, head);
-      for (let k = 0; k < 9; k++) { const a = Math.PI * (0.15 + 0.7 * k / 8); ball(0.025, white, Math.cos(a) * 0.17, 1.33 - Math.sin(a) * 0.08, 0.14 + Math.sin(a) * 0.06, body); }
-      break;
-    }
-    case 'cowboy': {
-      hairCap();
-      const brim = mesh(G.cyl(0.5, 0.5, 0.03), toon('#8a5a2b'), 0, 0.57, 0, head); brim.scale.set(1, 1, 0.82);
-      mesh(G.cyl(0.22, 0.27, 0.26), toon('#8a5a2b'), 0, 0.7, 0, head);
-      mesh(G.cyl(0.272, 0.272, 0.04), toon('#3b2414'), 0, 0.6, 0, head);
-      const nk = mesh(G.cone(0.14, 0.2), toon('#d62d3c'), 0, 1.3, 0.18, body); nk.rotation.x = Math.PI + 0.3;
-      for (const sx of [-1, 1]) mesh(G.box(0.16, 0.45, 0.04), toon('#6b4226'), sx * 0.15, 1.0, 0.21, body);
-      break;
-    }
-  }
-  return { root, body, head, eyes, mouth, arms, ci };
+  const root = new THREE.Group(); root.add(built.root); built.root.scale.setScalar(CS);
+  const get = n => built.root.getObjectByName(n);
+  const mouth = get('Mouth');
+  return {
+    root, body: get('Body'), head: get('Head'), mouth, mouthRotX: mouth.rotation.x,
+    arms: [get('ArmR'), get('ArmL')], elbows: [get('ElbowR'), get('ElbowL')],
+    eyes: [get('EyeR'), get('EyeL')], cheer: cfg.cheer
+  };
+}
+function disposeCharacter(ch) {
+  ch.root.traverse(o => { if (o.isMesh) o.geometry.dispose(); });
 }
 
 /* ---------- pulpit ---------- */
@@ -187,18 +75,19 @@ function labelTexture() {
   const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
   return { cv, t };
 }
+const POD_H = 0.68;   // wysokość pulpitu (do blatu)
 function buildPodium(color) {
-  const g = new THREE.Group();
-  const shell = mesh(G.box(1.0, 1.0, 0.6), toon('#16243a'), 0, 0.5, 0, g);
+  const g = new THREE.Group(), h = POD_H;
+  const shell = mesh(G.box(1.1, h, 0.6), toon('#16243a'), 0, h / 2, 0, g);
   shell.receiveShadow = true;
-  mesh(G.box(1.12, 0.08, 0.7), toon('#0c1524'), 0, 1.04, 0.02, g);
+  mesh(G.box(1.22, 0.08, 0.7), toon('#0c1524'), 0, h + 0.04, 0.02, g);
   const panelMat = new THREE.MeshStandardMaterial({ color: '#111', emissive: color, emissiveIntensity: 0.9 });
-  const panel = mesh(G.box(0.86, 0.5, 0.02), panelMat, 0, 0.58, 0.305, g);
+  const panel = mesh(G.box(0.94, h * 0.5, 0.02), panelMat, 0, h * 0.58, 0.305, g);
   const stripMat = new THREE.MeshStandardMaterial({ color: '#000', emissive: color, emissiveIntensity: 1.2 });
-  mesh(G.box(1.0, 0.06, 0.02), stripMat, 0, 0.1, 0.305, g);
-  mesh(G.cyl(0.15, 0.17, 0.06), toon('#111'), 0, 1.11, 0.12, g);
+  mesh(G.box(1.1, 0.05, 0.02), stripMat, 0, 0.08, 0.305, g);
+  mesh(G.cyl(0.15, 0.17, 0.06), toon('#111'), 0.3, h + 0.11, 0.08, g);
   const btnMat = new THREE.MeshStandardMaterial({ color: '#c8121a', emissive: '#ff2a32', emissiveIntensity: 0.25, roughness: 0.3 });
-  const btn = mesh(G.cap(0.13), btnMat, 0, 1.13, 0.12, g);
+  const btn = mesh(G.cap(0.13), btnMat, 0.3, h + 0.13, 0.08, g);
   return { g, panelMat, stripMat, btn, btnMat };
 }
 
@@ -237,40 +126,50 @@ function buildFinish() {
 }
 
 /* ---------- pozy ---------- */
+const POD_Z = 0.65;   // pulpit przed postacią
 const LAB = {
-  desk: { y: 0.58, z: 0.8, half: 0.47, anchor: 'center' },
+  desk: { y: POD_H * 0.58, z: POD_Z + 0.31, half: 0.5, anchor: 'center' },
   feet: { y: -0.14, z: 0.5, half: 0.62, anchor: 'top' },
-  head: { y: 2.3, z: 0, half: 0.5, anchor: 'bottom' }
+  head: { y: 2.6, z: 0, half: 0.5, anchor: 'bottom' }
 };
-const BASE = { y: 0, x: 0, lean: 0, rotY: 0, hx: 0, hy: 0, hz: 0, lx: -1.15, lz: -0.15, rx: -1.15, rz: 0.15, smile: 0.6 };
+// l* – ręka po lewej stronie ekranu (ArmR postaci), r* – po prawej (ArmL); *e – łokieć.
+const BASE = { y: 0, x: 0, lean: 0, rotY: 0, hx: 0, hy: 0, hz: 0, lx: -0.95, lz: -0.12, le: -0.5, rx: -0.95, rz: 0.12, re: -0.5, smile: 0.6 };
+// Cieszynka wybrana w kreatorze -> poza na scenie.
+const CHEER = { rece: 'happy', piesc: 'fist', taniec: 'dance', oklaski: 'clap', obrot: 'spin', machanie: 'wave' };
 function pose(mood, t, ph, desk) {
   const p = { ...BASE };
-  if (!desk) { p.lx = p.rx = -0.12; p.lz = -0.14; p.rz = 0.14; }
-  const s = Math.sin;
+  if (!desk) { p.lx = p.rx = -0.12; p.le = p.re = -0.2; }
+  const s = Math.sin, up = (k = 0) => { p.lx = p.rx = -2.8 + k; p.lz = -0.35; p.rz = 0.35; p.le = p.re = 0; };
   p.y = 0.015 * s(2 * t + ph); p.hy = 0.15 * s(0.5 * t + ph); p.hz = 0.05 * s(0.7 * t + ph);
   switch (mood) {
     case 'think':
-      p.hz = 0.22 + 0.04 * s(t * 1.5 + ph); p.hx = -0.12; p.rx = -2.3; p.rz = -0.55; p.smile = 0.05; break;
+      p.hz = 0.22 + 0.04 * s(t * 1.5 + ph); p.hx = -0.12; p.rx = -0.6; p.rz = -0.3; p.re = -2.2; p.smile = 0.05; break;
     case 'answered':
       p.hx = 0.08 * s(4 * t + ph); p.smile = 0.8; break;
     case 'buzz':
-      p.lean = 0.15; p.rx = -1.25 + 0.3 * Math.abs(s(14 * t)); p.rz = 0.05; p.smile = 1; p.y = 0.02 * Math.abs(s(14 * t)); break;
+      p.lean = 0.12; p.rx = -1.25 + 0.35 * Math.abs(s(14 * t)); p.re = -0.25; p.rz = 0.05; p.smile = 1; p.y = 0.02 * Math.abs(s(14 * t)); break;
     case 'happy':
-      p.y = 0.2 * Math.abs(s(7 * t + ph)); p.lx = -2.9 + 0.2 * s(10 * t); p.rx = -2.9 - 0.2 * s(10 * t); p.lz = -0.4; p.rz = 0.4; p.hx = -0.2; p.smile = 1; break;
+      up(0.2 * s(10 * t)); p.y = 0.16 * Math.abs(s(7 * t + ph)); p.hx = -0.2; p.smile = 1; break;
+    case 'fist':
+      p.rx = -2.5 + 0.35 * s(12 * t); p.rz = 0.25; p.re = -1.4 + 0.3 * s(12 * t); p.y = 0.06 * Math.abs(s(12 * t)); p.hx = -0.2; p.smile = 1; break;
+    case 'spin': {
+      const u = (t * 0.55 + ph) % 1, k = Math.min(1, u / 0.5);
+      up(); p.rotY = u < 0.5 ? TAU * k * k * (3 - 2 * k) : 0; p.y = u < 0.5 ? 0.3 * s(Math.PI * k) : 0; p.smile = 1; break;
+    }
     case 'sad':
-      p.y = -0.04; p.hx = 0.45; p.hy = 0; p.lean = 0.1; p.lx = p.rx = desk ? -0.9 : -0.05; p.lz = -0.05; p.rz = 0.05; p.smile = -1; break;
+      p.y = -0.04; p.hx = 0.45; p.hy = 0; p.lean = 0.1; if (desk) { p.lx = p.rx = -0.6; p.le = p.re = -0.3; } p.smile = -1; break;
     case 'robbed':
-      p.x = 0.035 * s(40 * t); p.hx = 0.1; p.hz = 0.12 * s(9 * t); p.lx = p.rx = -0.9; p.lz = -0.75; p.rz = 0.75; p.smile = -1; break;
+      p.x = 0.035 * s(40 * t); p.hx = 0.1; p.hz = 0.12 * s(9 * t); p.lx = p.rx = -0.6; p.lz = -0.9; p.rz = 0.9; p.le = p.re = -0.9; p.smile = -1; break;
     case 'thief':
-      p.y = 0.03 * Math.abs(s(10 * t)); p.hx = -0.2; p.lx = p.rx = -1.55; p.lz = 0.3 + 0.15 * s(12 * t); p.rz = -0.3 - 0.15 * s(12 * t); p.smile = 1; break;
+      p.y = 0.03 * Math.abs(s(10 * t)); p.hx = -0.2; p.lx = p.rx = -1.3; p.le = p.re = -0.9; p.lz = 0.35 + 0.12 * s(12 * t); p.rz = -0.35 - 0.12 * s(12 * t); p.smile = 1; break;
     case 'dance':
-      p.rotY = 0.5 * s(3 * t); p.y = 0.16 * Math.abs(s(6 * t)); p.lx = -2.8 + 0.4 * s(6 * t); p.rx = -2.8 - 0.4 * s(6 * t); p.lz = -0.4; p.rz = 0.4; p.hz = 0.2 * s(6 * t); p.smile = 1; break;
+      up(0.4 * s(6 * t)); p.rx = -2.8 - 0.4 * s(6 * t); p.rotY = 0.5 * s(3 * t); p.y = 0.14 * Math.abs(s(6 * t)); p.hz = 0.2 * s(6 * t); p.smile = 1; break;
     case 'clap': {
       const k = 0.28 + 0.2 * s(16 * t + ph);
-      p.lx = p.rx = -1.4; p.lz = k; p.rz = -k; p.smile = 0.9; p.y = 0.02 * Math.abs(s(8 * t)); break;
+      p.lx = p.rx = -1.25; p.le = p.re = -0.75; p.lz = k; p.rz = -k; p.smile = 0.9; p.y = 0.02 * Math.abs(s(8 * t)); break;
     }
     case 'wave':
-      p.rx = -2.9; p.rz = 0.45 + 0.35 * s(9 * t + ph); p.smile = 1; p.hz = 0.1 * s(3 * t); break;
+      p.rx = -0.2; p.rz = 2.2 + 0.35 * s(9 * t + ph); p.re = 0; p.smile = 1; p.hz = 0.1 * s(3 * t); break;
   }
   return p;
 }
@@ -392,18 +291,19 @@ export function createStage(canvas, labelsEl) {
   const camLook = new THREE.Vector3(0, 2, 0);
 
   function makeActor(p) {
-    const a = { id: p.id, ci: -1, mood: 'idle', joined: performance.now(), ph: Math.random() * TAU, cur: { ...BASE }, light: null };
+    const a = { id: p.id, lookKey: null, changed: 0, mood: 'idle', joined: performance.now(), ph: Math.random() * TAU, cur: { ...BASE }, light: null };
     a.group = new THREE.Group(); scene.add(a.group);
-    a.podium = buildPodium(p.color); a.podium.g.position.z = 0.48; a.group.add(a.podium.g);
+    a.podium = buildPodium(p.color); a.podium.g.position.z = POD_Z; a.group.add(a.podium.g);
     a.label = document.createElement('div'); a.label.className = 'plate'; labelsEl.appendChild(a.label);
     a.pos = new THREE.Vector3(); a.goal = new THREE.Vector3(); a.rotY = 0; a.goalRot = 0; a.scale = 1; a.goalScale = 1;
     a.desk = true; a.first = true;
     return a;
   }
-  function setChar(a, ci) {
-    if (a.ci === ci) return;
-    if (a.ch) a.group.remove(a.ch.root);
-    a.ch = buildCharacter(ci); a.ci = ci; a.group.add(a.ch.root);
+  function setLook(a, look) {
+    const key = JSON.stringify(look || {});
+    if (a.lookKey === key) return;
+    if (a.ch) { a.group.remove(a.ch.root); disposeCharacter(a.ch); a.changed = performance.now(); }
+    a.ch = buildCharacter(look); a.lookKey = key; a.group.add(a.ch.root);
   }
 
   /* ---------- rozmieszczenie ---------- */
@@ -465,7 +365,7 @@ export function createStage(canvas, labelsEl) {
   function moodFor(p, S, now, a) {
     const ph = S.phase, t = S.round && S.round.type, fin = S.finalists || [];
     const inFinal = fin.length && (t === 'final' || ph === 'finalists');
-    if (ph === 'lobby') return now - a.joined < 2600 ? 'wave' : 'idle';
+    if (ph === 'lobby' || (ph === 'end' && now - a.changed < 2400)) return now - a.changed < 2400 ? 'happy' : now - a.joined < 2600 ? 'wave' : 'idle';
     if (ph === 'end') {
       if (p.id === S.winner) return 'dance';
       if (S.fans.includes(p.id)) return 'happy';
@@ -512,7 +412,7 @@ export function createStage(canvas, labelsEl) {
       seen.add(p.id);
       let a = actors.get(p.id);
       if (!a) { a = makeActor(p); actors.set(p.id, a); }
-      setChar(a, p.char);
+      setLook(a, p.look);
       a.podium.panelMat.emissive.set(p.color);
       a.p = p;
       const html = labelHtml(p, S);
@@ -601,18 +501,22 @@ export function createStage(canvas, labelsEl) {
       a.pos.lerp(a.goal, k * 0.8); a.rotY += (a.goalRot - a.rotY) * k; a.scale += (a.goalScale - a.scale) * k;
       a.group.position.copy(a.pos);
       if (layout === 'final' && a.tower >= 0 && towers[a.tower]) towers[a.tower].lift.position.y = a.pos.y - 0.04; a.group.rotation.y = a.rotY; a.group.scale.setScalar(a.scale);
+      const ch = a.ch;
       a.mood = S ? moodFor(a.p, S, now, a) : 'idle';
+      if (a.mood === 'happy' || a.mood === 'dance') a.mood = CHEER[ch.cheer] || a.mood;
       const g = pose(a.mood, t, a.ph, a.desk), c = a.cur;
       for (const key in g) c[key] += (g[key] - c[key]) * k;
-      const ch = a.ch;
+      if (a.mood === 'spin') c.rotY = g.rotY;       // obrót bez cofania przy przejściu 360° -> 0°
+      else if (Math.abs(c.rotY) > Math.PI) c.rotY %= TAU;
       ch.body.position.set(c.x, c.y, 0); ch.body.rotation.set(c.lean, c.rotY, 0);
       ch.head.rotation.set(c.hx, c.hy, c.hz);
       ch.arms[0].rotation.set(c.lx, 0, c.lz); ch.arms[1].rotation.set(c.rx, 0, c.rz);
-      ch.mouth.rotation.z = c.smile >= 0 ? Math.PI : 0;
-      ch.mouth.scale.set(1, Math.max(0.25, Math.abs(c.smile)), 1);
-      ch.mouth.position.y = c.smile >= 0 ? 0.2 : 0.16;
+      ch.elbows[0].rotation.set(c.le, 0, 0); ch.elbows[1].rotation.set(c.re, 0, 0);
+      const sm = Math.abs(c.smile), open = Math.max(0, sm - 0.85) / 0.15;
+      ch.mouth.rotation.set(ch.mouthRotX, 0, c.smile >= 0 ? 0 : Math.PI);
+      ch.mouth.scale.set(1 + 0.3 * open, 0.25 + 0.4 * sm + 0.6 * open, 1);
       const blink = ((t + a.ph * 3) % 4.2) < 0.12;
-      ch.eyes.scale.y = blink ? 0.12 : 1;
+      ch.eyes.forEach(e => { e.scale.y = blink ? 0.08 : 1; });
       if (a.desk && S) {
         const col = deskColor(a.p, S, now);
         a.podium.stripMat.emissive.set(col);

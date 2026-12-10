@@ -3,7 +3,7 @@
 Teleturniej w stylu Buzz z PS2: telewizor pokazuje pytania, a telefony są kontrolerami (czerwony buzzer + 4 kolory).
 Gracze dołączają kodem pokoju albo skanując kod QR z ekranu.
 
-Od 1 do 10 graczy. Każdy gra jedną z 10 postaci 3D, które stoją przy pulpitach w studiu na ekranie TV (postać wybiera się strzałkami na telefonie w poczekalni).
+Od 1 do 10 graczy. Każdy przed grą tworzy na telefonie własną postać 3D: wybiera gotowy wzór (10 postaci) i zmienia twarz, fryzurę, czapkę, strój, kolory, posturę i sposób cieszenia się. Postać obraca się palcem, a dotknięcie odtwarza jej radość. Wygląd jest zapamiętywany w telefonie na kolejne gry, a postacie stoją przy pulpitach w studiu na ekranie TV.
 
 ## Rundy
 
@@ -71,7 +71,9 @@ Losowanie bierze najpierw pytania, które jeszcze nie padły, a gdy na danym poz
 - `server.js` – serwer (Express + Socket.IO): pokoje, zasady rund, punktacja, liczniki czasu.
 - `public/tv.*` – ekran telewizora (interfejs nad sceną).
 - `public/stage.js` – scena 3D (three.js): studio, pulpity, postacie i ich animacje, drabiny finału, podium.
-- `public/chars.js` – lista 10 postaci (wspólna dla TV i telefonu).
+- `public/postac.js` – konfigurowalny model postaci (opcje, palety, gotowe wzory, animacje).
+- `public/look.js` – zamiana wyglądu gracza (`{p: wzór, ...zmiany}`) na pełną konfigurację postaci.
+- `public/creator.js` – kreator postaci na telefonie (podgląd 3D, zakładki, kolory, losowanie).
 - `public/play.*` – kontroler na telefon.
 - `public/style.css` – wspólny wygląd.
 

@@ -102,11 +102,28 @@ background:radial-gradient(circle at 35% 30%,#ff8a8e 0 12%,#ff3b42 30%,#b5121a 7
 .vip .btn{width:100%}
 
 .cb span{font-weight:700;font-size:20px;color:#061a2e;text-shadow:0 1px 0 #fff6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;padding:0 14px}
-.charpick{display:flex;align-items:center;gap:10px;width:min(320px,100%);margin:0 0 14px}
-.charpick .cp{flex:1;display:flex;align-items:center;gap:12px;background:#0a223d;border:2px solid var(--line);border-radius:18px;padding:8px 12px}
-.charpick .cpe{font-size:40px;line-height:1}
-.charpick b{display:block;font-size:20px}.charpick small{color:var(--mut);font-size:15px}
-.arrow{width:48px;height:48px;border-radius:50%;background:#123a63;font-size:20px;flex:none}
+/* kreator postaci */
+.creator{width:100%;display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.creator[hidden]{display:none}
+.cview{position:relative;border-radius:22px;border:2px solid var(--line);background:radial-gradient(circle at 50% 35%,#1d4d7d,#0a223d 70%);overflow:hidden}
+.cview canvas{display:block;width:100%;height:min(38vh,280px);touch-action:none;cursor:grab}
+.cview .hint{position:absolute;left:0;right:0;bottom:6px;margin:0;text-align:center;font-size:13px;color:var(--mut);pointer-events:none}
+.presets{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.presets button{flex:none;padding:8px 14px;border-radius:999px;background:#0a223d;border:2px solid var(--line);font-weight:600;font-size:15px}
+.presets button.on,.tabs button.on{background:var(--yellow);border-color:var(--yellow);color:#1b1400}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.tabs button{padding:9px 4px;border-radius:14px;background:#123a63;border:2px solid transparent;font-weight:600;font-size:15px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.orow{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0a223d;border:2px solid var(--line);border-radius:16px;padding:6px 8px 6px 14px;min-height:56px}
+.orow .ol{font-weight:600;color:var(--mut);font-size:15px}
+.ostep{display:flex;align-items:center;gap:6px}
+.ostep b{min-width:118px;text-align:center;font-size:17px}
+.ostep button{width:44px;height:44px;border-radius:50%;background:#123a63;font-size:24px;line-height:1}
+.orow.col{flex-direction:column;align-items:stretch;gap:6px;padding:8px 10px 10px 14px}
+.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw button{width:34px;height:34px;border-radius:50%;border:2px solid #fff3}
+.sw button.on{outline:3px solid var(--yellow);outline-offset:2px;border-color:#fff}
+.creator #rand{align-self:center}
 .victims{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(320px,100%);margin-bottom:14px}
 .victims button{min-height:54px;border-radius:16px;font-weight:700;font-size:18px;color:#061a2e;padding:6px 10px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

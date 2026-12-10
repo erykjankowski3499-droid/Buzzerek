@@ -4,7 +4,6 @@ const socket = io();
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const COL = ['blue', 'orange', 'green', 'yellow'];
-const CHARS = window.CHARS;
 let S = null, prev = null, offset = 0, joinUrl = '';
 
 /* scena 3D albo – gdy przeglądarka nie ma WebGL – zwykłe kafelki */
@@ -93,8 +92,8 @@ function sounds(a, b) {
   if (cnt(b) > cnt(a)) beep(760, .05);
 }
 
-const byId = id => S.players.find(p => p.id === id) || { name: '?', color: '#888', char: 0 };
-const av = p => `<span class="av" style="background:${p.color}">${esc((CHARS[p.char] || CHARS[0]).emoji)}</span>`;
+const byId = id => S.players.find(p => p.id === id) || { name: '?', color: '#888' };
+const av = p => `<span class="av" style="background:${p.color}">${esc((p.name || '?').slice(0, 1).toUpperCase())}</span>`;
 const nm = p => `<b style="color:${p.color}">${esc(p.name)}</b>`;
 const timer = () => `<div class="bar"><i id="bar"></i></div>`;
 const top = (right = '') => `<div class="top"><b>Runda ${S.round.no} · ${esc(S.round.name)}</b><span>${right}</span></div>`;
