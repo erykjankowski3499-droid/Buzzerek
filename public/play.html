@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061a2e">
+<title>Buzz – kontroler</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="phone">
+  <section id="join" style="width:100%;margin:auto 0">
+    <h1 style="font-size:44px;text-align:center;margin-bottom:18px">Buzz<span>!</span></h1>
+    <form class="card" id="f" autocomplete="off">
+      <label for="code" style="margin-top:0">Kod pokoju z telewizora</label>
+      <input id="code" maxlength="4" inputmode="text" autocapitalize="characters" spellcheck="false" style="text-transform:uppercase;letter-spacing:.2em;font-weight:600">
+      <label for="name">Twoje imię</label>
+      <input id="name" maxlength="12" placeholder="np. Tomek">
+      <button class="btn" type="submit" style="width:100%;margin-top:18px">Dołącz</button>
+      <div class="err" id="err" role="alert"></div>
+    </form>
+  </section>
+
+  <section id="ctl" hidden style="width:100%;display:flex;flex-direction:column;align-items:center">
+    <div class="me">
+      <span class="who2"><span class="av" id="myav"></span><span id="myname"></span></span>
+      <span><span class="lives big" id="mylives" style="display:inline-flex;vertical-align:middle;margin-right:10px"></span><span class="sc" id="myscore">0</span></span>
+    </div>
+    <div class="status" id="status" aria-live="polite"></div>
+    <div class="pad">
+      <button class="red" id="red" aria-label="Czerwony buzzer" disabled></button>
+      <button class="cb blue" data-k="0" aria-label="Niebieski" disabled></button>
+      <button class="cb orange" data-k="1" aria-label="Pomarańczowy" disabled></button>
+      <button class="cb green" data-k="2" aria-label="Zielony" disabled></button>
+      <button class="cb yellow" data-k="3" aria-label="Żółty" disabled></button>
+    </div>
+    <div class="vip" id="vip" hidden><button class="btn" id="start">Zaczynamy!</button></div>
+    <button class="btn ghost" id="leave" style="margin-top:14px" hidden>Wyjdź z pokoju</button>
+  </section>
+</main>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/play.js"></script>
+</body>
+</html>

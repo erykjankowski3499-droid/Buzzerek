@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buzz – ekran TV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="tvwrap">
+  <div class="tv" id="screen"><p class="mut">Łączenie z serwerem…</p></div>
+  <div class="foot">
+    <button class="btn ghost" id="sound">Włącz dźwięk</button>
+    <button class="btn ghost" id="fs">Pełny ekran</button>
+  </div>
+</div>
+<div class="intro" id="intro" hidden><div><h2 id="ititle"></h2><p id="idesc"></p></div></div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/tv.js"></script>
+</body>
+</html>
