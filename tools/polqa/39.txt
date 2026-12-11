@@ -1,0 +1,117 @@
+L|2|W którym mieście znajduje się Uniwersytet Kazimierza Wielkiego?|w Bydgoszczy|w Toruniu|w Krakowie|w Kaliszu
+W|3|Ile lat trwa kadencja szwedzkiego parlamentu (Riksdagu)?|4|3|5|6
+N|2|Jak nazywał się pochodzący z Gdańska fizyk, który wynalazł termometr rtęciowy?|Daniel Gabriel Fahrenheit|Anders Celsjusz|Jan Heweliusz|William Kelvin
+H|1|W którym mieście wznosi się Koloseum, amfiteatr Flawiuszów?|w Rzymie|w Atenach|w Weronie|w Pompejach
+W|3|Jak nazywane jest jednogłośne przyjęcie uchwały bez głosowania?|aklamacja|reasumpcja|absencja|obstrukcja
+H|3|Co oznaczają ostatnie słowa niechętnego chrześcijaństwu cesarza Juliana Apostaty „Galilaee, vicisti!”?|Galilejczyku, zwyciężyłeś!|Boże, wybacz mi!|I ty, Brutusie?|Kości zostały rzucone!
+D|1|Co jest gruczołem odpowiedzialnym za wydzielanie insuliny?|trzustka|wątroba|tarczyca|śledziona
+G|2|W którym państwie leży miasto Marrakesz?|w Maroku|w Algierii|w Tunezji|w Egipcie
+G|2|W którym państwie znajduje się prowincja Syczuan?|w Chinach|w Indiach|w Wietnamie|w Mongolii
+H|3|Jak nazywał się władca francuski, założyciel dynastii Kapetyngów?|Hugo Kapet|Karol Wielki|Pepin Krótki|Filip August
+H|2|Która konstytucja została uchwalona w Polsce wcześniej: marcowa czy kwietniowa?|marcowa|kwietniowa|obie w tym samym roku|żadna nie istniała
+H|3|Z ilu pensów składał się brytyjski szyling?|12|10|20|100
+H|2|Kogo Militiades pokonał w bitwie pod Maratonem?|Persów|Spartan|Macedończyków|Trojan
+M|3|Ile było hor, córek Zeusa i Temidy, przedstawianych jako uosobienie sił natury?|3|5|7|9
+G|2|Jak nazywa się najmniej zaludnione terytorium Europy ze stolicą w Nuuk?|Grenlandia|Islandia|Wyspy Owcze|Svalbard
+J|1|Jak nazywa się dorosłego człowieka nie umiejącego pisać ani czytać?|analfabeta|abiturient|abnegat|ignorant
+Z|2|Endoproteza to proteza umieszczana wewnątrz ciała czy na zewnątrz?|wewnątrz ciała|na zewnątrz ciała|w jamie ustnej|na skórze
+M|1|Jak nazywał się grecki bóg słońca?|Helios|Apollo|Hyperion|Eos
+F|2|Jak nazywał się amerykański aktor, który zagrał główne role w filmach: „Buntownik bez powodu”, „Na wschód od Edenu”?|James Dean|Marlon Brando|Paul Newman|Montgomery Clift
+R|1|Cyklista to motocyklista czy rowerzysta?|rowerzysta|motocyklista|biegacz|kierowca
+N|1|Ile wynosi 3 do potęgi trzeciej?|27|9|18|81
+K|1|Który gatunek literatury tworzył Ezop?|bajki|tragedie|eposy|ody
+M|2|Kto zmarł od zatrutej szaty Dejaniry?|Herakles|Achilles|Jazon|Tezeusz
+Y|1|Który kontynent zamieszkuje ptak o nazwie emu?|Australię|Afrykę|Amerykę Południową|Azję
+H|1|Jak brzmiało imię pięknej egipskiej królowej, o której względy ubiegali się dwaj wielcy wodzowie starożytnego Rzymu – Juliusz Cezar i Marek Antoniusz?|Kleopatra|Nefretete|Hatszepsut|Berenika
+K|2|Jak nazywa się tytułowy bohater powieści Jacka Londona, młody marynarz, który dzięki wytężonej pracy został słynnym, chociaż nieszczęśliwym pisarzem?|Martin Eden|Biały Kieł|Wilk Larsen|Burning Daylight
+J|1|Co należy się diabłu, gdy Pan Bóg dostaje świeczkę?|ogarek|knot|zapałka|popiół
+H|1|Jaką nazwę nosiła flota hiszpańska wysłana w 1588 roku na podbój Anglii?|Wielka Armada|Niezwyciężona Flota|Złota Flota|Święta Liga
+L|1|Nad którą rzeką leży Poznań?|nad Wartą|nad Odrą|nad Notecią|nad Prosną
+W|2|W którym wieku powstał Związek Polaków na Białorusi?|w XX wieku|w XIX wieku|w XXI wieku|w XVIII wieku
+S|2|Jak w tenisie i piłce nożnej nazywa się uderzenie piłki w locie zanim uderzy ziemię?|wolej|lob|slajs|smecz
+P|1|Washington Post to tygodnik czy dziennik?|dziennik|tygodnik|miesięcznik|kwartalnik
+Q|3|Który poeta, satyryk, aktor kabaretowy, autor tekstu piosenki „Jej portret” zmarł w 1988 roku?|Jonasz Kofta|Wojciech Młynarski|Jeremi Przybora|Agnieszka Osiecka
+Q|3|W którym mieście rozgrywa się akcja opery Pucciniego „Turandot”?|w Pekinie|w Tokio|w Szanghaju|w Kioto
+B|2|Jak w ekonomii określa się spadek aktywności życia gospodarczego?|recesja|inflacja|hossa|koniunktura
+S|2|Gdzie odbyły się letnie Igrzyska Olimpijskie w 1984 roku, w których nie brała udziału polska reprezentacja?|w Los Angeles|w Moskwie|w Montrealu|w Seulu
+N|3|Jak nazywa się pogląd tłumaczący procesy geologiczne dawnych epok analogią do dzisiejszych?|aktualizm|katastrofizm|uniformitaryzm|ewolucjonizm
+K|1|Borys Pasternak napisał powieść o losie rosyjskiego inteligenta w latach przed- i porewolucyjnych. Jaki jest jej tytuł?|„Doktor Żywago”|„Cichy Don”|„Mistrz i Małgorzata”|„Wojna i pokój”
+J|2|Lowelas – to tytuł brytyjskich arystokratów czy uwodziciela?|uwodziciela|arystokraty|żołnierza|kupca
+R|2|Jak nazywamy metodę ustalania tożsamości osoby na podstawie badania odcisków palców rąk?|daktyloskopia|grafologia|antropometria|odontologia
+H|3|Jak nazywa się odznaczenie ustanowione w 1981 r. jako wyraz hołdu dla powstańców warszawskich?|Warszawski Krzyż Powstańczy|Krzyż Armii Krajowej|Krzyż Walecznych|Medal za Warszawę
+B|1|Jakim symbolem oznaczany był model fiata zwany w Polsce maluchem?|126p|125p|127p|128p
+H|3|Podkanclerzem którego polskiego króla był kronikarz Janko z Czarnkowa?|Kazimierza Wielkiego|Władysława Łokietka|Ludwika Węgierskiego|Władysława Jagiełły
+E|1|Automat do gry poruszany za pomocą znajdującej się z boku dźwigni to inaczej „jednoręki...”?|bandyta|rycerz|pirat|bankier
+H|3|Do którego państwa należał Szczecin w latach 1630–1713?|do Szwecji|do Prus|do Danii|do Polski
+P|3|Kto był autorem słuchowiska „Serwus, jestem nerwus”?|Maria Czubaszek|Agnieszka Osiecka|Jeremi Przybora|Joanna Kołaczkowska
+I|1|Jak nazywa się urządzenie, za pomocą którego łączyliśmy się z internetem w latach dziewięćdziesiątych?|modem|router|switch|serwer
+H|2|Z której warstwy społecznej wywodzili się żołnierze piechoty wybranieckiej?|z chłopstwa|ze szlachty|z mieszczaństwa|z duchowieństwa
+C|2|Jak nazywa się napój alkoholowy podawany przez posiłkiem dla pobudzenia apetytu?|aperitif|digestif|deser|kompot
+M|2|Jak w mitologii rzymskiej nazywała się bogini wiosennego kwitnienia?|Flora|Fauna|Ceres|Diana
+H|2|Jak nazywał się włoski generał, bojownik o wyzwolenie i zjednoczenie Włoch, który żył w latach 1807–1882?|Giuseppe Garibaldi|Giuseppe Mazzini|Camillo Cavour|Wiktor Emanuel II
+S|2|W którym mieście Irena Szewińska zdobyła swój pierwszy złoty medal olimpijski?|w Tokio|w Meksyku|w Monachium|w Montrealu
+R|2|Po autostradach którego europejskiego państwa można jeździć najszybciej?|w Niemczech|we Francji|we Włoszech|w Austrii
+N|1|Co mierzymy w woltach?|napięcie elektryczne|natężenie prądu|opór|moc
+L|2|W którym województwie leży Puszcza Białostocka?|w podlaskim|w warmińsko-mazurskim|w lubelskim|w mazowieckim
+H|3|W którym roku zmarła Margaret Thatcher?|2013|2007|2010|2016
+P|3|Jak nazywał się dziennikarz, sprawozdawca sportowy TV, propagator akcji „Bieg po zdrowie”?|Tomasz Hopfer|Bohdan Tomaszewski|Jan Ciszewski|Dariusz Szpakowski
+H|3|Jaką funkcję sprawował podczas II wojny światowej admirał Chester Wiliam Nimitz?|dowodził flotą USA na Pacyfiku|był sekretarzem marynarki|dowodził flotą na Atlantyku|był szefem wywiadu
+Z|2|Jak nazywa się chorobliwa skłonność do kradzieży, często drobnych przedmiotów o niewielkiej wartości?|kleptomania|piromania|megalomania|nimfomania
+T|3|W którym wieku odbył się pierwszy sobór nicejski?|w IV wieku|w III wieku|w V wieku|w VI wieku
+H|3|Kto dowodził wojskami niemieckimi w bitwie pod Cedynią?|margrabia Hodon|cesarz Otto I|margrabia Gero|książę Bolesław
+L|1|Jak nazywa się polska pustynia w okolicach Olkusza?|Pustynia Błędowska|Pustynia Siedlecka|Pustynia Kozłowska|Słowiński Park Narodowy
+M|1|W jaki oręż wyposażony był Eros?|w łuk i strzały|w miecz|w trójząb|w młot
+H|2|Jak nazywano zloty czarownic, według wierzeń średniowiecznych i podań ludowych, odbywające się na niezalesionych szczytach gór?|sabat|wiec|szabas|biesiada
+H|3|Jak nazywał się dyplomata, przedstawiciel ZSRR w ONZ, później minister spraw zagranicznych, zwany „Mister Niet”?|Andriej Gromyko|Wiaczesław Mołotow|Eduard Szewardnadze|Nikita Chruszczow
+W|1|Co jest podstawową jednostką pieniężną w Japonii?|jen|juan|won|bat
+Y|3|Czy kruki to ptaki mono-, czy poligamiczne?|monogamiczne|poligamiczne|samotniki|nie tworzą par
+H|3|Ile lotniskowców stracili Japończycy w bitwie o Midway?|4|1|2|3
+H|2|Szare Szeregi to konspiracyjny kryptonim której organizacji?|Związku Harcerstwa Polskiego|Armii Ludowej|Narodowych Sił Zbrojnych|Batalionów Chłopskich
+K|2|Który z trzech wieszczów dożył 60 lat?|żaden|Mickiewicz|Słowacki|Krasiński
+B|2|Jak nazywamy spadek kursu papierów wartościowych?|bessa|hossa|deflacja|stagnacja
+A|2|Czego według legendy poszukiwali rycerze okrągłego stołu?|świętego Graala|złotego runa|kamienia filozoficznego|Excalibura
+G|3|Jak nazywa się stolica Tadżykistanu?|Duszanbe|Biszkek|Taszkent|Aszchabad
+N|3|Trzeciorzęd to pierwszy okres której ery w dziejach Ziemi?|kenozoiku|mezozoiku|paleozoiku|proterozoiku
+J|1|Z którego języka pochodzi skrót UFO?|z angielskiego|z francuskiego|z niemieckiego|z łaciny
+O|2|W jakim czasie światło dociera ze Słońca na Ziemię?|około 8 minut|około 8 sekund|około 8 godzin|około 1 sekundy
+K|3|Styl pod nazwą empire był odmianą którego kierunku w sztuce?|klasycyzmu|baroku|romantyzmu|secesji
+Y|2|Jak nazywa się największa jadowita kobra?|królewska|egipska|indyjska|plująca
+G|2|Do którego oceanu uchodzą największe rzeki kuli ziemskiej: Amazonka, Kongo i Missisipi?|do Atlantyku|do Pacyfiku|do Oceanu Indyjskiego|do Oceanu Arktycznego
+T|2|Jak nazywa się wewnętrzne prawo Kościoła katolickiego?|prawo kanoniczne|prawo rzymskie|prawo naturalne|prawo zwyczajowe
+G|1|Jak nazywa się największe miasto Turcji?|Stambuł|Ankara|Izmir|Antalya
+K|2|Kto jest autorem powieści pt. „Dżuma”?|Albert Camus|Jean-Paul Sartre|André Gide|Franz Kafka
+R|3|Jak nazywa się wyciskanie rowków w wyrobach papierniczych w miejscu zginania?|bigowanie|perforowanie|tłoczenie|gilotynowanie
+Q|1|Ile strun mają skrzypce?|4|3|5|6
+Q|2|Który zespół śpiewał „Przyjedź, mamo, na przysięgę”?|Trubadurzy|Czerwone Gitary|Skaldowie|No To Co
+K|3|W którym roku urodził się Stefan Żeromski?|1864|1850|1874|1880
+R|2|Jak dawniej nazywano wychowawczynię i nauczycielkę dzieci w zamożnych domach?|guwernantka|piastunka|niania|ochmistrzyni
+Q|2|W której operze Pucciniego występują postacie Baron Scarpii i Maria Cavaradossiego?|w „Tosce”|w „Cyganerii”|w „Madame Butterfly”|w „Turandot”
+H|3|Kto stworzył najstarsze pismo słowiańskie zwane głagolicą?|św. Cyryl|św. Wojciech|św. Benedykt|św. Patryk
+Y|2|Wielbłądy jednogarbne to dromadery czy baktriany?|dromadery|baktriany|lamy|wigonie
+H|3|Kto był twórcą największego europejskiego księgozbioru o charakterze Biblioteki Narodowej, mieszczącego się w XVIII wieku w Warszawie?|bracia Załuscy|Stanisław Konarski|Adam Czartoryski|Ignacy Krasicki
+G|3|Które miasto założone w 1255 roku przez Krzyżaków jest bałtyckim portem i ośrodkiem stoczniowym?|Królewiec (Kaliningrad)|Gdańsk|Elbląg|Kłajpeda
+C|2|Jaką nazwę nosi zupa przyrządzona z krwi kaczki lub gęsi?|czernina|żurek|barszcz|flaki
+J|2|„Być po słowie” to znaczy być zaręczonym czy żonatym?|być zaręczonym|być żonatym|być rozwiedzionym|być wdowcem
+T|2|W którym kolorze jest alba?|w białym|w czarnym|w fioletowym|w czerwonym
+G|2|Jak nazywa się stolica Bośni i Hercegowiny?|Sarajewo|Belgrad|Zagrzeb|Skopje
+V|2|Jak nazywa się jeden z francuskich pionierów lotnictwa, konstruktor i pilot, który w 1909 roku jako pierwszy przeleciał Kanał La Manche w samolocie własnej konstrukcji?|Louis Blériot|bracia Wright|Alberto Santos-Dumont|Henri Farman
+K|3|W którym roku urodził się Bolesław Prus?|1847|1838|1852|1864
+N|2|W którym wieku żył Arystoteles?|w IV w. p.n.e.|w VI w. p.n.e.|w V w. p.n.e.|w III w. p.n.e.
+H|2|W którym wieku nadano szlachcie przywilej koszycki?|w XIV wieku|w XIII wieku|w XV wieku|w XVI wieku
+R|1|Ilu małżonków ma każdy partner w małżeństwie monogamicznym?|1|2|0|3
+H|2|Jaką nazwę noszą kamienie, którymi w starożytnym Rzymie oznaczano odległości?|kamienie milowe|menhiry|cypy|słupy graniczne
+H|1|Na które japońskie miasto zrzucono drugą bombę atomową?|Nagasaki|Hiroszima|Tokio|Kioto
+K|2|Kto jest autorem książek „Na tropach Smętka”, „Ziele na kraterze” i wielu innych?|Melchior Wańkowicz|Ksawery Pruszyński|Arkady Fiedler|Jarosław Iwaszkiewicz
+M|1|Jak nazywała się grecka bogini zwycięstwa?|Nike|Atena|Nemezis|Tyche
+Q|2|Jak nazywa się kierunek w muzyce współczesnej, będący syntezą elementów muzyki jazzowej i rockowej?|jazz-rock|punk rock|bebop|swing
+H|2|Ile ślubnych dzieci miała królowa Anglii Elżbieta I Tudor?|0|1|2|3
+N|1|Jak nazywa się prostokąt, który ma wszystkie boki równe?|kwadrat|romb|trapez|równoległobok
+W|2|Nowy Brunszwik to prowincja którego państwa?|Kanady|USA|Australii|Wielkiej Brytanii
+W|2|W której prowincji Kanady 80% stanowią obywatele pochodzenia francuskiego?|w Quebecu|w Ontario|w Manitobie|w Albercie
+B|2|Jak nazywa się papier wartościowy potwierdzający zobowiązania dłużne upoważniające do określonych odsetek oraz zwrotu pożyczonej kwoty pieniężnej?|obligacja|akcja|weksel|polisa
+Q|2|Jak nazywa się festiwal muzyki współczesnej, który co roku odbywa się w Warszawie?|„Warszawska Jesień”|„Jazz Jamboree”|„Wratislavia Cantans”|„Sacrum Profanum”
+N|2|Jak nazywa się odległość ogniska optycznego od zwierciadła lub soczewki?|ogniskowa|średnica|apertura|dioptria
+K|2|W którym wieku urodził się Edgar Degas?|w XIX wieku|w XVIII wieku|w XX wieku|w XVII wieku
+J|1|Proszę dokończyć przysłowie: „Przyganiał kocioł garnkowi...”|a sam smoli|a sam jest czysty|a garnek pęknie|a sam kipi
+P|1|Bohaterami którego serialu są Stach, Hadziuk, Pietrek i Solejuk?|„Ranczo”|„Ojciec Mateusz”|„Plebania”|„U Pana Boga za piecem”
+K|1|Który styl architektoniczny reprezentuje krzyżacki zamek w Malborku?|gotyk|barok|renesans|romanizm

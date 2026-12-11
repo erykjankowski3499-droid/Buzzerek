@@ -1,0 +1,117 @@
+N|1|Jaka jest suma pięciu liczb nieparzystych?|nieparzysta|parzysta|podzielna przez 5|ujemna
+H|2|Wojska którego państwa zdobyły Smoleńsk w 1812 r.?|Francji|Rosji|Prus|Austrii
+H|1|Jaka broń obuchowa ma kształt pałki, często nabijanej ostrymi elementami?|maczuga|halabarda|szabla|kusza
+U|3|Kto założył filozoficzną szkołę stoików w Atenach?|Zenon z Kition|Epikur|Platon|Diogenes
+L|2|W którym roku został założony Polski Czerwony Krzyż?|1919|1918|1921|1926
+K|2|W którym wieku został wykonany przez Wita Stwosza Ołtarz Mariacki?|XV|XIV|XVI|XVII
+Z|2|Cholera to choroba:|bakteryjna|wirusowa|grzybicza|pasożytnicza
+O|1|Która planeta Układu Słonecznego ma największą masę?|Jowisz|Saturn|Ziemia|Neptun
+W|1|Jaki kolor ma tło flagi duńskiej?|czerwony|niebieski|biały|żółty
+J|2|Który z tych języków nie jest językiem programowania?|ladino|Java|Basic|Python
+N|2|Konsekwencją której zasady dynamiki jest napęd odrzutowy?|trzeciej|pierwszej|drugiej|żadnej
+H|2|Który marszałek przyjął w imieniu ZSRR kapitulację Niemiec?|Gieorgij Żukow|Iwan Koniew|Konstanty Rokossowski|Wasilij Czujkow
+E|2|Tango zaliczane jest do tańców:|standardowych|latynoamerykańskich|ludowych|dworskich
+D|1|Ile żeber ma człowiek?|24|12|20|32
+H|1|Jakim językiem posługiwali się starożytni Rzymianie?|łaciną|greką|etruskim|aramejskim
+U|1|Który szef kartelu z Medellín zginął w 1993 roku?|Pablo Escobar|Joaquín Guzmán|Carlos Lehder|Rodríguez Gacha
+Q|2|Który Polak wygrał IX Konkurs Chopinowski?|Krystian Zimerman|Rafał Blechacz|Adam Harasiewicz|Piotr Paleczny
+K|2|Kto namalował „Saturna pożerającego swoje dzieci”?|Francisco Goya|Diego Velázquez|El Greco|Bartolomé Murillo
+F|2|Co w „Stawce większej niż życie” było najlepsze na placu Pigalle?|kasztany|rogaliki|wino|kawa
+M|1|Jak nazywa się egipska bogini, żona Ozyrysa, matka Horusa?|Izyda|Hathor|Nut|Sachmet
+K|3|W której powieści poetyckiej Byrona występują Leila i Hasan?|„Giaur”|„Korsarz”|„Manfred”|„Lara”
+K|3|Kto jest autorem powieści „Kamienne tablice”?|Wojciech Żukrowski|Jarosław Iwaszkiewicz|Tadeusz Konwicki|Jerzy Andrzejewski
+G|1|Jak nazywa się najdłuższa rzeka Afryki?|Nil|Kongo|Niger|Zambezi
+F|2|Które zwierzęta były młode w tytule filmu Jarosława Żamojdy?|wilki|lwy|orły|tygrysy
+H|2|Cyceron, rzymski mówca i filozof, żył:|przed naszą erą|w I w. n.e.|w III w. n.e.|w średniowieczu
+N|1|Ile dzielników ma każda liczba pierwsza?|2|1|3|4
+G|1|Jak brzmi nazwa francuskiej wyspy na Morzu Śródziemnym, na której urodził się Napoleon Bonaparte?|Korsyka|Sardynia|Elba|Sycylia
+T|2|W co nie chciał uwierzyć św. Tomasz Apostoł?|w zmartwychwstanie Jezusa|w cud w Kanie|w chrzest Jezusa|w zdradę Judasza
+J|2|Jak nazywa się wyrażenie nieprzetłumaczalne dosłownie na inny język?|idiom|synonim|neologizm|archaizm
+H|2|Na którą wyspę zesłano Napoleona po abdykacji w 1814 roku?|Elba|Święta Helena|Korsyka|Malta
+N|1|Kto jest autorem twierdzenia a² + b² = c²?|Pitagoras|Euklides|Tales|Archimedes
+L|3|Którym ministrem był Ignacy Paderewski w 1919 roku?|spraw zagranicznych|spraw wojskowych|skarbu|oświecenia
+H|3|Którym państwem władała królowa Tamara na przełomie XII i XIII w.?|Gruzją|Armenią|Bizancjum|Persją
+K|3|Podczas grania której komedii zasłabł na scenie Molier?|„Chory z urojenia”|„Świętoszek”|„Skąpiec”|„Mizantrop”
+Y|1|Ile garbów ma baktrian?|2|1|3|4
+N|2|Jak nazywa się warstwa atmosfery chroniąca Ziemię przed promieniowaniem UV?|ozonosfera|troposfera|jonosfera|egzosfera
+W|2|W którym europejskim państwie leży miasto Gandawa?|Belgia|Holandia|Francja|Luksemburg
+Y|1|Diabeł tasmański jest:|ssakiem|gadem|ptakiem|płazem
+L|2|W którym miesiącu odbywa się Jarmark Dominikański w Gdańsku?|w sierpniu|w lipcu|w czerwcu|we wrześniu
+Y|2|Gdzie żyje niedźwiedź baribal?|w Ameryce Północnej|w Azji|w Europie|w Afryce
+H|3|Jak nazywało się węzełkowe pismo Inków?|kipu|pismo klinowe|hieroglify|runy
+W|1|Jakiego koloru noszą hełmy żołnierze wchodzący w skład międzynarodowych sił pokojowych?|niebieskiego|zielonego|białego|czerwonego
+N|2|Jak nazywamy komórkę powstałą po połączeniu się gamety męskiej i żeńskiej?|zygota|zarodnik|plemnik|blastula
+N|2|Ile ognisk ma elipsa?|2|1|3|4
+A|1|Kto w książce Lewisa Carrolla odnalazł po drugiej stronie lustra tajemniczy świat?|Alicja|Dorotka|Wendy|Pippi
+O|1|Jak nazywa się faza Księżyca, kiedy strona zwrócona ku Ziemi jest nieoświetlona?|nów|pełnia|kwadra|zaćmienie
+L|1|Ile linii metra jest w Warszawie?|2|1|3|4
+L|3|Skrót CEPiK to centralna ewidencja pojazdów i:|kierowców|kontroli|ubezpieczeń|mandatów
+U|1|Z jakiego kraju pochodził Umberto Eco?|z Włoch|z Hiszpanii|z Portugalii|z Francji
+T|2|Jak nazywa się dział teologii zajmujący się wiedzą o aniołach?|angelologia|demonologia|eschatologia|mariologia
+Q|2|Jakiego pseudonimu artystycznego używał Grzegorz Ciechowski?|Obywatel G.C.|Kazik|O.S.T.R.|Czesław Śpiewa
+N|1|Jakim znakiem oznaczamy w matematyce silnię?|wykrzyknikiem|pytajnikiem|procentem|kratką
+C|2|Z jakiego kontynentu pochodzi ziemniak?|z Ameryki Południowej|z Azji|z Afryki|z Europy
+F|2|W którym serialu Jerzy Kamas wcielił się w rolę Wokulskiego?|„Lalka”|„Chłopi”|„Noce i dnie”|„Ziemia obiecana”
+H|2|W którym roku została uchwalona Deklaracja praw człowieka i obywatela?|1789|1776|1791|1848
+Q|3|Z czego otrzymuje się kalafonię do nacierania smyczków?|z żywicy|z wosku|z łoju|z kauczuku
+H|2|Jakie terytorium kupiły USA od Rosji w 1867 roku?|Alaska|Hawaje|Kalifornia|Teksas
+Q|2|W którym państwie rozgrywa się akcja opery Giuseppe Verdiego „Aida”?|w Egipcie|w Grecji|w Etiopii|w Persji
+N|1|Wynikiem którego działania jest iloczyn?|mnożenia|dodawania|dzielenia|odejmowania
+H|3|Jakiej narodowości byli pierwsi biali osadnicy w RPA?|holenderskiej|brytyjskiej|portugalskiej|niemieckiej
+Y|3|Żabiściek to:|roślina|ptak|płaz|ryba
+J|2|Co oznacza łaciński zwrot „ab ovo”?|od początku|od końca|na zawsze|po kolei
+U|3|W którym powstaniu brał udział zegarmistrz Antoni Patek?|listopadowym|styczniowym|kościuszkowskim|krakowskim
+H|2|Który generał niemiecki został w 1941 roku mianowany dowódcą Afrika Korps?|Erwin Rommel|Heinz Guderian|Erich von Manstein|Walter Model
+T|1|Działalność którego świętego łączy się z włoskim miastem Asyż?|św. Franciszka|św. Benedykta|św. Antoniego|św. Dominika
+Q|2|Kto skomponował muzykę do musicalu „West Side Story”?|Leonard Bernstein|George Gershwin|Andrew Lloyd Webber|Cole Porter
+K|3|W którym wieku wybudowano La Scalę, teatr operowy w Mediolanie?|XVIII|XVI|XVII|XIX
+C|1|Włoszczyzna to zestaw:|warzyw|owoców|przypraw|serów
+L|2|Który polski król prowadził z Krzyżakami wojnę trzynastoletnią?|Kazimierz Jagiellończyk|Władysław Jagiełło|Zygmunt Stary|Władysław Warneńczyk
+Q|1|Który zespół nagrał płyty: „Revolver”, „Help”, „Let it be”?|The Beatles|The Rolling Stones|Queen|The Doors
+V|2|Kto wynalazł rewolwer?|Samuel Colt|Richard Gatling|Hiram Maxim|Eli Whitney
+D|1|Co łączy dłoń z przedramieniem?|nadgarstek|łokieć|staw skokowy|bark
+C|2|Jak nazywa się specjalna, rowkowana misa, służąca do ucierania ciasta lub maku?|makutra|niecka|stągiew|dzieża
+M|2|Ile lat Achajowie oblegali Troję po porwaniu Heleny przez Parysa?|10|3|7|20
+K|1|Kto w XVII w. namalował obraz „Straż Nocna”?|Rembrandt|Vermeer|Rubens|Frans Hals
+R|2|Jak nazywa się obszerna spódnica w formie dzwonu, upięta na obręczach?|krynolina|turniura|gorset|halka
+W|2|W którym wieku kobiety w Arabii Saudyjskiej zyskały czynne i bierne prawo wyborcze?|XXI|XX|XIX|XVIII
+S|1|Którym środkiem lokomocji ścigali się uczestnicy Wyścigu Pokoju?|rowerem|samochodem|konno|motocyklem
+L|2|Jak potocznie nazywano Królestwo Polskie z 1815 roku?|Kongresówka|Księstwo Warszawskie|Galicja|Prusy Południowe
+H|3|Jak nazywa się rzeka we Francji, prawy dopływ Sekwany, nad którą podczas I wojny światowej miały miejsce dwie duże bitwy?|Marna|Somma|Loara|Rodan
+U|2|Na uniwersytecie w którym mieście działał wybitny polski matematyk Stefan Banach?|we Lwowie|w Krakowie|w Wilnie|w Warszawie
+H|3|Jak w średniowiecznej Polsce nazywał się urzędnik zarządzający stajnią panującego?|koniuszy|podczaszy|łowczy|stolnik
+H|3|Jak nazywało się magnackie stronnictwo Czartoryskich, które w XVIII wieku próbowało przeprowadzić reformy w Rzeczypospolitej?|Familia|Czarni|Patrioci|Hetmańska
+K|3|Kto jest autorem książki „Grypa szaleje w Naprawie”?|Jalu Kurek|Bruno Jasieński|Julian Przyboś|Tadeusz Peiper
+R|1|Spodnium to ubiór:|damski|męski|dziecięcy|wojskowy
+H|2|Którego z imperiów starożytności władcami byli Cyrus, Dariusz i Kserkses?|Persji|Egiptu|Babilonu|Asyrii
+J|1|Jak nazywamy człowieka władającego kilkoma językami?|poliglota|filolog|tłumacz|lingwista
+I|1|Jak nazywa się urządzenie do zapisu i odtwarzania kaset VHS?|magnetowid|gramofon|magnetofon|projektor
+K|2|W którym roku umarł Henryk Sienkiewicz?|1916|1905|1910|1920
+Q|2|Jaki tytuł nosi wielkie niedokończone dzieło Wolfganga Amadeusza Mozarta?|„Requiem”|„Czarodziejski flet”|„Don Giovanni”|„Wesele Figara”
+L|2|Jak nazywał się ostatni prezydent Polski na emigracji?|Ryszard Kaczorowski|Edward Raczyński|Kazimierz Sabbat|Władysław Raczkiewicz
+U|3|Którą Polkę poślubił Honoré de Balzac?|Ewelinę Hańską|Marię Walewską|Delfinę Potocką|Marię Kalergis
+K|1|Jak nazywał się autor „Opowieści o pilocie Pirxie”?|Stanisław Lem|Janusz Zajdel|Andrzej Sapkowski|Jacek Dukaj
+U|1|Kto zainicjował w Chinach „rewolucję kulturalną”?|Mao Zedong|Deng Xiaoping|Czang Kaj-szek|Zhou Enlai
+H|2|W którym wieku zniesiono niewolnictwo w USA?|XIX|XVIII|XX|XVII
+Q|3|Co jest główną nagrodą na Festiwalu Piosenki Rosyjskiej w Zielonej Górze?|złoty samowar|złota bałałajka|kryształowy kielich|srebrna matrioszka
+W|1|Do którego państwa należy Sycylia?|do Włoch|do Grecji|do Hiszpanii|do Malty
+L|1|Kim był Władysław Łokietek dla Kazimierza Wielkiego?|ojcem|dziadkiem|bratem|stryjem
+L|3|Dzielnicą którego miasta są Brzęczkowice z Trójkątem Trzech Cesarzy?|Mysłowic|Katowic|Sosnowca|Będzina
+N|1|Jednostką której wielkość w układzie SI jest paskal?|ciśnienia|siły|energii|mocy
+O|1|Jak nazywa się najbardziej oddalona od Słońca planeta Układu Słonecznego?|Neptun|Uran|Saturn|Jowisz
+S|2|Reprezentacja którego kraju rozpoczyna zwykle przemarsz ekip narodowych podczas ceremonii otwarcia Igrzysk Olimpijskich?|Grecji|Włoch|USA|Francji
+E|2|W której grze towarzyskiej pojawia się mydło, czyli prostokątna płytka bez oznaczonych punktów?|w dominie|w madżongu|w szachach|w warcabach
+Q|3|Ile koncertów brandenburskich skomponował Jan Sebastian Bach?|6|4|8|12
+F|2|Żoną którego reżysera była Giulietta Masina?|Federico Felliniego|Roberto Rosselliniego|Luchino Viscontiego|Vittorio De Siki
+T|2|Opactwo którego zakonu znajduje się w Tyńcu?|benedyktynów|cystersów|dominikanów|franciszkanów
+K|2|Z której części „Dziadów” Adama Mickiewicza pochodzą słowa: „kto nie dotknął ziemi ni razu, ten nigdy nie może być w niebie”?|z II|z III|z IV|z I
+L|1|Na terenie którego miasta leży obóz Auschwitz-Birkenau?|Oświęcimia|Krakowa|Katowic|Tarnowa
+H|2|W którym wieku odbyła się pierwsza wyprawa krzyżowa?|XI|X|XII|XIII
+W|3|Jak nazywa się autostrada Mediolan–Rzym–Neapol?|Autostrada Słońca|Via Appia|Autostrada Kwiatów|Autostrada Morza
+E|2|Z którego państwa wywodzi się taniec bolero?|z Hiszpanii|z Argentyny|z Włoch|z Brazylii
+Q|2|Jakiej narodowości był wybitny kompozytor Hektor Berlioz?|francuskiej|niemieckiej|włoskiej|belgijskiej
+N|2|Bazalt to skała:|magmowa|osadowa|metamorficzna|organiczna
+L|2|W której podwarszawskiej miejscowości odbywały się przygotowania do obrad Okrągłego Stołu?|w Magdalence|w Konstancinie|w Natolinie|w Jabłonnie
+Q|1|Na jakim instrumencie grał Jimi Hendrix?|na gitarze|na perkusji|na saksofonie|na fortepianie
+R|1|Jak nazywa się oskarżyciel publiczny w procesie karnym?|prokurator|adwokat|sędzia|komornik
+R|2|Ramoneska to:|rodzaj kurtki|gatunek ptaka|taniec|potrawa

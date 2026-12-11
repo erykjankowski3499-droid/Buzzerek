@@ -1,0 +1,115 @@
+H|2|W którym roku do I wojny światowej włączyły się Stany Zjednoczone Ameryki Północnej?|1917|1914|1915|1918
+H|2|W którym wieku Krzysztof Kolumb odbył ostatnią wizytę do Ameryki?|XVI|XV|XVII|XIV
+R|2|Ile sztuk ma mendel?|15|10|12|60
+Y|3|Jak nazywa się tkanka przewodząca asymilaty w roślinie?|łyko|drewno|miękisz|korek
+H|1|Która epoka w dziejach ludzkości była najwcześniejsza?|epoka kamienia|epoka brązu|epoka żelaza|średniowiecze
+Q|2|Kto skomponował muzykę do „Trzech kolorów” Kieślowskiego?|Zbigniew Preisner|Wojciech Kilar|Krzysztof Komeda|Jan A.P. Kaczmarek
+T|1|Kto jest patronem kierowców i podróżnych?|św. Krzysztof|św. Florian|św. Mikołaj|św. Hubert
+V|1|Kto wynalazł dynamit?|Alfred Nobel|Thomas Edison|Nikola Tesla|James Watt
+Q|3|Kto reprezentował Polskę na Eurowizji w 1996 roku?|Kasia Kowalska|Edyta Górniak|Anna Maria Jopek|Justyna Steczkowska
+N|1|Ile to jest 50 minus 27?|23|17|27|33
+L|3|W którym mieście otwarto w 2011 r. Muzeum Sił Powietrznych?|w Dęblinie|w Krakowie|w Poznaniu|w Malborku
+L|3|Za której prezydentury Józef Piłsudski dokonał zamachu stanu?|Stanisława Wojciechowskiego|Gabriela Narutowicza|Ignacego Mościckiego|Ignacego Paderewskiego
+R|2|Turniura to element stroju:|kobiecego|męskiego|dziecięcego|wojskowego
+G|2|Na której wyspie Morza Śródziemnego leży miasto Syrakuzy?|na Sycylii|na Sardynii|na Malcie|na Krecie
+H|3|W którym wieku odbyła się wyprawa tysiąca Garibaldiego?|XIX|XVIII|XVII|XX
+L|1|W którym wieku panował król Zygmunt Stary?|XVI|XV|XVII|XIV
+L|2|W którym województwie leży Piotrków Trybunalski?|w łódzkim|w świętokrzyskim|w mazowieckim|w śląskim
+N|2|Temperatura topnienia rtęci jest:|niższa od zera|równa zero|wyższa od zera|wyższa od 100 stopni
+N|1|Diament jest odmianą alotropową którego pierwiastka?|węgla|krzemu|azotu|siarki
+Z|1|Jaką nazwę nosi dolegliwość występująca na statkach, będąca wynikiem braku koordynacji między zmysłem wzroku i zmysłem równowagi?|choroba morska|choroba kesonowa|klaustrofobia|lęk wysokości
+Z|2|Stent to:|implant wewnątrznaczyniowy|sztuczna kończyna|aparat słuchowy|soczewka kontaktowa
+H|1|Gdzie zginął John Fitzgerald Kennedy?|w Dallas|w Waszyngtonie|w Nowym Jorku|w Chicago
+E|2|Którego programu telewizyjnego autorami byli Jerzy Wasowski i Jeremi Przybora?|„Kabaret Starszych Panów”|„Kabaret Olgi Lipińskiej”|„Kabaret Dudek”|„Kabaret Tey”
+J|1|Na jakie pytania odpowiada pierwszy przypadek deklinacji czyli mianownik?|kto? co?|kogo? czego?|komu? czemu?|z kim? z czym?
+W|1|Która religia dominuje w Pakistanie?|islam|hinduizm|buddyzm|chrześcijaństwo
+L|2|Na terenie którego województwa leży Woliński Park Narodowy?|zachodniopomorskiego|pomorskiego|lubuskiego|warmińsko-mazurskiego
+V|3|W którym wieku samochód osiągnął po raz pierwszy prędkość 100 km/h?|XIX|XX|XVIII|XXI
+L|1|W którym województwie leży Jelenia Góra?|w dolnośląskim|w opolskim|w lubuskim|w śląskim
+N|1|Jak nazywa się zjawisko powstające wskutek załamania i ugięcia światła słonecznego w kroplach deszczu?|tęcza|halo|zorza polarna|fatamorgana
+T|2|Jakie imię nosiła kobieta z Jerozolimy, która podała chustę Jezusowi?|Weronika|Marta|Magdalena|Salome
+C|1|Z czego wytwarza się sake?|z ryżu|z jęczmienia|z prosa|ze śliwek
+H|3|W którym roku Churchill i Roosevelt podpisali tzw. Kartę Atlantycką?|1941|1939|1943|1945
+W|2|Kalevala to epos narodowy którego państwa?|Finlandii|Estonii|Szwecji|Norwegii
+K|1|Jak nazywał się legendarny niemiecki alchemik, który rzekomo zaprzedał duszę diabłu?|Faust|Twardowski|Paracelsus|Merlin
+L|1|Jak długo broniło się Westerplatte we wrześniu 1939 roku?|tydzień|jeden dzień|miesiąc|trzy tygodnie
+K|3|Którą znaną powieścią debiutował William Golding?|„Władca much”|„Wieża”|„Rytuały przejścia”|„Spadkobiercy”
+W|2|Genewa leży w kantonie:|francuskojęzycznym|niemieckojęzycznym|włoskojęzycznym|retoromańskim
+J|3|Co znaczy łacińskie „homo faber”?|człowiek twórca|człowiek rozumny|człowiek bawiący się|człowiek wyprostowany
+V|3|Kto pierwszy skonstruował fortepian?|Bartolomeo Cristofori|Antonio Stradivari|Ignaz Pleyel|Henry Steinway
+G|2|Cieśnina Cooka oddziela Wyspę Północną od Wyspy Południowej którego państwa?|Nowej Zelandii|Australii|Kanady|Japonii
+W|3|Warwick, wielki średniowieczny zamek, leży w:|Anglii|Szkocji|Walii|Irlandii Północnej
+T|1|Który kościół dominuje w Grecji?|prawosławny|katolicki|anglikański|luterański
+K|1|Kto jest autorem „Podróży Guliwera”?|Jonathan Swift|Daniel Defoe|Charles Dickens|Lewis Carroll
+L|3|Kto był pierwszym przewodniczącym Porozumienia Centrum?|Jarosław Kaczyński|Lech Kaczyński|Lech Wałęsa|Tadeusz Mazowiecki
+L|2|Nad którą rzeką leżą Suwałki?|nad Czarną Hańczą|nad Biebrzą|nad Narwią|nad Rospudą
+K|1|W którym wieku Bolesław Prus skończył pisać „Lalkę”?|XIX|XVIII|XX|XVII
+B|1|Jak brzmi potoczna nazwa Fiata 126p?|maluch|kaszlak|ogórek|garbus
+G|2|Które państwo zajmuje najbardziej na północ wysuniętą część Półwyspu Skandynawskiego?|Norwegia|Szwecja|Finlandia|Dania
+L|2|Jaki program informacyjny nadawano w PRL o 19:30?|Dziennik Telewizyjny|Wiadomości|Panorama|Teleexpress
+S|3|Jak długi był rekordowy skok w dal Boba Beamona na Igrzyskach w Meksyku?|8,90 m|8,45 m|8,95 m|9,10 m
+O|1|Która planeta ma najkrótszy czas obiegu wokół Słońca?|Merkury|Wenus|Mars|Ziemia
+N|1|Ile wynosi tangens kąta zerowego?|0|1|0,5|nieskończoność
+K|2|Co trzyma w rękach Wenus z Milo stojąca w Luwrze?|nic, nie ma rąk|jabłko|lustro|włócznię
+U|3|Pomnik którego wielkiego Polaka stoi w Waszyngtonie na placu Lafayette'a?|Tadeusza Kościuszki|Kazimierza Pułaskiego|Fryderyka Chopina|Jana Pawła II
+V|3|Jak nazywał się jeden z twórców telewizji, angielski wynalazca (1888–1946) m.in. noktowizora (w 1926 roku)?|John Logie Baird|Paul Nipkow|Philo Farnsworth|Władimir Zworykin
+W|2|Która narodowość stanowi większość mieszkańców Kosowa?|Albańczycy|Serbowie|Bośniacy|Macedończycy
+J|1|Na jakim uczynku złapiemy złodzieja podczas kradzieży?|na gorącym|na zimnym|na ciepłym|na świeżym
+V|3|Kto zbudował pierwszą lokomotywę parową?|Richard Trevithick|George Stephenson|James Watt|Robert Fulton
+M|2|Jak się nazywa grecka muza tragedii?|Melpomene|Talia|Klio|Terpsychora
+J|2|Kto prowadził telewizyjny program „Ojczyzna – polszczyzna”?|Jan Miodek|Jerzy Bralczyk|Andrzej Markowski|Walery Pisarek
+T|2|W którym państwie najliczniejszą grupą chrześcijan są Koptowie?|w Egipcie|w Etiopii|w Libanie|w Syrii
+J|1|Jak przetłumaczyć „to be or not to be”?|być albo nie być|żyć albo umrzeć|być lub mieć|mieć albo nie mieć
+K|1|Kto napisał książkę „Piętnastoletni kapitan”?|Juliusz Verne|Karol May|Mark Twain|Jack London
+Q|2|Jaką nazwę nosił brytyjski duet, w którego skład wchodzili David Stewart i Annie Lennox?|Eurythmics|Pet Shop Boys|Roxette|Erasure
+R|1|Kto stoi na czele wydziału wyższej uczelni?|dziekan|rektor|kanclerz|prorektor
+H|2|Kto wygrał bitwę pod Trafalgarem?|Brytyjczycy|Francuzi|Hiszpanie|Holendrzy
+H|2|Po której wojnie światowej powstała Estonia?|po I wojnie światowej|po II wojnie światowej|po wojnach napoleońskich|po zimnej wojnie
+K|2|Kto za pogrzebanie Polinika skazał na śmierć Antygonę?|Kreon|Edyp|Eteokles|Tejrezjasz
+Q|1|Największą gwiazdą którego zespołu był Freddie Mercury?|Queen|The Rolling Stones|Led Zeppelin|Pink Floyd
+H|3|Pyrrus odnosił swe zwycięstwa:|przed naszą erą|w I w. n.e.|w V w. n.e.|w X w. n.e.
+N|1|Jaką nazwę nosi mineralny surowiec do wytopu żelazowców?|ruda|glina|torf|wapień
+R|2|Rzemieślnik, który wyrabia i naprawia ręczną broń palną to...?|rusznikarz|płatnerz|kowal|ludwisarz
+S|1|Którą dyscyplinę uprawiał Jerzy Kulej, złoty medalista igrzysk olimpijskich?|boks|zapasy|judo|szermierkę
+T|2|Apokalipsa św. Jana to księga:|prorocza|historyczna|dydaktyczna|liturgiczna
+N|2|Która figura geometryczna może być pitagorejska, ostrokątna, indyjska, egipska?|trójkąt|kwadrat|okrąg|trapez
+L|3|Który Prezes Narodowego Banku Polskiego uczestniczył w denominacji złotego w 1995 roku?|Hanna Gronkiewicz-Waltz|Leszek Balcerowicz|Marek Belka|Sławomir Skrzypek
+E|1|Ile bierek ma jeden gracz w szachach?|16|8|12|20
+J|1|Który wyraz w zdaniu: „Przed szkołą stał autokar” jest przyimkiem?|przed|szkołą|stał|autokar
+W|1|W którym państwie stoi Stonehenge, megalityczna budowla kamienna wzniesiona w okresie neolitu?|w Wielkiej Brytanii|w Irlandii|we Francji|w Norwegii
+U|2|Jakie nazwisko nosił przywódca turecki stojący na czele ruchu narodowego, który w 1922 roku obalił sułtanat i przekształcił Turcję w republikę?|Mustafa Kemal Atatürk|Enver Pasza|Ismet Inönü|Recep Erdoğan
+L|1|W którym wieku Konrad Mazowiecki sprowadził na ziemie polskie rycerzy krzyżackich?|XIII|XII|XIV|XV
+Y|3|Bystrzyki hodowane w domach to:|rybki akwariowe|papużki|paprotki|chomiki
+K|1|Jak nazywa się nakładana na twarz lub głowę, wymodelowana w drzewie bądź w innym tworzywie, stylizowana twarz ludzka lub zwierzęca?|maska|kukła|marionetka|wachlarz
+W|1|Którą stroną jezdni jeździ większość kierowców świata?|prawą|lewą|obiema po równo|środkiem
+O|3|Kto był twórcą radzieckich statków kosmicznych „Wostok”?|Siergiej Korolow|Jurij Gagarin|Michaił Kałasznikow|Andriej Tupolew
+G|2|Nad którym morzem leży Warna?|nad Morzem Czarnym|nad Morzem Egejskim|nad Adriatykiem|nad Morzem Kaspijskim
+L|2|Jak nazywał się król Polski, który w latach 1592–99 był jednocześnie królem Szwecji?|Zygmunt III Waza|Zygmunt August|Stefan Batory|Henryk Walezy
+K|2|Który z trzech muszkieterów był hrabią?|Atos|Portos|Aramis|d'Artagnan
+Q|2|Kto skomponował opery „Chowańszczyzna” i „Borys Godunow”?|Modest Musorgski|Piotr Czajkowski|Nikołaj Rimski-Korsakow|Michaił Glinka
+N|1|Jak nazywa się półszlachetny kamień, który jest fioletową odmianą kwarcu?|ametyst|szmaragd|topaz|rubin
+U|3|Który austriacki polityk, mąż stanu był sekretarzem generalnym ONZ?|Kurt Waldheim|Kofi Annan|Javier Pérez de Cuéllar|U Thant
+H|3|Jaka organizacja (1943–1947) pomagała krajom zniszczonym przez wojnę?|UNRRA|UNESCO|NATO|OEEC
+S|1|Jaki sport uprawiał zawodowo David Beckham?|piłkę nożną|tenis|krykiet|rugby
+F|1|Kto jest reżyserem cyklu filmowego „Dekalog”?|Krzysztof Kieślowski|Andrzej Wajda|Roman Polański|Krzysztof Zanussi
+H|3|Na którym kontynencie toczyła się w XIX w. tzw. wojna o saletrę?|w Ameryce Południowej|w Afryce|w Azji|w Australii
+E|3|W którym roku powstał II Program Telewizji Polskiej?|1970|1960|1975|1980
+Y|2|Chmiel to roślina:|wieloletnia|jednoroczna|dwuletnia|wodna
+L|3|W którym mieście można zwiedzić Muzeum Witrażu?|w Krakowie|w Toruniu|we Wrocławiu|w Gdańsku
+L|1|W którym mieście wystawiona jest obecnie Panorama Racławicka?|we Wrocławiu|w Krakowie|w Warszawie|w Racławicach
+N|1|W jakim czasie światło pokonuje dwa lata świetlne?|2 lata|2 dni|2 miesiące|20 lat
+L|2|Kto był założycielem Uniwersytetu Wileńskiego?|Stefan Batory|Zygmunt August|Władysław Jagiełło|Kazimierz Wielki
+K|3|Chryzografia to sztuka pisania:|płynnym złotem|atramentem|czernidłem|węglem
+R|1|Gdzie można dostać pożyczkę pod zastaw cennych przedmiotów?|w lombardzie|w kantorze|w urzędzie skarbowym|u notariusza
+G|1|Jak nazywa się francuskie wybrzeże Morza Śródziemnego?|Lazurowe Wybrzeże|Złote Wybrzeże|Costa Brava|Riwiera Turecka
+J|1|Z czego i Salomon nie naleje?|z pustego|z dzbana|z beczki|z kubka
+U|3|Który z Polaków w latach 1839-43 dokonał badań Australii Południowej i Tasmanii?|Paweł Edmund Strzelecki|Ignacy Domeyko|Jan Czerski|Benedykt Dybowski
+K|2|Kto był twórcą teorii Czystej Formy?|Witkacy|Bruno Schulz|Witold Gombrowicz|Tadeusz Kantor
+R|2|Jak nazywa się stałe lub przenośne stanowisko myśliwskie o wysokości kilku metrów, składające się z platformy, ławeczki i drabiny?|ambona|zagroda|czatownia|paśnik
+F|1|Kto jest reżyserem filmu „Va banque”?|Juliusz Machulski|Stanisław Bareja|Marek Piwowski|Sylwester Chęciński
+H|2|W którym wieku szerzyła się wielka epidemia dżumy, która zabiła 1/3 Europejczyków?|XIV|XII|XVI|XVII
+N|3|Jak nazywamy proces nasycania cieczy gazem?|saturacja|destylacja|sublimacja|filtracja
+W|2|Jak nazywany jest napiwek albo drobny datek na Bliskim Wschodzie i w północnej Afryce?|bakszysz|suk|dirham|fellach
+G|1|Lombardia to region:|Włoch|Francji|Hiszpanii|Szwajcarii
+L|2|Kto zwyciężył w bitwie, która rozegrała się pod Legnicą w roku 1241 pomiędzy wojskami polskimi i tatarskimi?|Tatarzy|Polacy|Krzyżacy|Czesi
+K|3|Jak nazywa się obuwie z grubą podeszwą służące do podwyższania aktorów grających w starożytnym teatrze w Grecji i Rzymie?|koturny|sandały|chodaki|trepy
