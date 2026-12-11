@@ -21,7 +21,6 @@ P|3|Jak nazywa się dziennikarz, publicysta, założyciel i redaktor „Życia i
 W|3|W którym państwie Urho Kekkonen sprawował funkcję premiera, a następnie prezydenta?|w Finlandii|w Szwecji|w Norwegii|w Estonii
 R|2|Jak nazywa się następca żaglowca „Dar Pomorza”?|Dar Młodzieży|Fryderyk Chopin|Zawisza Czarny|Pogoria
 H|2|Jaki kryptonim nosił projekt stworzenia przez USA bomby atomowej w czasie II wojny światowej?|Manhattan|Overlord|Trinity|Barbarossa
-N|1|Ile litrów ma jeden decymetr sześcienny?|1|10|100|1000
 Z|1|Jak nazywa się placówka do opieki nad nieuleczalnie chorymi?|hospicjum|sanatorium|prewentorium|ambulatorium
 W|1|Które miasto jest siedzibą szwedzkiego dworu królewskiego?|Sztokholm|Göteborg|Uppsala|Malmö
 O|3|W którym miesiącu Ziemia, krążąc po orbicie, znajduje się najbliżej Słońca?|w styczniu|w lipcu|w marcu|we wrześniu

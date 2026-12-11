@@ -60,7 +60,6 @@ B|2|Jak brzmi nazwa modelu terenowej Łady?|Niva|Samara|Kalina|Granta
 C|1|Z którego kontynentu pochodzi 90% światowej produkcji ryżu?|z Azji|z Afryki|z Ameryki Południowej|z Europy
 R|2|Jak nazywają się boczne pasy na mundurowych spodniach?|lampasy|galony|epolety|naszywki
 J|1|Jak nazywa się pojedynczy element schodów oraz cyfrowa ocena postępów ucznia?|stopień|szczebel|poziom|krok
-K|2|Który kolumbijski pisarz urodzony w 1927 roku jest autorem powieści „Sto lat samotności”?|Gabriel García Márquez|Mario Vargas Llosa|Jorge Luis Borges|Julio Cortázar
 K|1|Bohaterem której powieści jest Aramis?|„Trzej muszkieterowie”|„Hrabia Monte Christo”|„Królowa Margot”|„Nędznicy”
 M|2|Kto był najlepszym przyjacielem Achillesa i uczestnikiem wojny trojańskiej; zginął z rąk Hektora?|Patroklos|Odyseusz|Diomedes|Nestor
 R|2|Jak nazywa się lina mocująca statek do nabrzeża?|cuma|kotwica|fał|szot
@@ -97,7 +96,6 @@ D|2|Polidaktylia to wada rozwojowa polegająca na występowaniu nadmiernej liczb
 S|1|Kto był inicjatorem i organizatorem pierwszych nowożytnych igrzysk olimpijskich?|Pierre de Coubertin|Avery Brundage|Juan Antonio Samaranch|Thomas Bach
 T|1|Jak nazywa się zwierzę o wspaniałych, rozgałęzionych rogach, żyjące w Arktyce, które w baśni zaprzężone jest do sań św. Mikołaja?|renifer|łoś|jeleń|daniel
 N|2|Według polskiej terminologii z ilu milionów składa się bilion?|z miliona|z tysiąca|ze stu|z miliarda
-Q|1|Ile strun ma klasyczna gitara?|6|4|7|12
 H|3|Kirasjerzy walczyli pieszo czy konno?|konno|pieszo|na wozach|na okrętach
 N|2|Czy w warunkach naturalnych fluor jest gazem, czy cieczą?|gazem|cieczą|ciałem stałym|plazmą
 M|1|O złote jabłko ubiegały się trzy boginie: Atena, Afrodyta i...?|Hera|Artemida|Demeter|Hestia

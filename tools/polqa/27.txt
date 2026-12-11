@@ -35,7 +35,6 @@ Y|2|Do której rodziny zwierząt należy lama?|wielbłądowatych|koniowatych|jel
 K|3|W którym wieku żył Sofokles?|w V w. p.n.e.|w VII w. p.n.e.|w III w. p.n.e.|w I w. n.e.
 W|2|W której europejskiej stolicy funkcjonuje lunapark Tivoli?|w Kopenhadze|w Sztokholmie|w Oslo|w Helsinkach
 G|1|Którym kolorem zostało nazwane morze będące częścią Oceanu Arktycznego?|białym|czerwonym|czarnym|żółtym
-V|1|W którym państwie wynaleziono papier?|w Chinach|w Egipcie|w Indiach|w Japonii
 J|3|Jak nazywa się chorobliwy lęk przed ogniem?|arsonfobia|akrofobia|hydrofobia|nyktofobia
 B|2|W których latach XX wieku rozpoczęto produkcję samochodu osobowego Fiat 126p w Bielsku-Białej – siedemdziesiątych czy osiemdziesiątych?|siedemdziesiątych|sześćdziesiątych|osiemdziesiątych|dziewięćdziesiątych
 S|1|W którym europejskim mieście działają kluby piłkarskie Real i Atletico?|w Madrycie|w Barcelonie|w Walencji|w Sewilli
@@ -88,7 +87,6 @@ T|2|Na ilu filarach wiary opiera się islam?|na pięciu|na trzech|na siedmiu|na 
 A|1|Jak w arabskich baśniach brzmi zaklęcie otwierające drzwi do skarbca?|„Sezamie, otwórz się”|„Abrakadabra”|„Hokus-pokus”|„Czary-mary”
 K|1|Jakim kwiatem opiekował się Mały Książę?|różą|lilią|tulipanem|baobabem
 Q|2|Kto skomponował muzykę do baletu „Śpiąca królewna” według bajki Charlesa Perraulta?|Piotr Czajkowski|Siergiej Prokofiew|Igor Strawiński|Nikołaj Rimski-Korsakow
-N|1|Kto opracował Układ Okresowy Pierwiastków?|Dmitrij Mendelejew|Antoine Lavoisier|John Dalton|Robert Boyle
 T|2|Kto oddał życie za Franciszka Gajowniczka?|Maksymilian Kolbe|Jerzy Popiełuszko|Albert Chmielowski|Rafał Kalinowski
 H|3|Czy tzw. getta ławkowe miały miejsce w szkołach średnich, czy na uczelniach wyższych?|na uczelniach wyższych|w szkołach średnich|w szkołach podstawowych|w szkołach wojskowych
 H|3|Jak brzmiała pełna nazwa konspiracyjnej organizacji posługującej się skrótem WIN, utworzonej w 1945 r. w Polsce?|Zrzeszenie Wolność i Niezawisłość|Wojsko I Naród|Wolni i Niepodlegli|Walka i Niepodległość

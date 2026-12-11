@@ -11,7 +11,6 @@ K|3|Który utwór Zbigniewa Herberta kończy się słowami: „Bądź wierny, id
 G|3|Basen Labradorski, Gujański, Angolski – to baseny którego oceanu?|Atlantyckiego|Indyjskiego|Spokojnego|Arktycznego
 J|1|Jak nazywa się najlepszy uczeń w klasie albo szkole?|prymus|pupil|lider|faworyt
 K|2|Dla której epoki charakterystyczne jest hasło „praca u podstaw”?|pozytywizm|romantyzm|oświecenie|Młoda Polska
-L|1|Ile lat trwa kadencja polskiego prezydenta?|5|4|6|7
 Q|1|W jakim mieście powstał zespół The Beatles?|w Liverpoolu|w Londynie|w Manchesterze|w Birmingham
 Y|3|Jak nazywa się nauka o ssakach?|mammologia|ornitologia|herpetologia|ichtiologia
 M|3|Jaką szczególną właściwość posiadał szyszak Hadesa?|zapewniał niewidzialność|zabijał wzrokiem|chronił przed ogniem|pozwalał latać
@@ -27,7 +26,6 @@ S|1|Jak nazywa się największy stadion w Polsce?|PGE Narodowy|Stadion Śląski|
 A|2|Jak miała na imię pajęczyca z Pszczółki Mai?|Tekla|Flip|Gucio|Aleksander
 H|3|Który kanclerz RFN otrzymał Pokojową Nagrodę Nobla?|Willy Brandt|Konrad Adenauer|Helmut Kohl|Helmut Schmidt
 G|1|Który szczyt jest najwyższy?|Kasprowy Wierch|Giewont|Gubałówka|Nosal
-V|1|W którym państwie wynaleziono proch strzelniczy?|w Chinach|w Indiach|w Persji|w Egipcie
 H|3|W którym wieku została zawarta konwencja haska zakazująca używania broni dum-dum?|w XIX|w XVIII|w XX|w XVII
 G|2|Który zwrotnik przebiega przez Amerykę Południową?|Koziorożca|Raka|żaden|oba
 K|2|Niechcicowie to bohaterowie…|„Nocy i dni”|„Nad Niemnem”|„Lalki”|„Chłopów”
@@ -55,8 +53,6 @@ S|1|Jak nazywa się elastyczna deska umożliwiająca wybicie przy skokach do wod
 J|2|Lituanistyka to nauka o literaturze i języku którego kraju?|Litwy|Łotwy|Białorusi|Estonii
 H|2|Czym jest kirys?|częścią zbroi|bronią sieczną|bronią palną|tarczą
 T|3|W architekturze islamu bab to…|brama|okno|kopuła|wieża
-Y|1|Która ryba jest największa?|rekin wielorybi|żarłacz biały|manta|sum
-N|1|Kto w XVII wieku sformułował prawo powszechnego ciążenia?|Isaac Newton|Galileusz|Jan Kepler|Mikołaj Kopernik
 R|2|Jak nazywa się fachowiec od analizy pisma ręcznego?|grafolog|kaligraf|grafik|daktyloskop
 G|2|W którym współczesnym państwie leży historyczna kraina Galilea?|w Izraelu|w Libanie|w Jordanii|w Syrii
 S|2|Do czego służy pagaj?|do wiosłowania|do łowienia ryb|do cumowania|do żeglowania

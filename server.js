@@ -107,6 +107,7 @@ function createRoom() {
     set: { ...DEFAULT_SET, off: [] }
   };
   room.plan = buildPlan(room.set);
+  resetQ(room);   // puste odpowiedzi itd. – rozłączenie w poczekalni nie może trafić na brakujące pola
   rooms.set(room.code, room);
   return room;
 }
@@ -286,6 +287,7 @@ function waitingFor(room) {
   return online(room).filter(p => (t !== 'final' || isFinalist(room, p.id)) && !room.out.has(p.id));
 }
 function checkDone(room) {
+  if (room.phase !== 'q' && room.phase !== 'bet') return;
   const w = waitingFor(room);
   if (room.phase === 'bet') {
     if (w.length && w.every(p => room.bets[p.id] !== undefined)) { clearT(room); T(room, () => startQ(room), 900); }
@@ -429,7 +431,10 @@ function endGame(room) {
     const rest = list(room).filter(p => !isFinalist(room, p.id)).sort(byScore);
     room.ranking = [...fin, ...rest].map(p => p.id);
     room.fans = rest.filter(p => p.fpick && p.fpick === room.winner).map(p => p.id);
-  } else room.ranking = list(room).sort(byScore).map(p => p.id);
+  } else {   // gra bez finału: wygrywa najwięcej punktów
+    room.ranking = list(room).sort(byScore).map(p => p.id);
+    room.winner = room.ranking[0] || null;
+  }
   room.phase = 'end'; room.q = null; broadcast(room);
 }
 function press(room, p, btn) {
@@ -473,12 +478,16 @@ function freePreset(room) {
 }
 
 /* ---------- połączenia ---------- */
-io.on('connection', socket => {
+io.on('connection', raw => {
+  const socket = { data: raw.data, id: raw.id, join: c => raw.join(c), leave: c => raw.leave(c),
+    on: (ev, fn) => raw.on(ev, (...a) => { try { fn(...a); } catch (e) { console.error('Błąd w', ev, e); } }) };
+  Object.defineProperty(socket, 'data', { get: () => raw.data, set: v => { raw.data = v; } });
   const getRoom = () => rooms.get(socket.data.code);
   const ack = (cb, v) => { if (typeof cb === 'function') cb(v); };
   const me = () => { const room = getRoom(); return room && socket.data.role === 'player' ? [room, room.players.get(socket.data.pid)] : [room, null]; };
 
-  socket.on('host:create', ({ history } = {}, cb) => {
+  socket.on('host:create', (o, cb) => {
+    const { history } = o && typeof o === 'object' ? o : {};
     const room = createRoom();
     room.seen = tvHistory(history);
     socket.data = { role: 'host', code: room.code };
@@ -486,7 +495,8 @@ io.on('connection', socket => {
     ack(cb, { ok: true, code: room.code, token: room.hostToken });
     broadcast(room);
   });
-  socket.on('host:resume', ({ code, token, history } = {}, cb) => {
+  socket.on('host:resume', (o, cb) => {
+    const { code, token, history } = o && typeof o === 'object' ? o : {};
     const room = rooms.get(String(code || '').toUpperCase());
     if (!room || room.hostToken !== token) return ack(cb, { ok: false });
     for (const [id, t] of tvHistory(history)) if (!room.seen.has(id)) room.seen.set(id, t);
@@ -495,7 +505,8 @@ io.on('connection', socket => {
     ack(cb, { ok: true, code: room.code, token: room.hostToken });
     broadcast(room);
   });
-  socket.on('player:join', ({ code, name, pid, look } = {}, cb) => {
+  socket.on('player:join', (o, cb) => {
+    let { code, name, pid, look } = o && typeof o === 'object' ? o : {};
     const room = rooms.get(String(code || '').trim().toUpperCase());
     if (!room) return ack(cb, { ok: false, error: 'Nie ma pokoju o takim kodzie.' });
     pid = String(pid || '').slice(0, 40) || rid();
@@ -503,7 +514,9 @@ io.on('connection', socket => {
     if (!p) {
       if (room.phase !== 'lobby' && room.phase !== 'end') return ack(cb, { ok: false, error: 'Gra już trwa – poczekaj na następną.' });
       if (room.players.size >= MAX_PLAYERS) return ack(cb, { ok: false, error: `Pokój jest pełny (maks. ${MAX_PLAYERS} graczy).` });
-      const clean = String(name || '').trim().replace(/\s+/g, ' ').slice(0, 12) || 'Gracz';
+      let clean = String(name || '').trim().replace(/\s+/g, ' ').slice(0, 12) || 'Gracz';
+      const taken = new Set(list(room).map(x => x.name.toLowerCase()));
+      if (taken.has(clean.toLowerCase())) { let n = 2; while (taken.has((clean.slice(0, 10) + ' ' + n).toLowerCase())) n++; clean = clean.slice(0, 10) + ' ' + n; }
       const usedColors = new Set(list(room).map(x => x.color));
       p = { id: pid, name: clean, color: COLORS.find(c => !usedColors.has(c)) || COLORS[0], score: 0, step: 0, fpick: null, connected: true };
       p.look = cleanLook(look) || { p: freePreset(room) };
@@ -534,7 +547,8 @@ io.on('connection', socket => {
     if ((room.phase === 'lobby' || room.phase === 'end') && room.players.size > 0) startGame(room);
   });
   // Długość gry i zestaw rund – zmienia TV albo pierwszy gracz, tylko między grami.
-  socket.on('settings', ({ len, toggle } = {}) => {
+  socket.on('settings', (o) => {
+    const { len, toggle } = o && typeof o === 'object' ? o : {};
     const room = getRoom(); if (!room || (room.phase !== 'lobby' && room.phase !== 'end')) return;
     const isVip = socket.data.role === 'player' && list(room)[0] && list(room)[0].id === socket.data.pid;
     if (socket.data.role !== 'host' && !isVip) return;

@@ -68,8 +68,6 @@ G|2|W którym mieście europejskim deptakiem La Rambla dojdziemy do kolumny Kolu
 N|1|Pięć tygodni – ile to dni?|35|30|40|50
 H|3|W którym państwie zbudowano linię Gustawa – system niemieckich umocnień?|we Włoszech|we Francji|w Belgii|w Holandii
 W|1|W którym amerykańskim mieście stoi Statua Wolności?|w Nowym Jorku|w Waszyngtonie|w Bostonie|w Filadelfii
-L|2|Które jezioro jest najgłębsze w Polsce?|Hańcza|Drawsko|Wigry|Śniardwy
-H|1|Jak nazywał się ostatni imperator Rosji?|Mikołaj II|Aleksander III|Aleksander II|Mikołaj I
 G|1|Mińsk to stolica którego państwa?|Białorusi|Litwy|Ukrainy|Mołdawii
 F|1|Jak nazywał się polski reżyser twórca trylogii „Trzy kolory”?|Krzysztof Kieślowski|Krzysztof Zanussi|Roman Polański|Agnieszka Holland
 K|1|Jakie imię nosi tytułowy bohater powieści Bolesława Prusa „Faraon”?|Ramzes|Totmes|Echnaton|Cheops

@@ -10,11 +10,9 @@ Q|3|W jakim języku w oryginale była napisana Warszawianka?|po francusku|po pol
 L|2|Do ilu lat w Polsce nauka w szkole jest obowiązkowa?|do 18 lat|do 15 lat|do 16 lat|do 21 lat
 Q|2|Czyje życie opisuję książka pt. „Moonwalk”?|Michaela Jacksona|Neila Armstronga|Elvisa Presleya|Prince'a
 H|1|Wybuch którego wulkanu zniszczył starożytne Pompeje w 79 roku n.e.?|Wezuwiusza|Etny|Stromboli|Hekli
-Y|2|Ile ramion liczą kałamarnice?|10|8|6|12
 Y|3|Odmianą którego drzewa owocowego jest kronselka?|jabłoni|gruszy|śliwy|wiśni
 G|1|Która rzeka jest najdłuższa?|Amazonka|Missisipi|Dunaj|Wisła
 J|2|Dostać arbuza co znaczy?|odrzucić zaloty|dostać prezent|zostać pochwalonym|dostać awans
-K|1|Jak miał na imię lew z „Opowieści z Narnii”?|Aslan|Simba|Mufasa|Kaspian
 N|1|Jaką liczbę oznacza LX w zapisie rzymskim?|60|40|110|90
 W|2|Kto jest głową państwa w Irlandii?|prezydent|premier|król Wielkiej Brytanii|gubernator generalny
 W|2|Camorra to mafia…|włoska|hiszpańska|rosyjska|japońska
@@ -82,7 +80,6 @@ O|1|W którym jednostkach związanych ze światłem mierzy się ogromne odległo
 F|1|Jak nazywa się film opowiadający o czasach zdobywania Dzikiego Zachodu?|western|musical|thriller|melodramat
 H|2|Jakim dywizjonem był Dywizjon 303?|myśliwskim|bombowym|rozpoznawczym|transportowym
 Y|2|Jak nazywa się drzewo iglaste rosnące głównie w Kalifornii i Oregonie?|sekwoja|cedr|cyprys|modrzew
-T|1|Jak nazywa się dzień karnawału w którym jada się pączki?|tłusty czwartek|ostatki|środa popielcowa|Wielki Czwartek
 K|2|Jaką rybę złowił rybak w powieści „Stary człowiek i morze”?|marlina|tuńczyka|rekina|miecznika
 H|2|Jak nazywał się flagowy okręt admirała Nelsona w bitwie pod Trafalgarem?|HMS Victory|HMS Bounty|HMS Hood|HMS Dreadnought
 K|2|W którym wieku Edvard Munch namalował obraz „Krzyk”?|w XIX|w XX|w XVIII|w XVII

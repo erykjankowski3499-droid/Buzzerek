@@ -31,7 +31,6 @@ L|3|Ośrodkiem kultury której mniejszości narodowej jest Puńsk w województwi
 K|2|Który polski malarz jest autorem XIX-wiecznego obrazu „Wernyhora”?|Jan Matejko|Józef Chełmoński|Artur Grottger|Juliusz Kossak
 N|2|Jak miał na imię Kant, filozof niemiecki?|Immanuel|Johann|Friedrich|Georg
 O|1|Jak nazywają się pozostałości meteoroidów, które spadły na Ziemię?|meteoryty|meteory|komety|asteroidy
-D|1|Która część oka decyduje o jego kolorze?|tęczówka|źrenica|siatkówka|soczewka
 L|2|Które jezioro polskich Tatr jest największe?|Morskie Oko|Wielki Staw Polski|Czarny Staw pod Rysami|Smreczyński Staw
 Y|1|Które owady afrykańskie powodują znaczne szkody zjadając drewno?|termity|mrówki|szarańcza|korniki
 Y|3|Jaki kolor ma sierść konia bułanego?|beżowy|czarny|siwy|kasztanowy

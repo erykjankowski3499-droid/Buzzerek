@@ -105,7 +105,6 @@ W|1|Jak nazywa się pomnik przedstawiający posąg kobiety trzymającej płonąc
 O|1|Jak wabił się pierwszy pies na orbicie okołoziemskiej?|Łajka|Biełka|Striełka|Pluton
 C|1|Z której rośliny wytwarzany jest olej arachidowy?|z orzeszków ziemnych|z oliwek|z rzepaku|z kokosa
 F|2|Jaką postać zagrał Clark Gable w filmie „Przeminęło z wiatrem”?|Rhetta Butlera|Ashleya Wilkesa|Franka Kennedy'ego|Charlesa Hamiltona
-M|2|Jak w mitologii egipskiej nazywał się opiekun zmarłych odprowadzający ich na sąd?|Anubis|Horus|Thot|Set
 F|2|Jak miała na imię polska aktorka o nazwisku Jędrusik?|Kalina|Kamila|Karolina|Kinga
 H|3|Jak nazywał się za czasów pryncypatu skarbiec cesarski?|fiskus|eraryum|kwestura|cenzus
 F|1|Jak nazywa się aktorka, która dwukrotnie wcieliła się w postać Lary Croft?|Angelina Jolie|Alicia Vikander|Milla Jovovich|Kate Beckinsale

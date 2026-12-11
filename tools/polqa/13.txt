@@ -32,7 +32,6 @@ K|1|Jak nazywała się wyspa, na której hrabia Monte Christo odnalazł skarb?|M
 T|2|Jak w kościele katolickim nazywa się ozdobna świeca wielkanocna?|paschał|gromnica|lampion|menora
 Y|2|Jakiego koloru jest kwiat śnieżycy wiosennej?|biały|żółty|fioletowy|niebieski
 G|2|W których polskich górach znajduje się schronisko Murowaniec?|w Tatrach|w Karkonoszach|w Bieszczadach|w Beskidzie Śląskim
-G|1|Jak nazywa się najwyższy szczyt Bieszczad?|Tarnica|Halicz|Połonina Wetlińska|Bukowe Berdo
 K|2|„Tak, zemsta, zemsta na wroga, z Bogiem i choćby mimo Boga” – kto wypowiada te słowa w III części „Dziadów” Adama Mickiewicza?|Konrad|Ksiądz Piotr|Senator|Gustaw z IV części
 K|3|„Szachinszach” Kapuścińskiego opowiada o którym kraju?|o Iranie|o Iraku|o Afganistanie|o Etiopii
 E|2|Z którego państwa pochodzi szybki taniec towarzyski paso doble?|z Hiszpanii|z Argentyny|z Brazylii|z Kuby
@@ -80,7 +79,6 @@ W|2|Jaki jest język urzędowy w Nikaragui?|hiszpański|portugalski|angielski|fr
 Q|2|Na jakim instrumencie grał Jan Sebastian Bach?|na organach|na skrzypcach|na wiolonczeli|na flecie
 J|1|Czym można odpłacić za nadobne?|pięknym|złotym|uśmiechem|słowem
 S|2|W którym mieście znajduje się stadion piłkarski Maracanã?|w Rio de Janeiro|w São Paulo|w Buenos Aires|w Brasílii
-G|2|Które państwo afrykańskie jest najludniejsze?|Nigeria|Egipt|Etiopia|RPA
 J|1|Kto według przysłowia pali w starym piecu?|diabeł|kominiarz|dziadek|kot
 J|3|Ile liter liczy klasyczny alfabet grecki?|24|26|22|32
 H|2|W którym wieku powstały Austro-Węgry?|w XIX|w XVIII|w XX|w XVII

@@ -196,7 +196,7 @@ function bet() {
 }
 function banner() {
   const ph = S.phase, t = S.round.type;
-  if (ph === 'q' && S.holder) return `<div class="hold">${nm(byId(S.holder))} wcisnął buzzer! Odpowiada… <span id="ht"></span></div>`;
+  if (ph === 'q' && S.holder) return `<div class="hold">Buzzer! Odpowiada ${nm(byId(S.holder))}… <span id="ht"></span></div>`;
   if (ph === 'steal') return `<div class="hold thief">${nm(byId(S.thief))} odpowiada pierwszy i wybiera, komu ukraść ${S.steal} pkt… <span id="ht"></span></div>`;
   if (ph === 'aim') return `<div class="hold cake">${nm(byId(S.thrower))} odpowiada najszybciej i celuje tortem… <span id="ht"></span></div>`;
   if (ph === 'q' && t !== 'final') {
@@ -208,7 +208,7 @@ function banner() {
   if (S.victim) return `<div class="hold thief">${nm(byId(S.thief))} okrada ${nm(byId(S.victim))} z ${S.steal} pkt!</div>`;
   if (t === 'thief') return `<div class="hold">${S.thief ? `${nm(byId(S.thief))} zgarnia ${S.steal} pkt!` : 'Nikt nie odpowiedział dobrze – nikt nie kradnie.'}</div>`;
   if (S.target) return `<div class="hold cake">${nm(byId(S.thrower))} trafia tortem ${nm(byId(S.target))}! −${S.cake} pkt</div>`;
-  if (t === 'cake') return `<div class="hold">${S.thrower ? `${nm(byId(S.thrower))} zjada tort sam – nie ma w kogo rzucić!` : 'Nikt nie odpowiedział dobrze – tort zostaje na stole.'}</div>`;
+  if (t === 'cake') return `<div class="hold">${S.thrower ? `${nm(byId(S.thrower))} zjada tort – nie ma w kogo rzucić!` : 'Nikt nie odpowiedział dobrze – tort zostaje na stole.'}</div>`;
   if (t === 'final') return `<div class="hold">${S.fastest ? `Najszybszy: ${nm(byId(S.fastest))} – dwa szczeble w górę!` : 'Nikt nie odpowiedział dobrze.'}</div>`;
   return '';
 }

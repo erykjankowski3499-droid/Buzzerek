@@ -76,7 +76,6 @@ D|1|Ile wszystkich palców ma człowiek?|20|10|18|24
 J|1|Proszę podać rozwiązanie zagadki: nie je, nie pije, a chodzi i bije?|zegar|pies|deszcz|wiatr
 C|1|Brukselka to odmiana…|kapusty|dyni|sałaty|cebuli
 E|2|Jak z francuskiego nazywa się wykaz utworów granych w danym teatrze w danym czasie?|repertuar|afisz|program|libretto
-Q|1|Kto jest liderem i solistą zespołu Kult?|Kazik Staszewski|Muniek Staszczyk|Krzysztof Skiba|Tomasz Lipiński
 H|3|Co przedstawia widowisko naumachia?|bitwę morską|wyścig rydwanów|walkę gladiatorów|polowanie na zwierzęta
 G|1|Na którym kontynencie rozciąga się pustynia Gobi?|w Azji|w Afryce|w Ameryce Płd.|w Australii
 U|3|Kto jest autorem „traktatu o dobrej robocie”?|Tadeusz Kotarbiński|Roman Ingarden|Leszek Kołakowski|Władysław Tatarkiewicz
@@ -85,7 +84,6 @@ G|3|Czarna Hańcza rozpoczyna swój bieg w Polsce – a w jakim kraju kończy?|n
 G|2|Nad jaką zatoką leży Hawana?|nad Zatoką Meksykańską|nad Zatoką Gwinejską|nad Zatoką Perską|nad Zatoką Hudsona
 O|2|Jak nazywa się zewnętrzna warstwa atmosfery Słońca?|korona słoneczna|chromosfera|fotosfera|heliosfera
 L|2|Jakie jest ograniczenie prędkości w strefie zamieszkania?|20 km/h|30 km/h|40 km/h|50 km/h
-H|1|Który rzymski wódz rzekł „Kości zostały rzucone” przekraczając Rubikon?|Juliusz Cezar|Pompejusz|Marek Antoniusz|Hannibal
 T|2|Na czym znajduje się napis: „żywych zwołuję, zmarłych opłakuję”?|na dzwonach|na nagrobkach|na krzyżach|na sztandarach
 H|1|Epoka jakiego metalu nastąpiła po epoce brązu?|żelaza|miedzi|srebra|złota
 V|2|Jak nazywał się konstruktor pierwszego sztywnego sterowca?|Ferdinand von Zeppelin|Otto Lilienthal|Hugo Junkers|Ferdinand Porsche
@@ -108,7 +106,6 @@ J|1|Monday to po angielsku który dzień tygodnia?|poniedziałek|niedziela|wtore
 J|2|Co oznacza łacińskie „festina lente”?|śpiesz się powoli|carpe diem|zwyciężaj|idź naprzód
 J|3|Jak nazywa się używany obecnie alfabet rosyjski?|grażdanka|głagolica|cyrylica starocerkiewna|łacinka
 H|2|W którym roku rozpoczęła działalność ONZ?|w 1945|w 1919|w 1948|w 1939
-M|1|Jak nazywał się król z mitologii greckiej, którego dotyk zamieniał wszystko w złoto?|Midas|Krezus|Minos|Tantal
 Z|1|Hydrofobia to paniczny lęk przed?|wodą|wysokością|ogniem|pająkami
 U|2|Jak nazywała się pierwsza w historii Indii kobieta pełniąca funkcję premiera?|Indira Gandhi|Sonia Gandhi|Benazir Bhutto|Pratibha Patil
 J|2|Instytut Cervantesa powstał w celu upowszechniania którego języka?|hiszpańskiego|portugalskiego|włoskiego|francuskiego

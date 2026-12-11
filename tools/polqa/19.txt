@@ -80,7 +80,6 @@ K|2|Podczas której wojny toczy się akcja powieści Kolumbowie?|podczas II wojn
 H|2|Belle époque to okres przed czy po I wojnie światowej?|przed I wojną światową|po I wojnie światowej|po II wojnie światowej|w czasie I wojny
 W|1|Jurta to namiot ludów koczowniczych Azji czy Indian?|Azji|Indian|Afryki|Australii
 J|2|Komu przysługuje kurtuazyjny tytuł magnificencji?|rektorowi|dziekanowi|prezydentowi|biskupowi
-T|1|Jak nazywamy inaczej 50. rocznicę ślubu?|złote gody|srebrne gody|diamentowe gody|brylantowe gody
 L|2|Wizerunek którego króla Polski widnieje na banknocie 500 złotowym?|Jana III Sobieskiego|Zygmunta Starego|Kazimierza Wielkiego|Władysława Jagiełły
 J|2|Jak z łaciny nazywa się wykaz i sprostowanie omyłek, dostrzeżony już po wydruku?|errata|aneks|indeks|apendyks
 K|2|W którym wieku miał miejsce kierunek w sztuce art déco?|w XX wieku|w XVIII wieku|w XIX wieku|w XVII wieku
@@ -103,7 +102,6 @@ K|3|Które zwierzęta w powieści „Dracula” nazywane są dziećmi nocy?|wilk
 H|2|Jak nazywała się słynna królowa Babilonu, znana z wiszących ogrodów?|Semiramida|Kleopatra|Nefretete|Dydona
 W|2|W którym mieście Madame Tussaud założyła galerię figur woskowych?|w Londynie|w Paryżu|w Amsterdamie|w Berlinie
 G|1|Jak nazywa się łańcuch górski w północno-wschodniej części Półwyspu Iberyjskiego?|Pireneje|Alpy|Apeniny|Sierra Nevada
-K|1|Kto napisał powieść „Nad Niemnem”?|Eliza Orzeszkowa|Maria Konopnicka|Gabriela Zapolska|Maria Dąbrowska
 H|3|Wachmistrz w kawalerii to odpowiednik jakiego stopnia w piechocie?|sierżanta|kaprala|porucznika|chorążego
 C|3|Z którego państwa pochodzi musztarda sarepska?|z Rosji|z Francji|z Niemiec|z Anglii
 J|2|Jak górnicy nazywają zmianę robotniczą w kopalni?|szychta|fucha|szpera|grubka

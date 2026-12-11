@@ -102,12 +102,10 @@ F|2|Jaki tytuł nosił thriller erotyczny, w którym główne role zagrali Micha
 M|1|Jakie imię nosiła postać obdarowana przez Zeus puszką zawierającą wszystkie nieszczęścia?|Pandora|Persefona|Penelopa|Psyche
 S|3|Jak nazywał się amerykański bejsbolista, mąż Marilyn Monroe?|Joe DiMaggio|Babe Ruth|Mickey Mantle|Lou Gehrig
 P|2|Jak nazywa się autorka programu „Sprawa dla reportera”?|Elżbieta Jaworowicz|Krystyna Czubówna|Ewa Drzyzga|Monika Olejnik
-A|1|Kto napisał utwór dla dzieci „Lokomotywa”?|Julian Tuwim|Jan Brzechwa|Maria Konopnicka|Wanda Chotomska
 Q|1|Jak nazywamy zespół muzyczny złożony z pięciu instrumentalistów?|kwintet|kwartet|sekstet|tercet
 G|2|Zobaczyć... i umrzeć – o które miasto chodzi?|Neapol|Wenecję|Rzym|Paryż
 C|2|Anchois to francuskie określenie potrawy z ryb, ślimaków czy żabich udek?|z ryb|ze ślimaków|z żabich udek|z ostryg
 J|1|Angielski harcerz to...?|skaut|zuch|wilczek|druh
-H|2|W jakim państwie panowała Katarzyna Medycejska?|we Francji|we Włoszech|w Hiszpanii|w Austrii
 K|3|Ile armat miała reduta Ordona w wierszu Adama Mickiewicza?|6|3|10|12
 W|2|Prezydentem którego kraju był Juan Domingo Perón?|Argentyny|Chile|Brazylii|Urugwaju
 K|3|Kto jest autorem obrazu „Sąd Ostateczny” znajdującego się w Gdańsku?|Hans Memling|Albrecht Dürer|Hieronim Bosch|Pieter Bruegel

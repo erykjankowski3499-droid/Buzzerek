@@ -70,7 +70,6 @@ G|2|Na którym kontynencie leży Gambia?|w Afryce|w Azji|w Ameryce Południowej|
 G|3|W marcu rozpoczyna się noc polarna na którym biegunie?|na południowym|na północnym|na obu|na żadnym
 M|1|Z której wyspy uciekał na skrzydłach Ikar?|z Krety|z Cypru|z Sycylii|z Rodos
 Y|2|Jak nazywa się największe zwierzę z rodziny fokowatych?|słoń morski|lew morski|mors|foka szara
-T|1|Którego dnia obchodzony jest Międzynarodowy Dzień Kobiet?|8 marca|1 marca|8 kwietnia|1 maja
 G|2|Jaki jest język urzędowy w Ekwadorze?|hiszpański|portugalski|keczua|angielski
 F|3|Pracy nad jakim filmem nie dokończył z powodu śmierci Andrzej Munk?|„Pasażerka”|„Eroica”|„Zezowate szczęście”|„Człowiek na torze”
 N|1|Czym zajmuje się speleologia?|badaniem jaskiń|badaniem wulkanów|badaniem mórz|badaniem lodowców
@@ -80,7 +79,6 @@ F|3|Nikos Kazandzakis jest autorem powieści, która została zekranizowana, a f
 K|3|Kto napisał powieść „Dzieci Arbatu”?|Anatolij Rybakow|Aleksander Sołżenicyn|Michaił Bułhakow|Borys Pasternak
 S|1|NHL to zawodowa liga hokeja czy koszykówki?|hokeja|koszykówki|baseballu|futbolu amerykańskiego
 J|2|Jak z łaciny nazywa się przymusowe odosobnienie przeciwników politycznych?|internowanie|ekstradycja|deportacja|amnestia
-A|1|Jak nazywa się miś z klapniętym uszkiem z popularnej dobranocki?|Miś Uszatek|Miś Coralgol|Kubuś Puchatek|Miś Paddington
 H|3|Które państwo zostało podzielone wzdłuż 17. równoleżnika na konferencji w Genewie w 1954 r.?|Wietnam|Korea|Laos|Kambodża
 Z|1|Jak miał na imię polski kardiochirurg, profesor Religa?|Zbigniew|Marian|Wojciech|Andrzej
 O|3|Jak nazywa się dział astronomii zajmujący się badaniem powierzchni Księżyca?|selenografia|astrometria|heliografia|kosmografia
@@ -102,13 +100,11 @@ L|1|W którym nadmorskim mieście możemy spacerować po Długim Targu?|w Gdańs
 W|1|W którym państwie europejskim oprócz Rosji walutą jest rubel?|na Białorusi|na Ukrainie|na Litwie|w Mołdawii
 S|1|Jak nazywa się pojedynek pomiędzy zwycięzcami ćwierćfinałów?|półfinał|finał|ćwierćfinał|baraż
 H|2|Jakim trzyliterowym skrótem oznaczano radzieckie samoloty myśliwskie?|MiG|Tu|Su|Ił
-T|1|W który dzień tygodnia w kościele katolickim przypada Boże Ciało?|w czwartek|w niedzielę|w piątek|w środę
 Q|1|Hymn którego państwa rozpoczyna się słowami: „Naprzód, dzieci ojczyzny”?|Francji|Belgii|Włoch|Hiszpanii
 H|3|Tymczasową stolicą którego azjatyckiego kraju był w XX wieku Nankin?|Chin|Japonii|Korei|Wietnamu
 K|1|Jak miał na imię przyjaciel Tomka Sawyera?|Huck Finn|Tom Thumb|Joe Harper|Ben Rogers
 W|1|Jak nazywa się tradycyjny strój górali szkockich, krótka spódniczka w kratę?|kilt|sarong|sari|tartan
 H|1|Żoną którego króla była Maria Kazimiera d'Arquien, zwana Marysieńką?|Jana III Sobieskiego|Jana Kazimierza|Michała Korybuta Wiśniowieckiego|Augusta II Mocnego
-G|1|Jak nazywa się stolica Niemiec?|Berlin|Bonn|Monachium|Frankfurt
 B|1|Z którego kraju pochodzi dyktator mody Christian Dior?|z Francji|z Włoch|z Belgii|ze Szwajcarii
 S|2|Jak nazywa się indiańska łódź o szkielecie z drewna, pokryta korą brzozową, pierwowzór kanadyjki?|kanu|kajak|ponton|gondola
 N|2|Ile przyprostokątnych ma trójkąt ostrokątny?|żadnej|jedną|dwie|trzy

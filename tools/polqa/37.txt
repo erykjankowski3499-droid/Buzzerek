@@ -89,7 +89,6 @@ W|2|Przez oddzielenie części którego państwa powstał Bangladesz?|Pakistanu|
 R|3|Jak nazywa się uniform dla służb hotelowych, restauracyjnych, domowych?|liberia|toga|habit|frak
 G|1|Do którego państwa należy wyspa Korsyka?|do Francji|do Włoch|do Hiszpanii|do Grecji
 Y|3|W którym kolorze są ksantofile, barwniki występujące w kwiatach i roślinach?|żółte|niebieskie|fioletowe|zielone
-A|1|Kto napisał baśń pt. „Brzydkie kaczątko”?|Hans Christian Andersen|bracia Grimm|Charles Perrault|Ezop
 H|2|W którym wieku z Francji wyruszyła wyprawa do Egiptu pod wodzą Napoleona I?|w XVIII wieku|w XVII wieku|w XIX wieku|w XVI wieku
 K|3|Kto jest autorem powieści „Msza za miasto Arras”?|Andrzej Szczypiorski|Tadeusz Konwicki|Kazimierz Brandys|Jerzy Andrzejewski
 H|2|Jak nazwano noc z 29 na 30 czerwca 1934 roku, kiedy to w Niemczech miała miejsce seria morderstw politycznych?|Noc Długich Noży|Noc Kryształowa|Noc św. Bartłomieja|Krwawa Niedziela

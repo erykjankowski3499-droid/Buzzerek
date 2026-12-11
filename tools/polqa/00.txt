@@ -87,7 +87,6 @@ H|2|Kardynał Richelieu był sekretarzem którego francuskiego króla?|Ludwika X
 K|2|Z jakiego materiału wykonana jest rzeźba Augusta Rodina „Myśliciel”?|z brązu|z marmuru|z granitu|z gipsu
 H|2|Jak nazywa się polski niszczyciel z czasów II wojny światowej, dziś okręt-muzeum w Gdyni?|Błyskawica|Grom|Burza|Orzeł
 K|1|„Biega, krzyczy pan Hilary” – kto jest autorem tych słów?|Julian Tuwim|Jan Brzechwa|Maria Konopnicka|Aleksander Fredro
-U|2|Kto był odkrywcą wodospadów Wiktorii?|David Livingstone|Henry Morton Stanley|James Cook|Vasco da Gama
 T|1|W którym miesiącu przypada wspomnienie tzw. zimnych ogrodników?|w maju|w kwietniu|w czerwcu|w marcu
 N|2|Jak nazywa się elektroda połączona z ujemnym biegunem źródła prądu?|katoda|anoda|dioda|elektrolit
 K|3|Kto napisał utwór „Coś ty Atenom zrobił, Sokratesie”?|Cyprian Kamil Norwid|Juliusz Słowacki|Adam Asnyk|Zygmunt Krasiński

@@ -16,7 +16,6 @@ C|3|Czym są diablotki?|plackami z ciasta francuskiego|zupą rybną|pikantną ki
 W|1|Forint to waluta którego państwa?|Węgier|Rumunii|Czech|Chorwacji
 L|2|Jaką nazwę noszą połączone izby Sejmu i Senatu RP?|Zgromadzenie Narodowe|Rada Narodowa|Sejm Walny|Parlament Europejski
 A|2|Jaki był zawód Rumcajsa zanim został rozbójnikiem?|szewc|kowal|krawiec|młynarz
-H|1|Jak nazywał się pierwszy prezydent USA?|George Washington|Thomas Jefferson|John Adams|Abraham Lincoln
 K|2|Kto jest autorem powieści „Popiół i diament”?|Jerzy Andrzejewski|Tadeusz Konwicki|Jarosław Iwaszkiewicz|Kazimierz Brandys
 H|2|W którym państwie znajdują się ruiny starożytnego miasta Memfis?|w Egipcie|w Grecji|w Iraku|w Libii
 E|1|Ile wież stoi na szachownicy na początku partii?|2|4|1|8

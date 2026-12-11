@@ -50,7 +50,6 @@ H|1|W którym starożytnym mieście budowano wieżę Babel?|w Babilonie|w Niniwi
 F|2|Które dzieło Trylogii Hoffmann zekranizował jako pierwsze?|„Pana Wołodyjowskiego”|„Ogniem i mieczem”|„Potop”|„Krzyżaków”
 L|2|Który organ w Polsce wybiera członków Trybunału Stanu?|Sejm|Senat|prezydent|Zgromadzenie Narodowe
 T|2|Jaką nazwę pochodzącą od imienia założyciela nosi Zakon Braci Mniejszych?|franciszkanie|dominikanie|benedyktyni|paulini
-H|1|Który król zastał Polskę drewnianą, a zostawił murowaną?|Kazimierz Wielki|Bolesław Chrobry|Władysław Jagiełło|Zygmunt Stary
 H|1|Jakie stanowisko pełnił Otto von Bismarck?|kanclerz|cesarz|prezydent|marszałek
 V|2|Jak nazywa się litera alfabetu Morse'a oznaczana jako trzy kreski?|O|S|T|M
 H|1|Służący rycerza przygotowujący się do stanu rycerskiego to...?|giermek|paź|kasztelan|herold
@@ -110,7 +109,6 @@ H|1|Jak nazywała się policja polityczna w III Rzeszy?|gestapo|abwehra|SA|stasi
 J|1|Co znaczą słowa „Et tu, Brute, contra me”?|I ty, Brutusie, przeciw mnie?|Kości zostały rzucone|Przybyłem, zobaczyłem, zwyciężyłem|Dziel i rządź
 F|1|Jak ma na imię amerykański aktor, syn Kirka Douglasa?|Michael|Kirk Jr.|Douglas|Brian
 G|2|Która europejska stolica leży najbliżej polskiej granicy?|Berlin|Praga|Wilno|Bratysława
-G|1|Które miasto jest stolicą województwa podkarpackiego?|Rzeszów|Przemyśl|Krosno|Tarnów
 J|1|Jak z łaciny nazywa się ćwiczenie ortograficzne polegające na zapisywaniu tekstu?|dyktando|kaligrafia|wypracowanie|recytacja
 J|3|Jak z francuskiego nazywa się oficjalne zaprzeczenie albo sprostowanie jakiejś wiadomości?|dementi|démarche|exposé|communiqué
 Q|3|Jak z francuskiego nazywa się czytanie nut głosem?|solfeż|wokaliza|kantylena|recytatyw

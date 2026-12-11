@@ -77,7 +77,6 @@ K|3|Który postimpresjonista namalował obrazy „Żółty Chrystus” i „Bia�
 T|1|Który zakon ma siedzibę na Jasnej Górze w Częstochowie?|paulini|dominikanie|jezuici|cystersi
 C|3|Pampuch to:|pączek|naleśnik|pierog|placek
 H|3|Który europejski żeglarz pierwszy dotarł do Brazylii?|Pedro Álvares Cabral|Vasco da Gama|Amerigo Vespucci|Bartolomeu Dias
-F|1|Jak nazywa się nowozelandzki reżyser filmowej trylogii „Władca pierścieni”?|Peter Jackson|James Cameron|Ridley Scott|Taika Waititi
 T|1|Który dzień tygodnia jest dniem świątecznym dla muzułmanów?|piątek|sobota|niedziela|czwartek
 J|2|Co oznacza słowo peregrynacja?|pielgrzymka|przeprowadzka|pogoń|przemiana
 E|2|„Sygnały dnia” to poranna audycja której stacji radiowej?|Polskiego Radia Program 1|Radia ZET|RMF FM|Trójki

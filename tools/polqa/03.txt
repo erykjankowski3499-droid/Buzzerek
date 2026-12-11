@@ -104,7 +104,6 @@ H|2|Jaki przydomek nosiła królowa Anglii Maria I Tudor?|Krwawa Maria|Królowa 
 R|3|Jak nazywa się rysunek złożony z przecinających się linii, umieszczany na banknotach?|gilosz|hologram|znak wodny|recto
 Q|2|W którym wieku powstały słowa Roty?|w XX|w XIX|w XVIII|w XXI
 K|1|Jak miał na imię Makuszyński?|Kornel|Kazimierz|Konstanty|Karol
-Q|1|Która piosenkarka wylansowała przeboje „Like a virgin” i „Material girl”?|Madonna|Cyndi Lauper|Whitney Houston|Kylie Minogue
 O|1|Jak nazywa się zagłębienie na powierzchni Księżyca wywołane uderzeniem meteorytu?|krater|kaldera|morze|dolina
 G|1|W której europejskiej stolicy wznosi się Akropol?|w Atenach|w Rzymie|w Stambule|w Nikozji
 S|1|Drużyna którego kraju jest zwyczajowo określana jako Pomarańczowi?|Holandii|Belgii|Irlandii|Hiszpanii

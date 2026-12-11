@@ -64,7 +64,6 @@ H|1|Do którego państwa prowadzi z Europy „szlak jedwabny”?|do Chin|do Indi
 I|1|Jak nazywa się urządzenie służące do wyświetlania na ekranie informacji tekstowej lub graficznej z komputera?|monitor|drukarka|skaner|klawiatura
 Q|3|Andantino to tempo względem andante:|szybsze|wolniejsze|takie samo|dwa razy wolniejsze
 R|2|Szybki wzrost koniunktury to:|boom|krach|recesja|stagnacja
-A|1|Jak ma na imię najlepszy przyjaciel pszczółki Mai?|Gucio|Filip|Bolek|Pszczółek
 H|2|Za co został skazany Al Capone?|za oszustwa podatkowe|za morderstwo|za przemyt alkoholu|za napad na bank
 W|3|Jak nazywa się dzielnica Nowego Jorku położona między zatoką Hudson a wyspą Long Island?|Bronx|Brooklyn|Queens|Staten Island
 U|2|Jak nazywał się amerykański lotnik, który jako pierwszy przeleciał samotnie Atlantyk w 1927 roku?|Charles Lindbergh|Amelia Earhart|Howard Hughes|Orville Wright
@@ -97,7 +96,6 @@ S|3|W której dyscyplinie lekkoatletycznej Władysław Komar zdobył złoty meda
 H|2|Jak nazywała się w starożytnym Rzymie świątynia poświęcona wszystkim bogom?|Panteon|Partenon|Forum|Koloseum
 L|1|Który król zasiadł na tronie polskim po Henryku Walezym w 1575 roku?|Stefan Batory|Zygmunt August|Zygmunt III Waza|Anna Jagiellonka
 H|2|Który cesarz rzymski przed samobójstwem powiedział: „Jakiż artysta ginie w mojej osobie”?|Neron|Kaligula|Tyberiusz|Domicjan
-E|3|Kto był pierwszym prowadzącym polską wersję teleturnieju „Va banque”?|Kazimierz Kaczor|Tadeusz Sznuk|Krzysztof Ibisz|Zygmunt Chajzer
 W|3|Kenia jest:|republiką|królestwem|federacją|emiratem
 N|1|Jak nazywa się mieszanina kruszywa, cementu i wody?|beton|zaprawa|gips|asfalt
 T|1|Z której świątyni papież udziela błogosławieństwa Urbi et Orbi?|z Bazyliki św. Piotra|z Bazyliki św. Jana na Lateranie|z Kaplicy Sykstyńskiej|z Bazyliki Matki Bożej Większej
@@ -116,4 +114,3 @@ Q|1|Jak nazywa się najsłynniejszy zespół w historii rock and rolla, pochodz�
 H|1|Który z wielkich wodzów starożytności zasłynął tym, że w wojnie przeciwko Rzymowi użył bojowych słoni, które przeprowadził przez Alpy?|Hannibal|Aleksander Wielki|Pyrrus|Dariusz
 J|1|Dokończ: „Kiedy wejdziesz między wrony, musisz krakać…”|jak i one|głośniej|po swojemu|ciszej
 C|1|Z którego zboża robi się kaszę perłową?|z jęczmienia|z gryki|z prosa|z owsa
-O|1|Jak nazywa się gwiazda, która znajduje się najbliżej Ziemi?|Słońce|Proxima Centauri|Syriusz|Gwiazda Polarna

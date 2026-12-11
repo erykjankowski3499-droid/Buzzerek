@@ -74,7 +74,6 @@ S|1|Którą dyscyplinę uprawiał Jerzy Kulej, złoty medalista igrzysk olimpijs
 T|2|Apokalipsa św. Jana to księga:|prorocza|historyczna|dydaktyczna|liturgiczna
 N|2|Która figura geometryczna może być pitagorejska, ostrokątna, indyjska, egipska?|trójkąt|kwadrat|okrąg|trapez
 L|3|Który Prezes Narodowego Banku Polskiego uczestniczył w denominacji złotego w 1995 roku?|Hanna Gronkiewicz-Waltz|Leszek Balcerowicz|Marek Belka|Sławomir Skrzypek
-E|1|Ile bierek ma jeden gracz w szachach?|16|8|12|20
 J|1|Który wyraz w zdaniu: „Przed szkołą stał autokar” jest przyimkiem?|przed|szkołą|stał|autokar
 W|1|W którym państwie stoi Stonehenge, megalityczna budowla kamienna wzniesiona w okresie neolitu?|w Wielkiej Brytanii|w Irlandii|we Francji|w Norwegii
 U|2|Jakie nazwisko nosił przywódca turecki stojący na czele ruchu narodowego, który w 1922 roku obalił sułtanat i przekształcił Turcję w republikę?|Mustafa Kemal Atatürk|Enver Pasza|Ismet Inönü|Recep Erdoğan
@@ -91,7 +90,6 @@ N|1|Jak nazywa się półszlachetny kamień, który jest fioletową odmianą kwa
 U|3|Który austriacki polityk, mąż stanu był sekretarzem generalnym ONZ?|Kurt Waldheim|Kofi Annan|Javier Pérez de Cuéllar|U Thant
 H|3|Jaka organizacja (1943–1947) pomagała krajom zniszczonym przez wojnę?|UNRRA|UNESCO|NATO|OEEC
 S|1|Jaki sport uprawiał zawodowo David Beckham?|piłkę nożną|tenis|krykiet|rugby
-F|1|Kto jest reżyserem cyklu filmowego „Dekalog”?|Krzysztof Kieślowski|Andrzej Wajda|Roman Polański|Krzysztof Zanussi
 H|3|Na którym kontynencie toczyła się w XIX w. tzw. wojna o saletrę?|w Ameryce Południowej|w Afryce|w Azji|w Australii
 E|3|W którym roku powstał II Program Telewizji Polskiej?|1970|1960|1975|1980
 Y|2|Chmiel to roślina:|wieloletnia|jednoroczna|dwuletnia|wodna

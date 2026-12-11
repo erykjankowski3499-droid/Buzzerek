@@ -85,7 +85,6 @@ O|1|Jaką polską nazwę nosi gwiazdozbiór Libra?|Waga|Lew|Wodnik|Rak
 M|3|Kto sprawił, że królowi Midasowi wyrosły ośle uszy?|Apollo|Dionizos|Pan|Hermes
 Q|2|Co oznacza termin presto?|szybko|wolno|głośno|cicho
 N|2|Jak inaczej nazywa się trójnitrotoluen?|trotyl|nitrogliceryna|dynamit|heksogen
-N|2|Który metal jest najlepszym przewodnikiem prądu elektrycznego?|srebro|miedź|złoto|aluminium
 H|3|Jak brzmiał kryptonim Rady Pomocy Żydom?|Żegota|Parasol|Zośka|Burza
 S|1|Super Bowl to finał rozgrywek w której dyscyplinie?|w futbolu amerykańskim|w baseballu|w koszykówce|w hokeju
 Q|2|Jaka dama występuje w tytule opery Piotra Czajkowskiego?|„Dama pikowa”|„Dama kierowa”|„Dama z łasiczką”|„Dama kameliowa”

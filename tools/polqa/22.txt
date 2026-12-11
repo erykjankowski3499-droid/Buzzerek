@@ -81,7 +81,6 @@ O|2|Proxima Centauri to gwiazda czy planeta?|gwiazda|planeta|galaktyka|kometa
 C|2|Jak nazywa się słodkie, mocne wino z doliny rzeki Douro w Portugalii?|porto|madera|sherry|marsala
 K|2|Jak nazywał się autor słów: „Wsi spokojna, wsi wesoła! Który głos twej chwale zdoła?”?|Jan Kochanowski|Mikołaj Rej|Wincenty Pol|Maria Konopnicka
 W|1|Stolicą którego kraju jest Kopenhaga?|Danii|Szwecji|Norwegii|Finlandii
-S|2|Która alpinistka jako pierwsza Europejka weszła na Mount Everest?|Wanda Rutkiewicz|Anna Czerwińska|Junko Tabei|Krystyna Palmowska
 L|1|Jakie zwierzę jest symbolem Tatrzańskiego Parku Narodowego?|kozica|świstak|niedźwiedź|orzeł
 Y|2|Czy biedronka (boża krówka) jest roślinożerna, czy jest drapieżnikiem?|jest drapieżnikiem|jest roślinożerna|jest padlinożerna|żywi się nektarem
 H|1|Kto był przywódcą największego w starożytnym Rzymie powstania niewolników?|Spartakus|Kaligula|Brutus|Hannibal
@@ -105,11 +104,9 @@ K|2|Jak brzmi imię i nazwisko młodzieńczej miłości Adama Mickiewicza?|Maryl
 H|3|W którym wieku miała miejsce bitwa pod Akcjum?|w I w. p.n.e.|w III w. p.n.e.|w II w. p.n.e.|w I w. n.e.
 H|3|W którym roku istniała tzw. republika Pińczowska?|1944|1918|1939|1956
 K|1|Akcja którego dramatu Szekspira rozgrywa się na zamku Kronborg?|„Hamleta”|„Makbeta”|„Króla Leara”|„Otella”
-J|1|Jaka część mowy odpowiada na pytanie „co robi”?|czasownik|rzeczownik|przymiotnik|przysłówek
 K|2|Jakiej narodowości był Marcel Proust?|francuskiej|belgijskiej|szwajcarskiej|włoskiej
 J|3|Co dosłownie po łacinie oznacza „vademecum”?|chodź ze mną|zostań tutaj|czytaj uważnie|wiedza to potęga
 O|2|Który uczony w XVII wieku jako jeden z pierwszych obserwował przez lunetę plamy na Słońcu?|Galileusz|Mikołaj Kopernik|Izaak Newton|Tycho Brahe
-V|1|Jak nazywał się polski farmaceuta, który skonstruował lampę naftową?|Ignacy Łukasiewicz|Jan Szczepanik|Kazimierz Prószyński|Stefan Drzewiecki
 S|1|Jakim skrótem oznacza się Międzynarodową Federację Piłki Nożnej?|FIFA|UEFA|FIBA|FIVB
 F|2|Proszę podać imię i nazwisko aktora, który stworzył kreacje Nikodema Dyzmy i Stanisława Anioła?|Roman Wilhelmi|Wojciech Pszoniak|Jerzy Bińczycki|Franciszek Pieczka
 L|3|W którym mieście znajduje się Katedra Polowa Wojska Polskiego?|w Warszawie|w Krakowie|w Gdańsku|w Poznaniu

@@ -60,7 +60,7 @@ Są w `questions.json` – dopisuj własne w tym samym formacie (`k` to kategori
 ```
 Kategorie (1127 pytań: 379 łatwych, 480 średnich, 268 trudnych): Geografia, Historia, Nauka, Przyroda, Sport, Kultura i sztuka, Kuchnia, Gry i technologie, Różności, Film, Piosenki, Znani ludzie, Polska, Kosmos, Ciało człowieka, Bajki i baśnie, Język polski, Wynalazki, Mitologia, Święta i tradycje, Marki, Rozrywka, Świat, Zdrowie, Popkultura. Nową kategorię tworzy się po prostu wpisując nową nazwę w `k`.
 
-Drugi plik, `questions-polqa.json` (6290 pytań: 2035 łatwych, 2583 średnich, 1672 trudnych), powstał z bazy [PolQA](https://huggingface.co/datasets/ipipan/polqa) (otwarte pytania z teleturniejów, licencja CC BY-SA 4.0). Do każdego pytania dopisano trzy błędne odpowiedzi, kategorię i trudność. Pominięto pytania tak/nie, nieaktualne, niejednoznaczne i powtórzenia, a błędy w danych poprawiono. Źródło jest w `tools/polqa/*.txt` (`kod|trudność|pytanie|poprawna|zła|zła|zła`, kody kategorii w `tools/polqa-build.py`); po zmianach plik JSON odbudowuje `python3 tools/polqa-build.py`. Serwer wczytuje oba pliki razem. Pytania z PolQA są udostępniane na tej samej licencji CC BY-SA 4.0.
+Drugi plik, `questions-polqa.json` (6202 pytania: 1969 łatwych, 2564 średnie, 1669 trudnych), powstał z bazy [PolQA](https://huggingface.co/datasets/ipipan/polqa) (otwarte pytania z teleturniejów, licencja CC BY-SA 4.0). Do każdego pytania dopisano trzy błędne odpowiedzi, kategorię i trudność. Pominięto pytania tak/nie, nieaktualne, niejednoznaczne i powtórzenia (także te, które dublowały pytania z `questions.json`), a błędy w danych poprawiono. Źródło jest w `tools/polqa/*.txt` (`kod|trudność|pytanie|poprawna|zła|zła|zła`, kody kategorii w `tools/polqa-build.py`); po zmianach plik JSON odbudowuje `python3 tools/polqa-build.py`. Serwer wczytuje oba pliki razem. Pytania z PolQA są udostępniane na tej samej licencji CC BY-SA 4.0.
 
 Kolejność odpowiedzi serwer losuje w każdej grze (poza odpowiedziami liczbowymi, które zostają rosnąco), więc w pliku poprawna może stać na dowolnym miejscu.
 
@@ -70,7 +70,7 @@ Normalna gra zużywa 20 pytań w rundach 1–5 i do 20 w finale (krótka i dług
 - serwer pamięta, kiedy każde pytanie ostatnio padło (we wszystkich pokojach) i zapisuje to w pliku `.history.json` (inną ścieżkę ustawia zmienna `HISTORY_FILE`; na Railway plik znika przy nowym wdrożeniu, chyba że podepniesz wolumen),
 - przeglądarka TV trzyma własną historię w localStorage i wysyła ją przy zakładaniu pokoju, więc pamięć zostaje nawet po wdrożeniu nowej wersji.
 
-Losowanie bierze najpierw pytania, które jeszcze nie padły, a gdy na danym poziomie się skończą – te najdawniej użyte. Przy obecnej bazie (razem około 7400 pytań) mniej więcej 100 gier mija bez żadnej powtórki (najszybciej kończą się trudne pytania). Kategorie nie powtarzają się w sąsiednich pytaniach.
+Losowanie bierze najpierw pytania, które jeszcze nie padły, a gdy na danym poziomie się skończą – te najdawniej użyte. Przy obecnej bazie (razem około 7300 pytań) mniej więcej 100 gier mija bez żadnej powtórki (najszybciej kończą się trudne pytania). Kategorie nie powtarzają się w sąsiednich pytaniach.
 
 ## Struktura
 

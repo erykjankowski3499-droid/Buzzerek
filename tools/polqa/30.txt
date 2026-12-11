@@ -58,13 +58,11 @@ P|2|„Der Spiegel” to tygodnik, dziennik czy miesięcznik?|tygodnik|dziennik|
 N|2|Jakiej narodowości był fizyk Ohm, twórca prawa przepływu prądu elektrycznego?|niemieckiej|angielskiej|francuskiej|włoskiej
 H|2|Jak nazywał się żeglarz i odkrywca angielski, który w XVIII w. dwukrotnie opłynął świat?|James Cook|Francis Drake|Walter Raleigh|Henry Hudson
 H|2|Kto był ojcem Jana Kazimierza?|Zygmunt III Waza|Władysław IV Waza|Stefan Batory|Zygmunt August
-S|2|Kto był królem strzelców na Mistrzostwach Świata w 1974 roku?|Grzegorz Lato|Andrzej Szarmach|Kazimierz Deyna|Gerd Müller
 V|3|Kto jest wynalazcą peryskopu?|Jan Heweliusz|Mikołaj Kopernik|Galileusz|Leonardo da Vinci
 G|2|Które państwo zajmuje większość półwyspu zwanego Azją Mniejszą?|Turcja|Grecja|Iran|Syria
 L|2|Jak nazywa się terytorium między Notecią, jeziorem Gopło a Wisłą; jego stolicą była Kruszwica?|Kujawy|Mazowsze|Wielkopolska|Pałuki
 K|1|Katedra Notre Dame to symbol którego miasta?|Paryża|Rzymu|Londynu|Brukseli
 Q|3|Na którym instrumencie grał Benny Goodman?|na klarnecie|na saksofonie|na trąbce|na puzonie
-N|1|Ile pełnych tygodni ma rok kalendarzowy?|52|48|50|54
 Y|1|Jak nazywa się wydzielina miododajnych komórek gruczołowych kwiatu?|nektar|pyłek|wosk|propolis
 H|2|W 1812 r. wycofujące się spod Moskwy wojska poniosły duże straty podczas przeprawy przez którą rzekę?|przez Berezynę|przez Niemen|przez Dniepr|przez Wołgę
 T|1|Komu Bóg wręczył tablice z przykazaniami?|Mojżeszowi|Abrahamowi|Noemu|Dawidowi

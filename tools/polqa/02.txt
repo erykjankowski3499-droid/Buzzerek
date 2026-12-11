@@ -96,7 +96,6 @@ H|1|Kiedy żył św. Tomasz z Akwinu?|w średniowieczu|w renesansie|w starożytn
 H|1|W którym wieku panował Henryk VIII?|w XVI|w XV|w XVII|w XIV
 R|2|W którym zakładzie przemysłowym znajduje się zwykle walcownia?|w hucie|w kopalni|w cementowni|w rafinerii
 W|2|Jak nazywa się popularna na Bliskim Wschodzie fajka wodna?|szisza|kalumet|lulka|cybuch
-F|2|Jak nazywał się klub sportowy, którego prezesem był Ryszard Ochódzki?|Tęcza|Polonia|Hutnik|Gwardia
 H|3|Który car rosyjski wprowadził grażdankę?|Piotr I Wielki|Iwan IV Groźny|Mikołaj I|Aleksander I
 F|2|Jak chciał dać swojej córce na imię węglarz z filmu „Miś”?|Tradycja|Wiosna|Ojczyzna|Nadzieja
 V|1|Kto w 1897 roku zbudował pierwszy silnik wysokoprężny?|Rudolf Diesel|Nicolaus Otto|Karl Benz|Gottlieb Daimler

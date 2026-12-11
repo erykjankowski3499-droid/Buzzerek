@@ -9,7 +9,6 @@ Z|1|Zapalenie spojówek to choroba:|oczu|jelit|uszu|skóry
 J|2|Co może być procentowa, życiowa, zysku lub służyć do chodzenia?|stopa|rata|linia|droga
 N|1|Jaką nazwę noszą związki tlenu z innymi pierwiastkami?|tlenki|wodorki|siarczki|sole
 D|3|Jak nazywa się hormon oznaczany skrótem LTH?|prolaktyna|insulina|adrenalina|tyroksyna
-N|1|Jak nazywa się jednostka natężenia prądu elektrycznego?|amper|wolt|om|wat
 U|2|Który prezydent USA nałożył na Polskę sankcje za stan wojenny?|Ronald Reagan|Jimmy Carter|George Bush|Richard Nixon
 M|1|Jak nazywał się potwór o wielu głowach, które po ścięciu odrastały?|Hydra|Cerber|Chimera|Meduza
 H|3|Kto był koronowany na króla Królestwa Polskiego w 1829 roku?|Mikołaj I|Aleksander I|Aleksander II|Paweł I
@@ -26,7 +25,6 @@ K|2|Ile książek o Królu Maciusiu napisał Janusz Korczak?|2|1|3|4
 K|2|Przedstawicielem którego kierunku literackiego był Norwid?|romantyzmu|pozytywizmu|oświecenia|Młodej Polski
 H|3|W którym państwie w latach 1860–1946 panowała dynastia sabaudzka?|we Włoszech|w Hiszpanii|we Francji|w Austrii
 H|3|Który z dowódców francuskich w I wojnie światowej był marszałkiem Francji, Wielkiej Brytanii i Polski?|Ferdinand Foch|Philippe Pétain|Joseph Joffre|Charles de Gaulle
-Q|1|Autorem ilu symfonii jest Ludwig van Beethoven?|9|5|7|12
 M|2|Na jakim instrumencie grał Orfeusz?|na lirze|na flecie|na harfie|na bębnie
 N|1|Jak nazywa się prostopadłościan, którego ściany są kwadratami?|sześcian|ostrosłup|graniastosłup|walec
 L|1|Jak nazywa się najwyższe polskie odznaczenie wojskowe?|Virtuti Militari|Order Orła Białego|Krzyż Walecznych|Order Polonia Restituta
@@ -57,7 +55,6 @@ Q|1|Jaki rodzaj muzyki spopularyzował Bob Marley?|reggae|ska|rap|calypso
 K|3|Jakie czasopismo obozu reform redagował m.in. Ignacy Krasicki?|„Monitor”|„Zabawy Przyjemne i Pożyteczne”|„Gazeta Narodowa”|„Kurier Warszawski”
 V|3|Kto zasłynął jako pionier lotów szybowcowych w XIX wieku?|Otto Lilienthal|bracia Wright|Louis Blériot|Ferdinand von Zeppelin
 Y|1|Mszaki należą do królestwa:|roślin|zwierząt|grzybów|bakterii
-L|2|Co jest najwyższym szczytem Gorców?|Turbacz|Babia Góra|Tarnica|Śnieżnik
 S|1|Z ilu graczy składa się drużyna piłki nożnej?|11|9|10|12
 S|1|W której dyscyplinie lekkoatletycznej sukcesy odnosił Tomasz Majewski?|w pchnięciu kulą|w rzucie dyskiem|w rzucie młotem|w skoku o tyczce
 K|1|Na czym grał Jankiel w „Panu Tadeuszu”?|na cymbałach|na skrzypcach|na lutni|na fortepianie

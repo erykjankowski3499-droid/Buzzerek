@@ -36,7 +36,6 @@ W|2|Jak nazywa się zwolennik władzy królewskiej?|rojalista|republikanin|anarc
 V|3|W którym państwie powstała pierwsza autostrada?|we Włoszech|w Niemczech|w USA|we Francji
 P|1|Czy CNN jest stacją telewizyjną amerykańską, czy brytyjską?|amerykańską|brytyjską|kanadyjską|australijską
 K|1|Ten urodzony w XIX w. Nantes francuski pisarz uchodzi za prekursora literatury fantastycznonaukowej. O kogo chodzi?|Juliusz Verne|Wiktor Hugo|Aleksander Dumas|Honoré de Balzac
-H|1|W którym roku Polskę przyjęto do NATO?|1999|1989|2004|1995
 H|3|Podczas której ceremonii w Rzymie wypowiadane były słowa: „tam gdzie ty Gajuszu, tam ja Gaja”?|przy zaślubinach|przy pogrzebie|przy narodzinach|przy koronacji
 K|2|W którym mieście działał teatr ”The Globe”?|w Londynie|w Stratfordzie|w Oksfordzie|w Dublinie
 F|2|Z którego kraju pochodzi reżyser Pedro Almodóvar?|z Hiszpanii|z Meksyku|z Argentyny|z Portugalii
@@ -64,7 +63,6 @@ R|3|Jak brzmi nazwa białego sztywnego kartonu; nazwa pochodzi od miasta w Angli
 G|3|Do jakiego kraju należy archipelag Sporady Południowe?|do Grecji|do Turcji|do Włoch|do Cypru
 C|2|Drożdże piekarskie zawierają martwe czy żywe grzyby?|żywe|martwe|sproszkowane|rozpuszczone
 H|2|W którym wieku Pakistan proklamował niepodległość?|w XX wieku|w XIX wieku|w XVIII wieku|w XXI wieku
-M|1|Jak nazywała się grecka muza, opiekunka historii?|Klio|Urania|Talia|Euterpe
 L|2|Nad którą rzeką leży Gorzów Wielkopolski?|nad Wartą|nad Odrą|nad Notecią|nad Nysą
 H|3|Karacena to broń czy zbroja?|zbroja|broń|tarcza|chorągiew
 L|1|Nazwisko którego polskiego generała występuje w polskim hymnie?|Dąbrowskiego|Kościuszki|Poniatowskiego|Czarnieckiego
@@ -77,7 +75,6 @@ L|2|Częścią którego łańcucha górskiego są Góry Sowie?|Sudetów|Karpat|G
 F|1|Jakim zwierzęciem był główny bohater bajki „Gdzie jest Nemo”?|rybą|żółwiem|krabem|ośmiornicą
 T|1|Jak nazywa się dziewiąty miesiąc kalendarza księżycowego muzułmanów, w którym obowiązuje post?|Ramadan|Szawwal|Muharram|Radżab
 G|2|Na którym oceanie znajdują się Falklandy?|na Atlantyku|na Oceanie Spokojnym|na Oceanie Indyjskim|na Oceanie Południowym
-H|1|W którym roku Krzysztof Kolumb odkrył Amerykę?|1492|1453|1498|1519
 G|1|Nad którą rzeką leżą Bratysława, Belgrad i Budapeszt?|nad Dunajem|nad Renem|nad Łabą|nad Cisą
 E|2|Kim jest Masztalski, bohater dowcipów – Ślązakiem, Mazurem czy Kaszubem?|Ślązakiem|Mazurem|Kaszubem|Góralem
 L|3|W którym polskim mieście znajduje się dzielnica Mościce?|w Tarnowie|w Rzeszowie|w Nowym Sączu|w Krośnie

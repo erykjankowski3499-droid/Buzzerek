@@ -93,7 +93,7 @@ function setButtons(on, labels) {
 
 function render() {
   const me = S.players.find(p => p.id === pid);
-  if (!me) return backToJoin('Wypadłeś z pokoju – dołącz ponownie.');
+  if (!me) return backToJoin('Nie ma Cię już w pokoju – dołącz ponownie.');
   $('#myav').style.background = me.color; $('#myav').textContent = me.name.slice(0, 1).toUpperCase();
   $('#myname').textContent = me.name;
 
@@ -131,7 +131,7 @@ function render() {
   else if (ph === 'intro') st = `Runda ${S.round.no}: ${S.round.name}!`;
   else if (ph === 'end') {
     const won = S.winner === pid, fan = S.fans.includes(pid);
-    st = won ? 'Wygrałeś! Jesteś mistrzem!' : fan ? `Wygrał ${name(S.winner)} – dobrze typowałeś!` : `Wygrał ${name(S.winner)}. Zajmujesz ${S.ranking.indexOf(pid) + 1}. miejsce.`;
+    st = won ? 'Zwycięstwo! Jesteś na szczycie!' : fan ? `Wygrywa ${name(S.winner)} – trafny typ!` : `Wygrywa ${name(S.winner)}. Zajmujesz ${S.ranking.indexOf(pid) + 1}. miejsce.`;
   } else if (ph === 'bet') {
     if (me.bet) st = 'Stawka przyjęta – za chwilę pytanie';
     else { colOn = true; st = `Kategoria: ${S.category}${S.diff ? ` (${['', 'łatwe', 'średnie', 'trudne'][S.diff]} pytanie)` : ''}. Ile stawiasz?`; }
@@ -149,8 +149,8 @@ function render() {
     st = aiming ? `Dobrze i najszybciej! W kogo rzucasz tortem? (−${S.cake} pkt dla trafionego)` : `${name(S.thrower)} celuje tortem… uwaga!`;
   } else if (ph === 'reveal') {
     if (inFinal && !finalist) st = S.winner ? `${name(S.winner)} na szczycie!` : 'Kibicuj!';
-    else if (S.victim === pid) st = `${name(S.thief)} ukradł Ci ${S.steal} pkt!`;
-    else if (S.target === pid) st = `${name(S.thrower)} trafił Cię tortem! −${S.cake} pkt. Przy następnym pytaniu zetrzesz krem.`;
+    else if (S.victim === pid) st = `${name(S.thief)} kradnie Ci ${S.steal} pkt!`;
+    else if (S.target === pid) st = `${name(S.thrower)} trafia Cię tortem! −${S.cake} pkt. Przy następnym pytaniu zetrzesz krem.`;
     else if (S.thrower === pid && S.target) st = `Trafiony ${name(S.target)}! A Ty: +${me.gain}`;
     else if (inFinal) { const g = me.gain; st = S.winner === pid ? 'Jesteś na szczycie!' : g > 0 ? `Dobrze! +${g} w górę` : g < 0 ? 'Pudło! Szczebel w dół' : 'Bez zmian'; }
     else { const g = me.gain; st = g > 0 ? `Dobrze! +${g}` : g < 0 ? `Pudło! −${-g}` : myPick !== null ? 'Niestety źle' : 'Bez punktów'; }

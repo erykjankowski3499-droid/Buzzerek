@@ -42,7 +42,7 @@ W|1|Jak nazywa się dom północnoamerykańskich Indian?|wigwam|igloo|jurta|sza�
 D|3|Jak nazywa się przystosowanie oka do widzenia przedmiotów z różnych odległości albo do różnego natężenia światła?|akomodacja|adaptacja|konwergencja|refrakcja
 Y|2|Czy krokodyle są żywo-, czy jajorodne?|jajorodne|żyworodne|jajożyworodne|rozmnażają się przez podział
 P|2|Jaki był tytuł serialu telewizyjnego o dramatycznej miłości bogatego plantatora do pięknej niewolnicy?|„Niewolnica Isaura”|„Niewolnica z Pernambuco”|„Dzika róża”|„Esmeralda”
-H|1|Która rocznica Powstania Warszawskiego wypadnie w 2024 r.?|80|70|75|85
+H|1|Którą rocznicę Powstania Warszawskiego obchodzono w 2024 roku?|80|70|75|85
 H|3|Kto na mocy testamentu politycznego sporządzonego 29.04.1945 roku przez Adolfa Hitlera został jego następcą?|admirał Karl Dönitz|Hermann Göring|Heinrich Himmler|Joseph Goebbels
 H|2|Jak nazywano ciężkozbrojnych piechurów, uzbrojonych w hełm, pancerz, nagolenniki, tarczę skórzaną, dzidę i miecz, walczących w falandze greckiej i macedońskiej?|hoplici|peltaści|legioniści|hipeis
 S|3|Jak nazywa się polska żeglarka, która jako pierwsza kobieta samotnie opłynęła świat na jachcie „Mazurek”?|Krystyna Chojnowska-Liskiewicz|Teresa Remiszewska|Natasza Caban|Joanna Pajkowska

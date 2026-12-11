@@ -1,7 +1,6 @@
 J|1|Jaką część mowy stanowią wyrazy „oraz”, „i” i „tudzież”?|spójnik|przyimek|partykuła|zaimek
 O|1|Jak nazywa się kometa odwiedzająca nasz Układ Słoneczny regularnie co 76 lat?|kometa Halleya|kometa Hale-Boppa|kometa Enckego|kometa Shoemaker-Levy
 H|3|Która dynastia objęła tron francuski po Walezjuszach?|Burboni|Kapetyngowie|Karolingowie|Orleańczycy
-O|1|Ile planet znajduje się w naszym układzie słonecznym?|8|7|9|10
 Q|1|Jak nazywała się grupa rockowa z lat 80-tych, której liderem był Grzegorz Ciechowski?|Republika|Lady Pank|Perfect|Maanam
 J|2|Pluralia tantum to rzeczowniki występujące tylko w liczbie:|mnogiej|pojedynczej|podwójnej|zbiorowej
 H|2|W którym wieku wojska I krucjaty zdobyły Jerozolimę?|XI|X|XII|XIII
@@ -49,7 +48,6 @@ L|1|Pomnik Małego Powstańca w Warszawie upamiętnia powstanie:|warszawskie|lis
 N|3|Jak nazywa się nauka zajmująca się rekonstrukcją i prognozowaniem klimatu na podstawie wielkości przyrostów rocznych drzew (słojów)?|dendroklimatologia|paleontologia|glacjologia|palinologia
 B|3|W której branży przyznawane są nagrody Effie?|reklamy|muzyki|filmu|architektury
 O|1|Jak nazywa się najjaśniejsza gwiazda Małej Niedźwiedzicy?|Gwiazda Polarna|Syriusz|Wega|Arktur
-M|1|Kto przewoził dusze zmarłych przez Styks?|Charon|Hermes|Hades|Cerber
 L|3|Ile ramion ma krzyż Orderu Odrodzenia Polski?|4|3|5|8
 Q|2|Ile koncertów fortepianowych stworzył Fryderyk Chopin?|2|1|3|4
 K|3|W którym wieku powstał budynek Royal Albert Hall?|XIX|XVIII|XX|XVII
@@ -72,9 +70,7 @@ N|1|Jak nazywa się 1/1000 część całości?|promil|procent|ppm|kwintal
 K|1|Jak brzmi nazwisko autora serii przygód Tomka Wilmowskiego, który wraz z przyjacielem podróżuje po różnych częściach świata?|Alfred Szklarski|Kornel Makuszyński|Henryk Sienkiewicz|Zbigniew Nienacki
 T|1|Jaki rachunek katolik robi przed spowiedzią?|rachunek sumienia|rachunek zysków|rachunek grzechów|rachunek win
 K|1|Wielką miłością którego polskiego poety była Maryla Wereszczakówna?|Adama Mickiewicza|Juliusza Słowackiego|Cypriana Norwida|Zygmunta Krasińskiego
-N|1|Którego gazu jest w powietrzu więcej?|azotu|tlenu|argonu|dwutlenku węgla
 B|2|Jak nazywa się niemiecki koncern hutniczo-górniczy i maszynowy, powstały w 1811 roku, który stał się później jednym z największych na świecie producentów broni, dostarczając jej również armii hitlerowskiej aż do 1945 roku?|Krupp|Siemens|Thyssen|Bosch
-J|1|Jak nazywa się jeden z pary wyrazów o przeciwstawnym znaczeniu?|antonim|synonim|homonim|akronim
 U|2|Kto był kanclerzem RFN przed Helmutem Kohlem?|Helmut Schmidt|Willy Brandt|Konrad Adenauer|Ludwig Erhard
 G|1|Jak inaczej nazywamy Ocean Spokojny?|Pacyfik|Atlantyk|Ocean Indyjski|Ocean Arktyczny
 W|2|Jak nazywa się prowincja Etiopii, która w 1993 roku utworzyła samodzielne państwo?|Erytrea|Somalia|Dżibuti|Sudan Południowy
@@ -82,7 +78,6 @@ C|3|Jak inaczej nazywa się tymianek?|macierzanka|lebiodka|cząber|majeranek
 K|1|Jakie zawołanie było dewizą muszkieterów?|jeden za wszystkich, wszyscy za jednego|honor i ojczyzna|Bóg, honor, ojczyzna|zwyciężaj albo giń
 S|2|W którym kraju oprócz Korei Płd. odbyły się Mistrzostwa Świata w Piłce Nożnej w 2002 r.?|w Japonii|w Chinach|w Korei Północnej|w Australii
 J|2|Jak nazywa się dział językoznawstwa obejmujący badanie dźwiękowej strony języka?|fonetyka|fleksja|składnia|semantyka
-J|1|Proszę dokończyć przysłowie: „Kto pod kim dołki kopie...”|ten sam w nie wpada|ten na nich trafia|ten daleko zajdzie|ten zysk zbiera
 L|3|Gdzie wojska polskie pokonały Turków po wiktorii wiedeńskiej?|pod Parkanami|pod Chocimiem|pod Mohaczem|pod Podhajcami
 G|3|Na terenie którego państwa wznosi się najwyższy szczyt Hindukuszu, który nazywa się Tiricz Mir?|na terenie Pakistanu|na terenie Afganistanu|na terenie Indii|na terenie Tadżykistanu
 S|3|Kto był pierwszym polskim mistrzem olimpijskim w boksie?|Zygmunt Chychła|Jerzy Kulej|Leszek Drogosz|Tadeusz Pietrzykowski
@@ -93,7 +88,6 @@ N|1|Jaki jest symbol chemiczny węgla?|C|W|Wg|Ca
 J|2|Co oznaczają słowa „Dies irae”?|dzień gniewu|dzień sądu|boski gniew|dzień zmarłych
 Q|2|Jaki tytuł nosiła debiutancka płyta Justyny Steczkowskiej?|„Dziewczyna Szamana”|„Naga”|„Dzień i noc”|„Moja intymność”
 F|3|Kto grał główne role męskie w filmach „Dr Kildare” i „Shogun”?|Richard Chamberlain|Robert Redford|Paul Newman|Roger Moore
-L|1|Ile lat trwa kadencja Sejmu w Polsce?|4|3|5|6
 Q|1|Jak nazywa się jeden z najsłynniejszych na świecie teatrów operowych znajdujący się w Mediolanie?|La Scala|La Fenice|Teatro Massimo|San Carlo
 M|2|Jak nazywał się mityczny król Elidy, u którego jedną z prac musiał wykonać Herakles?|Augiasz|Minos|Eurysteus|Pelias
 R|3|Czego jednostką w żegludze jest kabel?|odległości|głębokości|prędkości|ładowności

@@ -110,6 +110,5 @@ H|2|Jak miał na imię marszałek Rydz-Śmigły?|Edward|Józef|Władysław|Kazim
 S|1|W którym mieście piłkarze grają na stadionie Santiago Bernabeu?|w Madrycie|w Barcelonie|w Sewilli|w Walencji
 O|3|Jak nazywa się punkt orbity Księżyca znajdujący się najbliżej Ziemi?|perygeum|apogeum|peryhelium|aphelium
 Y|2|Jaki kolor ma dziób samca kosa?|żółty|czarny|pomarańczowy|czerwony
-H|2|Na którym kontynencie toczyły się tzw. wojny burskie?|w Afryce|w Azji|w Ameryce Płd.|w Australii
 H|2|W którym wieku rządził Bolesław Śmiały?|w XI|w X|w XII|w XIII
 J|1|Kto musi, kiedy pan każe?|sługa|pies|chłop|dziecko

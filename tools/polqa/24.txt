@@ -59,7 +59,6 @@ K|3|Jak nazywa się dramat, w którym jedną z postaci jest Brabancjo?|„Otello
 K|2|Ile podróży odbył Guliwer, bohater powieści Jonathana Swifta?|4|3|5|7
 K|1|Kto jest autorem „Romantyczności” – manifestu romantyzmu w Polsce?|Adam Mickiewicz|Juliusz Słowacki|Kazimierz Brodziński|Zygmunt Krasiński
 H|2|Czy pergamin wykonywano ze skór zwierzęcych, czy z roślin?|ze skór zwierzęcych|z roślin|z gliny|z kory brzozy
-F|1|Który aktor zagrał Jamesa Bonda w filmie „Casino Royale” z 2006 roku?|Daniel Craig|Pierce Brosnan|Timothy Dalton|Roger Moore
 H|1|Jakie zwierzęta ocaliły Rzym podczas najazdu galijskiego w 390 r. p.n.e.?|gęsi|psy|kury|kozy
 K|1|Kto jest autorem noweli „Nasza szkapa”?|Maria Konopnicka|Eliza Orzeszkowa|Bolesław Prus|Henryk Sienkiewicz
 Y|3|Jak nazywa się niewielka, dzika owca?|muflon|kozica|alpaka|jak
@@ -85,7 +84,6 @@ H|3|Czy gnomon to zegar słoneczny, czy duch opiekujący się kopalniami?|zegar 
 H|2|W delcie której rzeki w 1799 roku odnaleziono kamień z Rosetty?|Nilu|Eufratu|Tygrysu|Jordanu
 H|1|Jaka liczba była oznaczana przez Rzymian jako XL?|40|60|90|110
 Q|1|W którym wieku żył Mozart?|w XVIII wieku|w XVI wieku|w XVII wieku|w XIX wieku
-O|1|Jak nazywa się jedyny naturalny satelita Ziemi?|Księżyc|Fobos|Tytan|Europa
 H|3|Jak miała na imię żona Michaiła Gorbaczowa?|Raisa|Ludmiła|Nadieżda|Swietłana
 S|2|W której dyscyplinie sportu sukcesy odnosi Jarosław Hampel?|żużel|kolarstwo|rajdy|piłkę ręczną
 Y|1|Na którym drzewie rosną żołędzie?|na dębie|na buku|na kasztanowcu|na leszczynie

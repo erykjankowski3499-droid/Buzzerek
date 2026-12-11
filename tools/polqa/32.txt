@@ -51,7 +51,6 @@ F|3|Jak nazywa się wybitny rosyjski tancerz i baletmistrz, odtwórca głównej 
 P|3|Redaktorem naczelnym którego pisma był od 1945 roku Jerzy Turowicz?|„Tygodnika Powszechnego”|„Polityki”|„Przekroju”|„Znaku”
 R|3|Co jest ważniejsze w przypadku pierwszeństwa przejazdu: sygnały świetlne czy znaki drogowe?|sygnały świetlne|znaki drogowe|zasada prawej ręki|są równorzędne
 M|2|Synami którego z bogów byli Remus i Romulus?|Marsa|Jowisza|Neptuna|Saturna
-H|2|Kto był pierwszym kanclerzem Rzeszy Niemieckiej?|Otto von Bismarck|Paul von Hindenburg|Wilhelm I|Leo von Caprivi
 F|1|Kto gra postać Jima Lovella w filmie „Apollo 13”?|Tom Hanks|Kevin Bacon|Bill Paxton|Gary Sinise
 Y|3|Fitofagi to zwierzęta roślinożerne czy składnik ludzkiej krwi?|zwierzęta roślinożerne|składnik krwi|drapieżniki|pasożyty
 T|3|Jak w religii chrześcijańskiej nazywa się anioł z najwyższego w hierarchii chóru anielskiego, przedstawiany w sztuce z trzema parami skrzydeł?|serafin|cherubin|archanioł|tron
@@ -81,7 +80,6 @@ Y|2|Jak nazywa się element kwiatu produkujący pyłek, składający się u roś
 J|1|Ile kropek liczy wielokropek?|3|2|4|5
 K|3|Który pisarz stworzył postać Philipa Marlowe'a?|Raymond Chandler|Dashiell Hammett|Agatha Christie|Mickey Spillane
 Y|1|Przebiśniegi kwitną wiosną czy późną jesienią?|wiosną|późną jesienią|latem|zimą
-G|1|Które miasto jest stolicą Norwegii?|Oslo|Bergen|Sztokholm|Kopenhaga
 Y|1|Jak nazywają się pasiaste ssaki z rodziny koniowatych?|zebry|okapi|tapiry|osły
 Y|1|Na którym kontynencie żyje naturalnie antylopa gnu?|w Afryce|w Azji|w Ameryce Południowej|w Australii
 H|2|Którą wyspę Morza Śródziemnego wykorzystywali Anglicy w czasie II wojny światowej jako bazę morską i lotniczą?|Maltę|Cypr|Sycylię|Korsykę

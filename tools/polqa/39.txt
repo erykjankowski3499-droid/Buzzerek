@@ -59,7 +59,6 @@ H|3|Jaką funkcję sprawował podczas II wojny światowej admirał Chester Wilia
 Z|2|Jak nazywa się chorobliwa skłonność do kradzieży, często drobnych przedmiotów o niewielkiej wartości?|kleptomania|piromania|megalomania|nimfomania
 T|3|W którym wieku odbył się pierwszy sobór nicejski?|w IV wieku|w III wieku|w V wieku|w VI wieku
 H|3|Kto dowodził wojskami niemieckimi w bitwie pod Cedynią?|margrabia Hodon|cesarz Otto I|margrabia Gero|książę Bolesław
-L|1|Jak nazywa się polska pustynia w okolicach Olkusza?|Pustynia Błędowska|Pustynia Siedlecka|Pustynia Kozłowska|Słowiński Park Narodowy
 M|1|W jaki oręż wyposażony był Eros?|w łuk i strzały|w miecz|w trójząb|w młot
 H|2|Jak nazywano zloty czarownic, według wierzeń średniowiecznych i podań ludowych, odbywające się na niezalesionych szczytach gór?|sabat|wiec|szabas|biesiada
 H|3|Jak nazywał się dyplomata, przedstawiciel ZSRR w ONZ, później minister spraw zagranicznych, zwany „Mister Niet”?|Andriej Gromyko|Wiaczesław Mołotow|Eduard Szewardnadze|Nikita Chruszczow

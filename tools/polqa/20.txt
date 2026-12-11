@@ -1,5 +1,4 @@
 E|3|Iloma bierkami dysponuje każdy gracz w szachach heksagonalnych?|18|12|16|24
-F|1|Jak nazywał się reżyser filmów „Miś” i „Żona dla Australijczyka”?|Stanisław Bareja|Andrzej Wajda|Sylwester Chęciński|Marek Piwowski
 Z|1|Jak nazywa się dziedzina medycyny zajmująca się rozpoznawaniem i leczeniem uczuleń?|alergologia|immunologia|dermatologia|reumatologia
 F|2|W którym mieście znajduje się wytwórnia filmów Bollywood?|w Bombaju|w Delhi|w Kalkucie|w Bangalore
 L|3|Kurza Stopka to wschodnie skrzydło którego polskiego zamku?|Wawelu|Zamku w Malborku|Zamku Królewskiego w Warszawie|Zamku w Niedzicy
@@ -27,7 +26,6 @@ J|1|Co oznacza łacińskie „vice versa”?|na odwrót|tak samo|po kolei|bez zm
 L|1|W którym polskim mieście znajduje się Świątynia Opatrzności Bożej?|w Warszawie|w Krakowie|w Licheniu|w Częstochowie
 K|1|Sędzia z Pana Tadeusza był z rodu Sopliców czy Horeszków?|Sopliców|Horeszków|Dobrzyńskich|Rejtanów
 W|2|Które miasto w krajach hiszpańskojęzycznych ma najwięcej ludności?|Meksyk|Madryt|Buenos Aires|Bogota
-W|1|Ile gwiazd znajduje się na fladze UE?|12|10|15|27
 T|3|Kto w kościele anglikańskim mianuje biskupów i arcybiskupów?|monarcha brytyjski|arcybiskup Canterbury|premier|synod biskupów
 H|2|Ile razy w podróż dookoła świata wyruszał James Cook?|3|1|2|5
 S|1|Jaka gra sportowa nazywa się tak samo jak światłoczuła błona w oku?|siatkówka|rogówka|tęczówka|soczewka
@@ -109,7 +107,6 @@ G|2|Z którego miejsca na Ziemi wszystkie drogi prowadzą na północ?|z bieguna
 T|3|Jak nazywa się miasto filistyńskie, w którym zginął Samson?|Gaza|Aszkelon|Jerycho|Akka
 W|2|W którym mieście podpisano w 1992 roku traktat o Unii Europejskiej?|w Maastricht|w Lizbonie|w Rzymie|w Nicei
 W|3|Jak nazywały się wydzielone obszary dla ludności czarnoskórej w RPA?|bantustany|rezerwaty|townshipy|kraale
-G|1|Które miasto jest stolicą Szkocji?|Edynburg|Glasgow|Aberdeen|Inverness
 K|3|W którym dramacie Słowackiego występuje Dafnicki?|w „Fantazym”|w „Kordianie”|w „Balladynie”|w „Lilli Wenedzie”
 J|2|Co oznacza dosłownie verte?|odwróć|zobacz|zapamiętaj|przepisz
 K|1|Jak miała na imię żona Otella?|Desdemona|Ofelia|Julia|Kordelia

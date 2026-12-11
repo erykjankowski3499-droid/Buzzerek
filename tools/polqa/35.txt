@@ -13,8 +13,6 @@ G|1|Na którym morzu leży wyspa Cypr?|na Morzu Śródziemnym|na Morzu Egejskim|
 Y|2|Drożdże to grzyby jedno- czy wielokomórkowe?|jednokomórkowe|wielokomórkowe|bezkomórkowe|kolonijne
 F|2|Który reżyser polski jest twórcą filmów „Pociąg”, „Matka Joanna od Aniołów” i „Faraon”?|Jerzy Kawalerowicz|Andrzej Wajda|Andrzej Munk|Wojciech Has
 Y|3|Sekretarz jest ptakiem, ssakiem czy gadem?|ptakiem|ssakiem|gadem|owadem
-G|2|Jak nazywa się najdłuższa rzeka Francji?|Loara|Sekwana|Rodan|Garonna
-G|1|Które miasto jest stolicą Egiptu?|Kair|Aleksandria|Gíza|Luksor
 Q|1|Z którego państwa pochodził śpiewak operowy Pavarotti?|z Włoch|z Hiszpanii|z Francji|z Austrii
 N|3|Która figura przestrzenna ma więcej wierzchołków: dwunastościan czy dwudziestościan foremny?|dwunastościan|dwudziestościan|mają tyle samo|zależy od wielkości
 I|1|Jak nazywa się bestsellerowa gra komputerowa studia Mojang?|Minecraft|Fortnite|Roblox|Terraria
@@ -46,7 +44,6 @@ K|2|Kto w Potopie powiedział: „Kończ Waść, wstydu oszczędź”?|Kmicic|Wo
 Q|1|Piosenki którego zespołu znalazły się na ścieżce dźwiękowej filmu „Mamma Mia”?|ABBA|Bee Gees|Queen|Boney M.
 E|2|Jaką nazwę nosi krzyżówka polegająca na odgadnięciu nie tylko haseł, ale i miejsc, w których powinny zostać wpisane?|jolka|panoramiczna|szwedzka|krzyżak
 G|2|Jak nazywa się cieśnina, która łączy Morze Czarne z Morzem Marmara?|Bosfor|Dardanele|Cieśnina Kerczeńska|Cieśnina Otranto
-N|1|Jak nazywa się najlżejszy pierwiastek chemiczny?|wodór|hel|lit|tlen
 T|1|Jakie imiona przyjął Karol Wojtyła podczas wyboru na papieża?|Jan Paweł|Jan Piotr|Pius Jan|Paweł Jan
 H|3|W którym budynku w Warszawie obradował Sejm Czteroletni?|w Zamku Królewskim|w Pałacu Krasińskich|w Pałacu Radziwiłłów|w Ratuszu
 H|3|Jak nazywani byli wodzowie macedońscy, którzy po śmierci Aleksandra podzielili jego państwo?|diadochowie|epigoni|satrapowie|hetajrowie
@@ -74,7 +71,6 @@ H|3|Którego cesarza rzymskiego żoną była Messalina?|Klaudiusza|Nerona|Kaligu
 Q|3|W którym mieście ma siedzibę Narodowa Orkiestra Symfoniczna Polskiego Radia?|w Katowicach|w Warszawie|w Krakowie|w Łodzi
 E|3|W którym kraju wynaleziono szachy heksagonalne?|w Polsce|w Rosji|w Niemczech|w Anglii
 H|3|W którym roku została nadana pierwsza audycja podziemnego radia Solidarność?|1982|1980|1981|1984
-J|1|„Pierwszy”, „drugi” – jaki to rodzaj liczebników?|porządkowe|główne|zbiorowe|ułamkowe
 W|3|Kto w Polsce zwołuje Radę Gabinetową?|prezydent|premier|marszałek Sejmu|marszałek Senatu
 K|1|Jak nazywa się luksusowe pomieszczenie na widowni teatralnej, przeznaczone przeważnie dla kilku osób?|loża|parter|balkon|galeria
 G|2|Jaki park narodowy położony na terytorium USA słynie przede wszystkim z gejzerów?|Yellowstone|Yosemite|Wielki Kanion|Everglades

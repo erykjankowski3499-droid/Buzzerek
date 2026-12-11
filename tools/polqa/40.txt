@@ -5,7 +5,6 @@ U|3|Kto założył filozoficzną szkołę stoików w Atenach?|Zenon z Kition|Epi
 L|2|W którym roku został założony Polski Czerwony Krzyż?|1919|1918|1921|1926
 K|2|W którym wieku został wykonany przez Wita Stwosza Ołtarz Mariacki?|XV|XIV|XVI|XVII
 Z|2|Cholera to choroba:|bakteryjna|wirusowa|grzybicza|pasożytnicza
-O|1|Która planeta Układu Słonecznego ma największą masę?|Jowisz|Saturn|Ziemia|Neptun
 W|1|Jaki kolor ma tło flagi duńskiej?|czerwony|niebieski|biały|żółty
 J|2|Który z tych języków nie jest językiem programowania?|ladino|Java|Basic|Python
 N|2|Konsekwencją której zasady dynamiki jest napęd odrzutowy?|trzeciej|pierwszej|drugiej|żadnej
@@ -91,14 +90,12 @@ Q|2|Jaki tytuł nosi wielkie niedokończone dzieło Wolfganga Amadeusza Mozarta?
 L|2|Jak nazywał się ostatni prezydent Polski na emigracji?|Ryszard Kaczorowski|Edward Raczyński|Kazimierz Sabbat|Władysław Raczkiewicz
 U|3|Którą Polkę poślubił Honoré de Balzac?|Ewelinę Hańską|Marię Walewską|Delfinę Potocką|Marię Kalergis
 K|1|Jak nazywał się autor „Opowieści o pilocie Pirxie”?|Stanisław Lem|Janusz Zajdel|Andrzej Sapkowski|Jacek Dukaj
-U|1|Kto zainicjował w Chinach „rewolucję kulturalną”?|Mao Zedong|Deng Xiaoping|Czang Kaj-szek|Zhou Enlai
 H|2|W którym wieku zniesiono niewolnictwo w USA?|XIX|XVIII|XX|XVII
 Q|3|Co jest główną nagrodą na Festiwalu Piosenki Rosyjskiej w Zielonej Górze?|złoty samowar|złota bałałajka|kryształowy kielich|srebrna matrioszka
 W|1|Do którego państwa należy Sycylia?|do Włoch|do Grecji|do Hiszpanii|do Malty
 L|1|Kim był Władysław Łokietek dla Kazimierza Wielkiego?|ojcem|dziadkiem|bratem|stryjem
 L|3|Dzielnicą którego miasta są Brzęczkowice z Trójkątem Trzech Cesarzy?|Mysłowic|Katowic|Sosnowca|Będzina
 N|1|Jednostką której wielkość w układzie SI jest paskal?|ciśnienia|siły|energii|mocy
-O|1|Jak nazywa się najbardziej oddalona od Słońca planeta Układu Słonecznego?|Neptun|Uran|Saturn|Jowisz
 S|2|Reprezentacja którego kraju rozpoczyna zwykle przemarsz ekip narodowych podczas ceremonii otwarcia Igrzysk Olimpijskich?|Grecji|Włoch|USA|Francji
 E|2|W której grze towarzyskiej pojawia się mydło, czyli prostokątna płytka bez oznaczonych punktów?|w dominie|w madżongu|w szachach|w warcabach
 Q|3|Ile koncertów brandenburskich skomponował Jan Sebastian Bach?|6|4|8|12

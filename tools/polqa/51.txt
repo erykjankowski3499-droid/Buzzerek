@@ -9,7 +9,6 @@ W|1|W którym państwie leży miasto Split?|w Chorwacji|w Słowenii|w Czarnogór
 L|3|W czasie którego powstania śląskiego miała miejsce bitwa w rejonie góry św. Anny?|w trzecim|w pierwszym|w drugim|w żadnym
 N|2|W której dziedzinie Maria i Piotr Curie dostali w 1903 r. Nagrodę Nobla?|fizyki|chemii|medycyny|pokojowej
 L|2|W którym szkockim mieście stoi pomnik niedźwiedzia Wojtka – maskotki polskich żołnierzy z armii generała Andersa?|w Edynburgu|w Glasgow|w Londynie|w Aberdeen
-T|1|W którym państwie urodził się Mojżesz?|w Egipcie|w Izraelu|w Babilonii|w Persji
 G|2|Na którym kontynencie wznoszą się Wogezy?|w Europie|w Azji|w Ameryce Północnej|w Afryce
 S|2|W którym państwie znajduje się miasto Kuusamo, gdzie odbywają się zawody Pucharu Świata w narciarskich skokach?|w Finlandii|w Norwegii|w Szwecji|w Austrii
 Q|3|W którym niemieckim mieście stoi Elbphilharmonie – filharmonia nad Łabą, otwarta w 2017 r.?|w Hamburgu|w Berlinie|w Dreźnie|w Magdeburgu
@@ -45,7 +44,6 @@ K|3|W którym włoskim mieście został pochowany poeta Dante?|w Rawennie|we Flo
 W|2|Gdzie znajduje się „Wioska Świętego Mikołaja”?|w Rovaniemi w Finlandii|w Mo i Rana w Norwegii|w Kirunie w Szwecji|w Tromsø w Norwegii
 J|2|W którym państwie nie używa się cyrylicy?|w Rumunii|w Bułgarii|w Serbii|w Macedonii Północnej
 K|1|W którym mieście możemy podziwiać „Pietę” Michała Anioła?|w Rzymie|we Florencji|w Mediolanie|w Wenecji
-H|3|W którym państwie w 1848 r. zapoczątkowano ruch sufrażystek?|w USA|w Wielkiej Brytanii|we Francji|w Szwecji
 W|3|W którym stanie leży Camp David rezydencja Prezydenta Stanów Zjednoczonych?|w stanie Maryland|w stanie Wirginia|w stanie Nowy Jork|w stanie Teksas
 G|1|W której części Wielkiej Brytanii leży jezioro Loch Ness, siedziba tajemniczego potwora?|w Szkocji|w Walii|w Anglii|w Irlandii Północnej
 W|3|W którym państwie ma siedzibę Międzynarodowa Organizacja Normalizacyjna?|w Szwajcarii|w Belgii|w Austrii|w Holandii
@@ -84,7 +82,6 @@ K|3|Gdzie działa Teatr im. Stanisława Ignacego Witkiewicza?|w Zakopanem|w Krak
 H|2|Jak nazywała się powstała w II wieku fortyfikacja, którą Rzymianie odgrodzili podbitą Brytanię od Szkocji?|Wał Hadriana|Wał Antonina|Limes|Mur Aureliana
 L|1|Włochy, Bemowo, Ochota – to dzielnice którego miasta?|Warszawy|Krakowa|Łodzi|Poznania
 W|1|Jak nazywa się stolica Stanów Zjednoczonych Ameryki Północnej?|Waszyngton|Nowy Jork|Filadelfia|Boston
-W|1|W którym państwie nadawany jest Order Narodowy Legii Honorowej?|we Francji|w Belgii|we Włoszech|w Hiszpanii
 K|2|W którym państwie powstał naturalizm – kierunek w literaturze XIX w.?|we Francji|w Niemczech|w Anglii|w Rosji
 L|3|W którym państwie zmarł król Stanisław Leszczyński?|we Francji|w Polsce|w Szwecji|w Niemczech
 W|1|W którym państwie wznosi się wulkan Wezuwiusz?|we Włoszech|w Grecji|w Hiszpanii|w Islandii

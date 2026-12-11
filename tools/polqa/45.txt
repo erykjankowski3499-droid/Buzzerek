@@ -71,7 +71,6 @@ S|1|Garri Kasparow był mistrzem świata w:|szachach|boksie|zapasach|warcabach
 F|1|Jak nazywa się osoba zastępująca aktora w niebezpiecznych scenach?|kaskader|dubler|statysta|sufler
 J|3|Ksenofilia to wobec obcych:|sympatia|niechęć|obojętność|lęk
 Q|2|Jakiego koloru jest kamyk, o którym Maryla Rodowicz śpiewa w piosence „Remedium”?|zielony|czerwony|niebieski|biały
-V|3|Kto w 1657 roku skonstruował pierwszy zegar wahadłowy?|Christiaan Huygens|Galileusz|Isaac Newton|Robert Hooke
 N|1|Ile boków ma trapez?|4|3|5|6
 R|2|Jak w polskim sądzie nazywa się członek składu orzekającego, przedstawiciel społeczeństwa, który nie może przewodniczyć sprawie?|ławnik|prokurator|adwokat|asesor
 D|1|Jaki płat skóry ochrania gałkę oczną?|powieka|rzęsa|brew|spojówka

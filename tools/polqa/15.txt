@@ -33,7 +33,6 @@ A|2|Bulandra, Karlik i Zeflik to postacie z baśni…|Gustawa Morcinka|braci Gri
 K|1|Jak nazywał się autor powieści „Martwe Dusze”?|Mikołaj Gogol|Lew Tołstoj|Aleksander Puszkin|Iwan Turgieniew
 H|2|W rocznicę wyzwolenia którego obozu koncentracyjnego przypada międzynarodowy dzień pamięci o ofiarach Holocaustu?|Auschwitz-Birkenau|Majdanek|Treblinka|Dachau
 U|3|„Nasza wesoła apokalipsa” to wybór esejów polskiego filozofa. Którego?|Leszka Kołakowskiego|Tadeusza Kotarbińskiego|Józefa Tischnera|Romana Ingardena
-Z|1|Lekarz której specjalności zajmuje się leczeniem chorób serca?|kardiolog|neurolog|nefrolog|gastrolog
 V|2|Jak z francuskiego nazywa się nadwozie samochodu?|karoseria|podwozie|kokpit|zawieszenie
 F|3|Jak brzmi tytuł filmu Joanny i Krzysztofa Krauze opartego na życiu pierwszej polskiej romskiej poetki?|„Papusza”|„Plac Zbawiciela”|„Mój Nikifor”|„Dług”
 F|2|Jak nazywa się reżyser filmów „Wall Street”, „The Doors”, „Urodzeni mordercy”?|Oliver Stone|Martin Scorsese|Brian De Palma|Francis Ford Coppola
@@ -52,7 +51,6 @@ N|2|Jak nazywa się podstawowa jednostka temperatury w układzie SI?|kelwin|stop
 H|3|Która broń została użyta po raz pierwszy w bitwie nad Sommą?|czołg|gaz bojowy|karabin maszynowy|samolot bojowy
 Q|2|Kto jest twórcą Listy Przebojów Programu Trzeciego?|Marek Niedźwiecki|Piotr Kaczkowski|Wojciech Mann|Tomasz Beksiński
 K|1|W wierszu Jana Brzechwy „Entliczek, pentliczek” na stoliczku był koszyczek, a w nim jabłuszko. Kto mieszkał w jabłuszku?|robaczek|ślimaczek|pajączek|biedroneczka
-V|2|Jak nazywa się wynalazca piorunochronu?|Benjamin Franklin|Thomas Edison|Alessandro Volta|Michael Faraday
 H|3|Ile mniej więcej lat panowali w Polsce Jagiellonowie?|ok. 180 lat|ok. 100 lat|ok. 250 lat|ok. 300 lat
 M|2|W jaki sposób Herakles uśmiercił lwa nemejskiego?|udusił go|zastrzelił z łuku|przebił włócznią|zrzucił ze skały
 Z|2|Dysgrafia to zaburzenie której umiejętności?|pisania|czytania|liczenia|mówienia
