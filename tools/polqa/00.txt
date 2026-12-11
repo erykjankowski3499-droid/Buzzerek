@@ -1,0 +1,118 @@
+J|1|Jak nazywa się pierwsza litera alfabetu greckiego?|alfa|beta|omega|delta
+N|2|Jak nazywa się dowolny odcinek łączący dwa punkty okręgu?|cięciwa|średnica|promień|sieczna
+K|1|W którym państwie rozpoczyna się akcja powieści „W pustyni i w puszczy”?|w Egipcie|w Sudanie|w Kenii|w Etiopii
+F|3|W jakim zespole występowała Hanka w filmie „Żona dla Australijczyka”?|Mazowsze|Śląsk|Kurpie|Łowicz
+G|1|W którym państwie leży Bombaj?|w Indiach|w Pakistanie|w Bangladeszu|na Sri Lance
+F|2|Który numer boczny nosi czołg Rudy z „Czterech pancernych”?|102|101|112|202
+K|2|Co budował w Egipcie inżynier Tarkowski, ojciec Stasia z powieści „W pustyni i w puszczy”?|Kanał Sueski|Kanał Panamski|Tamę Asuańską|kolej transsaharyjską
+K|1|Kwartet – to ilu wykonawców?|4|3|5|6
+K|2|Którzy rzemieślnicy występują w ostatnim dramacie Witkacego?|szewcy|kowale|krawcy|stolarze
+N|3|Jak nazywa się jednostka promieniotwórczości o symbolu Bq?|bekerel|kiur|siwert|grej
+W|1|Hymnem którego kraju jest pieśń „Gwiaździsty sztandar”?|Stanów Zjednoczonych|Wielkiej Brytanii|Kanady|Australii
+R|2|Jak nazywał się sztywny kapelusz męski o zaokrąglonej główce i wąskim lekko uniesionym rondelku, modny w drugiej połowie XIX wieku?|melonik|cylinder|kaszkiet|panama
+N|3|Jak nazywa się wypukła albo wklęsła powierzchnia cieczy w pobliżu ścianek naczynia?|menisk|kohezja|adhezja|kapilara
+V|1|Kto w 1876 r. opatentował telefon?|Aleksander Graham Bell|Thomas Edison|Nikola Tesla|Samuel Morse
+K|2|Jak brzmi ulubione powiedzonko klucznika Horeszków Gerwazego?|mopanku|panie bracie|jegomość|waćpan
+N|1|Którego gazu jest najwięcej w powietrzu?|azotu|tlenu|argonu|dwutlenku węgla
+J|1|Jak brzmi przysłowie o tabakierze?|Tabakiera dla nosa|Nos dla tabakiery|Tabakiera dla tabaki|Nos dla tabaki
+N|2|Jak nazywa się punkt przecięcia osi w układzie współrzędnych?|początek układu|wierzchołek|ognisko|biegun
+K|2|Kto jest autorem namalowanego w 1892 r. obrazu „Kobiety z Tahiti”?|Paul Gauguin|Vincent van Gogh|Paul Cézanne|Claude Monet
+W|1|Jak ma na imię brat Fidela Castro, który przejął po nim władzę?|Raúl|Che|Camilo|Manuel
+J|3|Co znaczy pochodzące z francuskiego słowo aliant?|sojusznik|wróg|najeźdźca|poseł
+G|2|Który zwrotnik przecina Meksyk?|Raka|Koziorożca|żaden|oba
+G|2|Jak nazywa się wzgórze w Paryżu na którym wybudowano bazylikę Sacré-Cœur?|Montmartre|Montparnasse|Belleville|Wzgórze Chaillot
+N|1|Jak z greckiego nazywa się założenie wymagające sprawdzenia?|hipoteza|teza|aksjomat|dogmat
+J|2|Co znaczą słowa „Quo vadis”?|Dokąd idziesz?|Kto idzie?|Skąd przybywasz?|Co robisz?
+A|1|Który szesnastowieczny legendarny czarnoksiężnik zwany był polskim Faustem?|Pan Twardowski|Pan Zagłoba|Mistrz Kraków|Wernyhora
+H|3|Jak nazywa się trucizna przyrządzona z korzenia szaleju?|cykuta|arszenik|cyjanek|strychnina
+G|1|Jak nazywa się stolica Kuby?|Hawana|Santiago|Kingston|San Juan
+F|1|Jak nazywa się agent brytyjskiego wywiadu, bohater powieści Iana Fleminga?|James Bond|Jason Bourne|Ethan Hunt|Jack Ryan
+K|3|W jakim stylu wykonany został nagrobek Kazimierza Jagiellończyka?|gotyckim|romańskim|barokowym|renesansowym
+U|1|W którym mieście zginęła w wypadku samochodowym księżna Diana?|w Paryżu|w Londynie|w Rzymie|w Monako
+F|2|Kto grał postać Maliniaka w „Czterdziestolatku”?|Roman Kłosowski|Andrzej Kopiczyński|Wiesław Gołas|Bohdan Łazuka
+Y|2|Na którym kontynencie występuje ryś iberyjski?|w Europie|w Azji|w Afryce|w Ameryce Północnej
+P|1|Kto gra Kingę Zduńską w serialu „M jak miłość”?|Katarzyna Cichopek|Joanna Koroniewska|Małgorzata Kożuchowska|Anna Mucha
+G|2|W których górach leżą wrota Chałubińskiego?|w Tatrach|w Bieszczadach|w Karkonoszach|w Pieninach
+F|2|Które wrota znajdują się w tytule filmu Romana Polańskiego?|Dziewiąte|Siódme|Trzecie|Czarne
+G|3|Na której japońskiej wyspie znajduje się port Yokohama?|na Honsiu|na Hokkaido|na Kiusiu|na Sikoku
+L|1|Proszę rozwinąć skrót powstałego w 1918 roku urzędu GUS.|Główny Urząd Statystyczny|Generalny Urząd Skarbowy|Główny Urząd Sądowy|Generalny Urząd Spisowy
+G|1|Do którego państwa należą wyspy Rodos i Korfu?|do Grecji|do Turcji|do Włoch|do Cypru
+Y|3|Jak nazywa się przyrząd do palenia i górny kieł dzika?|fajka|szabla|szydło|kłyk
+F|2|W którym filmie Krzysztofa Kieślowskiego zagrali Olaf Lubaszenko i Grażyna Szapołowska?|„Krótki film o miłości”|„Krótki film o zabijaniu”|„Podwójne życie Weroniki”|„Bez końca”
+J|1|Dokończ przysłowie: „dobry zwyczaj, nie...”?|pożyczaj|przeszkadzaj|zapominaj|przerywaj
+J|1|Ile trzeba zjeść z kimś soli, żeby dobrze go poznać?|beczkę|szczyptę|łyżkę|worek
+L|1|Które polskie miasto nie od razu zbudowano?|Kraków|Warszawę|Gniezno|Rzym
+H|1|Gdzie miały miejsce objawienia z 1917 roku?|w Fatimie|w Lourdes|w Guadalupe|w Medziugorju
+J|1|W zdaniu: „Szybko przeskoczył przez płot” który wyraz jest przysłówkiem?|szybko|przeskoczył|przez|płot
+G|2|Nad którą rzeką leżą miasta Grodno i Kowno?|nad Niemnem|nad Wilią|nad Dźwiną|nad Bugiem
+W|3|Jak nazywa się potomek osadników portugalskich bądź hiszpańskich w Ameryce Południowej?|Kreol|Metys|Mulat|Gaucho
+N|2|Tzw. suchy lód to stała postać którego związku chemicznego?|dwutlenku węgla|azotu|tlenku węgla|amoniaku
+J|3|Co z greckiego oznacza ochlokracja?|rządy tłumu|rządy bogatych|rządy starców|rządy kobiet
+K|2|W którym mieście rozgrywa się akcja powieści „Książę i żebrak” Marka Twaina?|w Londynie|w Nowym Jorku|w Paryżu|w Edynburgu
+H|3|Uczniem którego greckiego filozofa był Arystyp z Cyreny, twórca hedonizmu?|Sokratesa|Platona|Arystotelesa|Epikura
+R|3|Jaki kształt ma wimpel, bandera statków handlowych?|trójkątny|kwadratowy|okrągły|prostokątny
+H|3|W którym roku podczas II wojny światowej włoski rząd wypowiedział wojnę Hitlerowi?|w 1943|w 1940|w 1944|w 1945
+N|1|Ile stopni wynosi suma kątów wewnętrznych czworokąta?|360|180|270|540
+K|3|Jaka nierozstrzygnięta bitwa została opisana w książce „Wojna i pokój”?|pod Borodino|pod Austerlitz|pod Lipskiem|pod Smoleńskiem
+G|1|W którym mieście Australii znajduje się słynna opera?|w Sydney|w Melbourne|w Canberze|w Perth
+W|1|Które państwo podarowało USA Statuę Wolności?|Francja|Wielka Brytania|Hiszpania|Holandia
+S|1|W której dziedzinie odnosiła sukcesy Steffi Graf?|w tenisie|w narciarstwie|w pływaniu|w łyżwiarstwie
+S|3|Jak nazywała się mistrzyni Polski w narciarstwie alpejskim, zamordowana przez hitlerowców w 1941 za udział w ruchu oporu?|Helena Marusarzówna|Bronisława Staszel|Zofia Stopkówna|Maria Kowalska
+H|1|Baron to tytuł wyższy czy niższy niż hrabia?|niższy|wyższy|równy|zależy od kraju
+T|1|Który święty, rybak z Betsaidy, jest patronem rybaków?|Piotr|Paweł|Andrzej|Jakub
+G|1|Na którym kontynencie leży Gabon?|w Afryce|w Ameryce Płd.|w Azji|w Oceanii
+H|2|W którym wieku żył Dżyngis-chan?|w XIII|w XI|w XV|w XVI
+H|1|Z której dynastii pochodził król, który przeniósł stolicę Polski z Krakowa do Warszawy?|Wazów|Jagiellonów|Piastów|Sasów
+Y|2|Z którego kontynentu pochodzi drzewo liczi?|z Azji|z Afryki|z Ameryki Płd.|z Australii
+G|2|W którym państwie leży Klondike, obszar znany z wydobycia złota?|w Kanadzie|w USA|w Australii|w RPA
+M|2|Jak nazywał się grecki bóg, który nosił kaduceusz?|Hermes|Zeus|Apollo|Hefajstos
+T|2|Jak nazywa się tradycyjna żydowska czapka?|jarmułka|fez|turban|piuska
+L|2|Kto w Polsce powołuje pierwszego prezesa Sądu Najwyższego?|prezydent|premier|marszałek Sejmu|minister sprawiedliwości
+H|2|Gdzie w październiku 1813 roku stoczono bitwę przegraną przez Napoleona?|pod Lipskiem|pod Waterloo|pod Austerlitz|pod Jeną
+W|2|W którym państwie najwyższym odznaczeniem jest krzyż Wiktorii?|w Wielkiej Brytanii|we Francji|w USA|w Rosji
+K|2|Która operetka Johanna Straussa ma w swoim tytule latającego ssaka?|„Zemsta nietoperza”|„Wesoła wdówka”|„Baron cygański”|„Księżniczka czardasza”
+G|1|Nad którą rzeką leży Kazimierz Dolny?|nad Wisłą|nad Odrą|nad Bugiem|nad Sanem
+G|3|Jak nazywa się najwyższy szczyt Beskidu Sądeckiego?|Radziejowa|Babia Góra|Turbacz|Tarnica
+J|1|Ktoś „nie w ciemię bity” to ktoś…|sprytny|naiwny|leniwy|silny
+K|3|Jak nazywał się przodownik chóru w starożytnym teatrze greckim?|koryfeusz|protagonista|deuteragonista|epigon
+H|3|Jak nazywa się jednostka w lotnictwie licząca 2–3 eskadry?|dywizjon|klucz|skrzydło|pluton
+Y|1|Skrzek to jaja…|płazów|gadów|ryb|ptaków
+U|3|Co produkowała wytwórnia astronoma Jana Heweliusza?|piwo|zegary|soczewki|mapy
+K|1|W którym dniu tygodnia Robinson Crusoe spotkał Piętaszka?|w piątek|w poniedziałek|w niedzielę|w środę
+T|1|Jak nazywa się obchodzone 31 października święto w krajach anglosaskich?|Halloween|Boxing Day|Guy Fawkes Night|Thanksgiving
+V|2|W którym wieku Dunlop wynalazł gumową oponę?|w XIX|w XVIII|w XX|w XVII
+Y|1|Co wykluwa się z żabiego skrzeku?|kijanki|larwy|poczwarki|gąsienice
+S|3|Mistrzostwa świata w której dyscyplinie bronił w 2013 roku Sergio Martinez?|w boksie|w szachach|w kolarstwie|w judo
+H|2|Kardynał Richelieu był sekretarzem którego francuskiego króla?|Ludwika XIII|Ludwika XIV|Henryka IV|Ludwika XV
+K|2|Z jakiego materiału wykonana jest rzeźba Augusta Rodina „Myśliciel”?|z brązu|z marmuru|z granitu|z gipsu
+H|2|Jak nazywa się polski niszczyciel z czasów II wojny światowej, dziś okręt-muzeum w Gdyni?|Błyskawica|Grom|Burza|Orzeł
+K|1|„Biega, krzyczy pan Hilary” – kto jest autorem tych słów?|Julian Tuwim|Jan Brzechwa|Maria Konopnicka|Aleksander Fredro
+U|2|Kto był odkrywcą wodospadów Wiktorii?|David Livingstone|Henry Morton Stanley|James Cook|Vasco da Gama
+T|1|W którym miesiącu przypada wspomnienie tzw. zimnych ogrodników?|w maju|w kwietniu|w czerwcu|w marcu
+N|2|Jak nazywa się elektroda połączona z ujemnym biegunem źródła prądu?|katoda|anoda|dioda|elektrolit
+K|3|Kto napisał utwór „Coś ty Atenom zrobił, Sokratesie”?|Cyprian Kamil Norwid|Juliusz Słowacki|Adam Asnyk|Zygmunt Krasiński
+H|1|Który władca doprowadził do rozbicia dzielnicowego Polski?|Bolesław Krzywousty|Bolesław Chrobry|Kazimierz Wielki|Mieszko II
+K|1|Jak nazywa się wieś, w której Adam Mickiewicz osadził akcję „Pana Tadeusza”?|Soplicowo|Dobrzyn|Zaścianek|Nowogródek
+C|3|Z mleka którego zwierzęcia wyrabiana jest serwatka zwana żętycą?|owcy|krowy|kozy|klaczy
+K|3|Jaki tytuł arystokratyczny nosił Zygmunt Krasiński?|hrabia|książę|baron|margrabia
+W|1|Czym jest sombrero?|kapeluszem|daniem|tańcem|instrumentem
+M|1|Kto w mitologii greckiej był bogiem świata zmarłych?|Hades|Posejdon|Ares|Hermes
+W|1|Jak nazywa się wybrany w 2019 r. prezydent Ukrainy?|Wołodymyr Zełenski|Petro Poroszenko|Wiktor Janukowycz|Witalij Kliczko
+V|3|W którym państwie w latach 50-tych XX wieku wydana została pierwsza karta kredytowa?|w USA|w Szwajcarii|w Wielkiej Brytanii|w Japonii
+K|1|Jak miał na imię rycerz Okrągłego Stołu pałający uczuciem do królowej Ginewry, żony króla Artura?|Lancelot|Percival|Gawain|Tristan
+E|3|W którym polskim kabarecie pojawiały się postaci pana Czesia, Tureckiego?|w Kabarecie Olgi Lipińskiej|w Kabarecie Starszych Panów|w Kabarecie Moralnego Niepokoju|w Kabarecie pod Egidą
+G|1|Do którego kontynentu jest bliżej Wyspom Zielonego Przylądka?|Afryki|Azji|Ameryki Płd.|Europy
+F|2|Kto zagrał tytułową rolę w Pułkowniku Kwiatkowskim?|Marek Kondrat|Bogusław Linda|Olaf Lubaszenko|Jerzy Stuhr
+G|3|Na którym oceanie występują w strefie równikowej prąd morski Cromwella?|na Pacyfiku|na Atlantyku|na Oceanie Indyjskim|na Oceanie Arktycznym
+K|1|Jak nazywał się okręt podwodny kapitana Nemo?|Nautilus|Neptun|Argonauta|Kraken
+K|3|„Wiatr od wschodu” to część której książki Stefana Żeromskiego?|„Przedwiośnia”|„Ludzi bezdomnych”|„Popiołów”|„Wiernej rzeki”
+K|3|Jak nazywa się polski malarz XIX-wieczny, autor cyklu rysunków „Polonia”?|Artur Grottger|Jan Matejko|Józef Chełmoński|Juliusz Kossak
+I|1|Z którego państwa pochodzi twórca Gadu-Gadu?|z Polski|z Izraela|z Rosji|z Czech
+H|3|Z którego wieku pochodzą Drzwi Gnieźnieńskie?|z XII|z X|z XIV|z XVI
+D|3|Jak z łaciny nazywa się zmętnienie soczewki oka?|katarakta|jaskra|retinopatia|astygmatyzm
+H|2|Kto był następcą Michała Korybuta Wiśniowieckiego?|Jan III Sobieski|August II Mocny|Jan Kazimierz|Stanisław Leszczyński
+L|2|Jak nazywa się szczególny sąd, przed którym odpowiadają premier, prezydent i ministrowie?|Trybunał Stanu|Trybunał Konstytucyjny|Sąd Najwyższy|Naczelny Sąd Administracyjny
+J|3|Co z łaciny znaczy zwrot „manu propria”?|własnoręcznie|z mocy prawa|osobiście|w dobrej wierze
+A|1|Jak nazywa się mityczne zwierzę z jednym rogiem, symbol szczęścia i niewinności?|jednorożec|pegaz|gryf|feniks
+U|3|Mecenasem którego wielkiego kompozytora był król bawarski Ludwik II?|Ryszarda Wagnera|Ludwika van Beethovena|Johannesa Brahmsa|Franciszka Liszta
+K|3|Jaki przydomek nosił włoski malarz Bernardo Belotto?|Canaletto|Caravaggio|Tintoretto|Veronese

@@ -8,7 +8,8 @@ const os = require('os');
 const crypto = require('crypto');
 const QRCode = require('qrcode');
 const { Server } = require('socket.io');
-const QUESTIONS = require('./questions.json');
+// Własna baza + pytania przerobione z PolQA (tools/polqa, licencja CC BY-SA 4.0).
+const QUESTIONS = [...require('./questions.json'), ...require('./questions-polqa.json')];
 
 const PORT = process.env.PORT || 3000;
 const MAX_PLAYERS = 10;
