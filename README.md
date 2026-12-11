@@ -77,6 +77,7 @@ Losowanie bierze najpierw pytania, które jeszcze nie padły, a gdy na danym poz
 - `server.js` – serwer (Express + Socket.IO): pokoje, zasady rund, punktacja, liczniki czasu.
 - `public/tv.*` – ekran telewizora (interfejs nad sceną).
 - `public/stage.js` – scena 3D (three.js): studio, pulpity, postacie i ich animacje, drabiny finału, podium.
+- `public/studio.js` – wystrój studia (podłoga, scena z żarówkami, neony, promienie; kolory zmieniają się z rundą), `public/fx.js` – efekty: iskry, dym, fale, monety, fajerwerki, konfetti.
 - `public/postac.js` – konfigurowalny model postaci (opcje, palety, gotowe wzory, animacje).
 - `public/look.js` – zamiana wyglądu gracza (`{p: wzór, ...zmiany}`) na pełną konfigurację postaci.
 - `public/music.js` – muzyka w tle na TV, generowana na żywo (Web Audio), zmienia nastrój z fazą gry.
@@ -84,6 +85,6 @@ Losowanie bierze najpierw pytania, które jeszcze nie padły, a gdy na danym poz
 - `public/play.*` – kontroler na telefon.
 - `public/style.css` – wspólny wygląd.
 
-Ekran TV potrzebuje przeglądarki z WebGL (każda współczesna przeglądarka; na starszych Smart TV lepiej podłączyć laptop). Bez WebGL gra działa dalej, tylko zamiast sceny 3D pokazuje kafelki graczy.
+Ekran TV potrzebuje przeglądarki z WebGL (każda współczesna przeglądarka; na starszych Smart TV lepiej podłączyć laptop). Bez WebGL gra działa dalej, tylko zamiast sceny 3D pokazuje kafelki graczy. Poświata neonów wyłącza się sama, jeśli sprzęt nie wyrabia; można ją wymusić adresem `/tv?gfx=hi` albo wyłączyć `/tv?gfx=lo`.
 
 Stan gier jest w pamięci serwera – restart lub nowe wdrożenie kończy trwające gry.
