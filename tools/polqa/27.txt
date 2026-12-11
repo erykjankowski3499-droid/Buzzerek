@@ -1,0 +1,119 @@
+V|2|Które koło bicykla było większe: przednie czy tylne?|przednie|tylne|były równe|miał jedno koło
+N|1|W ciągu 2 godzin przejechaliśmy 80 km. Z jaką prędkością się poruszaliśmy?|40 km/h|20 km/h|80 km/h|160 km/h
+C|1|Z którego państwa pochodzi mocne wino porto?|z Portugalii|z Hiszpanii|z Włoch|z Francji
+K|2|Jak brzmi imię i nazwisko autora powieści „Ojciec chrzestny”?|Mario Puzo|Ernest Hemingway|John Steinbeck|Truman Capote
+G|2|Co mierzy skala Mercallego: siłę wiatru czy trzęsienia ziemi?|trzęsienia ziemi|siłę wiatru|wysokość fal|jasność gwiazd
+Q|3|Czyje imię nosi Filharmonia Łódzka?|Artura Rubinsteina|Karola Szymanowskiego|Witolda Lutosławskiego|Grażyny Bacewicz
+S|3|Która broń używana w szermierce sportowej jest najcięższa?|szpada|floret|szabla|wszystkie ważą tyle samo
+H|3|Kto dowodził grupą operacyjną „Polesie”, która 6.10.1939 stoczyła ostatnią w kampanii wrześniowej bitwę pod Kockiem?|gen. Franciszek Kleeberg|gen. Tadeusz Kutrzeba|gen. Władysław Bortnowski|gen. Juliusz Rómmel
+G|1|Jak nazywa się łódź spacerowa służąca do transportu ludzi i towarów na kanałach Wenecji?|gondola|felucca|tramwaj wodny|galera
+R|2|Jak nazywamy tymczasowe pozbawienie wolności osoby podejrzanej, przed osądzeniem jej sprawy przez sąd?|tymczasowe aresztowanie|dozór policyjny|areszt domowy|kara pozbawienia wolności
+G|1|Wellington jest stolicą którego państwa?|Nowej Zelandii|Australii|Kanady|RPA
+G|3|Na granicy ilu państw europejskich leży jezioro Bodeńskie?|3|2|4|5
+K|3|Któremu twórcy poświęcona jest krakowska instytucja kultury Cricoteka?|Tadeuszowi Kantorowi|Jerzemu Grotowskiemu|Sławomirowi Mrożkowi|Andrzejowi Wajdzie
+V|3|Jaką nazwę nosił pierwszy okręt podwodny o napędzie atomowym, zwodowany w USA w 1954 roku?|Nautilus|Seawolf|Triton|Skipjack
+H|3|Falkon był bronią palną czy białą?|palną|białą|obuchową|miotającą
+K|3|Kto napisał „Błagalnice” i „Persów”?|Ajschylos|Sofokles|Eurypides|Arystofanes
+W|1|W latach 30-tych XX w. w Nowym Jorku powstał budynek, który był przez długi czas najwyższy na świecie. Jak się nazywa?|Empire State Building|Chrysler Building|One World Trade Center|Flatiron Building
+H|1|Nad którą wielką rzeką rozwinęło się państwo Faraonów?|nad Nilem|nad Eufratem|nad Tygrysem|nad Gangesem
+H|2|Kto był I sekretarzem KC PZPR w momencie rozpoczęcia budowy Huty Katowice?|Edward Gierek|Władysław Gomułka|Wojciech Jaruzelski|Stanisław Kania
+Q|1|Który z wielkich kompozytorów utracił słuch, a pomimo to tworzył, a nawet czasem występował jako dyrygent?|Ludwig van Beethoven|Wolfgang Amadeusz Mozart|Józef Haydn|Fryderyk Chopin
+R|2|Jak nazywa się zbrodnia popełniona pod wpływem silnego wzburzenia?|zbrodnia w afekcie|zbrodnia z premedytacją|zbrodnia nieumyślna|zbrodnia wojenna
+J|2|Słowo okamgnienie to jeden czy dwa wyrazy?|jeden|dwa|trzy|zależy od kontekstu
+D|1|Jak nazywają się drobne rowki na skórze palców, niepowtarzalne dla każdego człowieka?|linie papilarne|bruzdy|zmarszczki|linie życia
+G|1|Tajga charakteryzuje się przewagą drzew iglastych czy liściastych?|iglastych|liściastych|krzewów|traw
+K|2|Która roślina w inwokacji Pana Tadeusza pałała panieńskim rumieńcem?|dzięcielina|gryka|koniczyna|maki
+S|3|Która Polka zdobyła złoty i brązowy medal igrzysk w Atlancie w strzelaniu z karabinu?|Renata Mauer-Różańska|Otylia Jędrzejczak|Sylwia Gruchała|Kamila Skolimowska
+H|2|Kto był ojcem Bolesława III Krzywoustego?|Władysław I Herman|Bolesław Śmiały|Kazimierz Odnowiciel|Mieszko II
+W|1|Jak obecnie nazywa się największe miasto wschodniego wybrzeża Ameryki Północnej, założone pod nazwą Nowy Amsterdam?|Nowy Jork|Boston|Filadelfia|Baltimore
+L|1|W którym województwie leży Toruń?|w kujawsko-pomorskim|w pomorskim|w wielkopolskim|w warmińsko-mazurskim
+S|3|W jakiej dyscyplinie sportu Grażyna Rabsztyn ustanawiała rekordy świata?|w biegu na 100 m przez płotki|w skoku w dal|w biegu na 400 m|w skoku wzwyż
+R|1|Jak nazywa się skrzynka z otworem, do której wrzuca się karty wyborcze?|urna|skrzynka podawcza|sejf|kasetka
+H|1|Jak nazywa się pierwsza kobieta-premier Wielkiej Brytanii?|Margaret Thatcher|Theresa May|Elżbieta II|Liz Truss
+L|2|Jaki lud zamieszkiwał i zamieszkuje Puszczę Białą?|Kurpie|Kaszubi|Górale|Łemkowie
+Y|2|Do której rodziny zwierząt należy lama?|wielbłądowatych|koniowatych|jeleniowatych|krętorogich
+K|3|W którym wieku żył Sofokles?|w V w. p.n.e.|w VII w. p.n.e.|w III w. p.n.e.|w I w. n.e.
+W|2|W której europejskiej stolicy funkcjonuje lunapark Tivoli?|w Kopenhadze|w Sztokholmie|w Oslo|w Helsinkach
+G|1|Którym kolorem zostało nazwane morze będące częścią Oceanu Arktycznego?|białym|czerwonym|czarnym|żółtym
+V|1|W którym państwie wynaleziono papier?|w Chinach|w Egipcie|w Indiach|w Japonii
+J|3|Jak nazywa się chorobliwy lęk przed ogniem?|arsonfobia|akrofobia|hydrofobia|nyktofobia
+B|2|W których latach XX wieku rozpoczęto produkcję samochodu osobowego Fiat 126p w Bielsku-Białej – siedemdziesiątych czy osiemdziesiątych?|siedemdziesiątych|sześćdziesiątych|osiemdziesiątych|dziewięćdziesiątych
+S|1|W którym europejskim mieście działają kluby piłkarskie Real i Atletico?|w Madrycie|w Barcelonie|w Walencji|w Sewilli
+H|2|Jaki tytuł, pochodzący od nazwiska górnika z Zagłębia Donieckiego, otrzymywał przodownik pracy w Związku Radzieckim?|stachanowiec|udarnik|kołchoźnik|komsomolec
+L|3|Jak nazywa się najdłuższy lewy dopływ Wisły?|Pilica|Nida|Kamienna|Dunajec
+S|3|Który włoski sprinter był przez wiele lat rekordzistą świata w biegu na 200 metrów?|Pietro Mennea|Carl Lewis|Michael Johnson|Usain Bolt
+Y|2|Daglezja to drzewo liściaste czy iglaste?|iglaste|liściaste|krzew|palma
+B|1|W której branży wielki sukces odniosła pochodząca z Krakowa Helena Rubinstein – w komputerowej, filmowej czy kosmetycznej?|w kosmetycznej|w komputerowej|w filmowej|w modowej
+S|2|Ile razy Urugwaj był mistrzem świata w piłce nożnej?|2|1|3|4
+K|1|Epilog jest zakończeniem utworu czy jego wstępem?|zakończeniem|wstępem|środkiem|przypisem
+K|2|Z ilu tomów składa się powieść Władysława Reymonta „Chłopi”?|z czterech|z dwóch|z trzech|z pięciu
+W|1|W którym mieście stoi rezydencja Prezydentów USA – Biały Dom?|w Waszyngtonie|w Nowym Jorku|w Filadelfii|w Bostonie
+J|3|Jaką wspólną nazwę noszą pododdział wojskowy i ptak z rodziny bekasowatych?|batalion|pułk|szwadron|kompania
+Z|3|W którym wieku Edward Jenner wynalazł szczepionkę przeciw ospie?|w XVIII wieku|w XVII wieku|w XIX wieku|w XX wieku
+W|1|W którym stanie USA znajdują się San Diego i San Francisco?|w Kalifornii|w Teksasie|w Oregonie|na Florydzie
+Z|1|Hipotermia to stan obniżonej czy podwyższonej ciepłoty ciała?|obniżonej|podwyższonej|prawidłowej|zmiennej
+W|3|W którym wieku rozpoczął się pierwszy proces przed Międzynarodowym Trybunałem Karnym w Hadze?|w XXI wieku|w XIX wieku|w XX wieku|nigdy się nie odbył
+H|3|Gdzie w 1942 roku zatopiono flotę francuską, by uniemożliwić przejęcie jej przez Niemców?|w Tulonie|w Marsylii|w Breście|w Cherbourgu
+H|1|Jak miał na imię Gomułka, pierwszy sekretarz PZPR?|Władysław|Edward|Bolesław|Józef
+H|3|W którym roku hitlerowcy aresztowali pierwszego Komendanta Głównego AK Stefana Roweckiego, pseudonim „Grot”?|1943|1940|1941|1944
+B|2|Jak nazywa się wskaźnik koniunktury na Warszawskiej Giełdzie Papierów Wartościowych?|WIG|DAX|NASDAQ|FTSE
+F|3|Jak nazywa się polski reżyser filmów „Przesłuchanie”, „Układ zamknięty”, „Generał Nil”?|Ryszard Bugajski|Krzysztof Kieślowski|Andrzej Wajda|Władysław Pasikowski
+K|1|W którym kraju przyznawane są co roku literackie nagrody Nobla?|w Szwecji|w Norwegii|w Danii|w Finlandii
+H|2|Z której dynastii pochodzi obecny król Hiszpanii?|z Burbonów|z Habsburgów|z Walezjuszy|z Wittelsbachów
+H|2|W którym wieku zostały zjednoczone Włochy?|w XIX wieku|w XVIII wieku|w XX wieku|w XVII wieku
+S|2|Kto był zdobywcą złotego medalu olimpijskiego w skoku wzwyż mężczyzn w 1976 roku w Montrealu?|Jacek Wszoła|Władysław Kozakiewicz|Artur Partyka|Tadeusz Ślusarski
+H|3|Jak nazywała się waluta obowiązująca w II Rzeczypospolitej przed reformą Grabskiego i wprowadzeniem złotego?|marka polska|korona polska|rubel|złoty reński
+K|2|Kto jest autorem powieści, według której nakręcono film „Wielki Gatsby”?|Francis Scott Fitzgerald|Ernest Hemingway|William Faulkner|Theodore Dreiser
+Y|2|Jak nazywa się wysokie drzewo iglaste, w starożytnym Rzymie uważane za symbol żałoby?|cyprys|cis|sosna|jałowiec
+K|3|Co przedstawia obraz Claude'a Moneta „Impresja”: wschód czy zachód słońca?|wschód słońca|zachód słońca|burzę|noc
+J|1|Rzecz nieosiągalna, nierealna to gruszki na czym?|na wierzbie|na jabłoni|na sośnie|na brzozie
+Q|2|Fagot to instrument o niskiej czy wysokiej skali?|niskiej|wysokiej|średniej|każdej
+B|2|Czy produkcję samochodów osobowych Warszawa rozpoczęto przed, czy po II wojnie światowej?|po II wojnie światowej|przed II wojną światową|w czasie II wojny światowej|przed I wojną światową
+K|1|Jak nazywamy świetlisty otok wokół postaci boskich lub świętych w sztuce chrześcijańskiej?|aureola|mandorla|tiara|korona
+H|3|Jaką funkcję pełnił w Anglii w latach 1828–30 książę Wellington, pogromca Napoleona?|był premierem|był królem|był ministrem wojny|był lordem kanclerzem
+H|2|Wilk, polski okręt wojenny, był okrętem podwodnym czy torpedowcem?|okrętem podwodnym|torpedowcem|krążownikiem|niszczycielem
+J|1|Życzenie, które wydaje się nierzeczywiste, jest pobożne czy bezbożne?|pobożne|bezbożne|grzeszne|świąteczne
+G|1|Które miasto zwane jest miastem Siedmiu Wzgórz?|Rzym|Ateny|Stambuł|Jerozolima
+N|1|Ile wynosi wartość bezwzględna liczby -9?|9|3|0|81
+F|1|Jaki oręż – oprócz ognia – pojawia się w tytule filmu historycznego z Michałem Żebrowskim?|miecz|szabla|łuk|włócznia
+L|1|W którym mieście działa kompleks handlowo-rozrywkowy Złote Tarasy?|w Warszawie|w Krakowie|we Wrocławiu|w Poznaniu
+H|2|W którym roku został utworzony Pakt Północnoatlantycki (NATO)?|1949|1945|1955|1961
+K|2|Kto napisał satyrę pt. „Żona modna”?|Ignacy Krasicki|Adam Naruszewicz|Franciszek Zabłocki|Stanisław Trembecki
+T|1|Czym zajmowali się bracia Szymon i Andrzej zanim zostali apostołami?|rybołówstwem|pasterstwem|ciesielstwem|rolnictwem
+H|3|Jak nazywał się dawniej wóz do przewożenia amunicji artyleryjskiej?|jaszcz|tabor|furgon|lawet
+H|2|W którym roku rozpoczęły się w Europie ruchy zwane Wiosną Ludów?|1848|1830|1863|1871
+N|2|Jak nazywa się część przyrządu elektronicznego służąca do doprowadzania lub odprowadzania nośników ładunku?|elektroda|rezystor|kondensator|izolator
+D|2|Jak nazywa się płynna część krwi bez krwinek?|osocze|limfa|surowica|hemoglobina
+T|2|Na ilu filarach wiary opiera się islam?|na pięciu|na trzech|na siedmiu|na dziesięciu
+A|1|Jak w arabskich baśniach brzmi zaklęcie otwierające drzwi do skarbca?|„Sezamie, otwórz się”|„Abrakadabra”|„Hokus-pokus”|„Czary-mary”
+K|1|Jakim kwiatem opiekował się Mały Książę?|różą|lilią|tulipanem|baobabem
+Q|2|Kto skomponował muzykę do baletu „Śpiąca królewna” według bajki Charlesa Perraulta?|Piotr Czajkowski|Siergiej Prokofiew|Igor Strawiński|Nikołaj Rimski-Korsakow
+N|1|Kto opracował Układ Okresowy Pierwiastków?|Dmitrij Mendelejew|Antoine Lavoisier|John Dalton|Robert Boyle
+T|2|Kto oddał życie za Franciszka Gajowniczka?|Maksymilian Kolbe|Jerzy Popiełuszko|Albert Chmielowski|Rafał Kalinowski
+H|3|Czy tzw. getta ławkowe miały miejsce w szkołach średnich, czy na uczelniach wyższych?|na uczelniach wyższych|w szkołach średnich|w szkołach podstawowych|w szkołach wojskowych
+H|3|Jak brzmiała pełna nazwa konspiracyjnej organizacji posługującej się skrótem WIN, utworzonej w 1945 r. w Polsce?|Zrzeszenie Wolność i Niezawisłość|Wojsko I Naród|Wolni i Niepodlegli|Walka i Niepodległość
+H|1|W którym roku minęła tysięczna rocznica Chrztu Polski?|1966|1956|1979|2000
+O|2|Marsjańska doba trwa krócej czy dłużej niż ziemska?|dłużej|krócej|tak samo|zależy od pory roku
+G|1|Które miasto jest stolicą Tunezji?|Tunis|Trypolis|Algier|Rabat
+H|3|W którym wieku urodził się Horatio Nelson?|w XVIII wieku|w XVII wieku|w XIX wieku|w XVI wieku
+N|2|Ile wynosi pierwiastek trzeciego stopnia z ośmiu?|2|3|4|8
+J|2|Jak w językoznawstwie nazywa się aluzyjny zwrot użyty w celu zastąpienia wyrazu nazbyt drastycznego i dosadnego?|eufemizm|hiperbola|metafora|wulgaryzm
+Q|3|Z gry na którym instrumencie znany jest Jan Ptaszyn Wróblewski?|na saksofonie|na trąbce|na fortepianie|na kontrabasie
+Y|3|Auksyny to hormony wzrostowe roślin czy zwierząt?|roślin|zwierząt|grzybów|bakterii
+H|2|Które najwyższe odznaczenie francuskie ustanowione przez Napoleona w 1802 roku nadawane jest osobom wojskowym i cywilnym?|Legia Honorowa|Order Łaźni|Krzyż Wiktorii|Order Orła Białego
+S|1|Jak nazywał się nowozelandzki himalaista, który jako pierwszy człowiek zdobył najwyższy szczyt świata Mount Everest w 1953 roku?|Edmund Hillary|Reinhold Messner|George Mallory|Tenzing Norgay
+H|1|Jak nazywał się ostatni król Polski z dynastii Wazów?|Jan II Kazimierz Waza|Zygmunt III Waza|Władysław IV Waza|Michał Korybut Wiśniowiecki
+K|2|Które owady Tadeusz Soplica zdejmował z dekoltu Telimeny w „Panu Tadeuszu”?|mrówki|pszczoły|komary|biedronki
+H|1|Jak nazywał się legendarny bohater szwajcarski z okresu walk o niepodległość przeciw Habsburgom w XIV wieku?|Wilhelm Tell|Arnold Winkelried|Robin Hood|William Wallace
+Q|3|Z gry na którym instrumencie znany jest muzyk Zbigniew Namysłowski?|na saksofonie|na klarnecie|na perkusji|na gitarze
+H|2|Którą część ciała wojownika osłaniał szyszak?|głowę|tułów|ręce|nogi
+Q|1|Który zespół stworzył przeboje, takie jak „Satisfaction” i „Paint it black”?|The Rolling Stones|The Beatles|The Who|The Doors
+N|2|Amoniak jest cieczą czy gazem?|gazem|cieczą|ciałem stałym|żelem
+N|1|Rysunek w skali 1:2 oznacza że jest on pomniejszony czy powiększony?|pomniejszony|powiększony|w skali naturalnej|zniekształcony
+W|2|Jak się nazywa waluta obowiązująca w Tajlandii?|baht|dong|kip|riel
+Q|3|Która bardzo znana piosenkarka śpiewała „Pamiętasz, była jesień”?|Sława Przybylska|Irena Santor|Anna German|Maryla Rodowicz
+G|1|Trzydziestometrowy posąg Chrystusa na wzgórzu Corcovado to znak rozpoznawczy którego miasta?|Rio de Janeiro|São Paulo|Buenos Aires|Lizbona
+N|3|Bardzo twardy minerał, korund, jest tlenkiem którego pierwiastka?|glinu|żelaza|krzemu|wapnia
+A|1|Jakie zwierzątko nazywane jest Maleństwem w „Kubusiu Puchatku”?|kangurzątko|prosiaczek|osiołek|tygrysek
+H|3|W jakim kraju leży rzeka Somma, znana z bitwy, w której po raz pierwszy użyto czołgów?|we Francji|w Belgii|w Niemczech|w Holandii
+W|1|Syria jest zaliczana jest do państw Dalekiego czy Bliskiego Wschodu?|Bliskiego Wschodu|Dalekiego Wschodu|Afryki Północnej|Kaukazu
