@@ -1,0 +1,34 @@
+O|2|Kasjopeja to gwiazdozbiór nieba:|północnego|południowego|równikowego|tylko zimowego
+Q|3|Kaszubska bazuna to instrument:|dęty|strunowy|perkusyjny|klawiszowy
+L|2|Kazimierz Odnowiciel był:|księciem|królem|cesarzem|biskupem
+Y|2|Kleszcz to:|pajęczak|skorupiak|owad|wij
+R|3|Autobus to wg przepisów pojazd do przewozu więcej niż:|9 osób|5 osób|8 osób|20 osób
+R|3|Kolaska to pojazd konny:|odkryty|z zakrytą budą|towarowy|saniowy
+Y|1|Konik morski to:|ryba|ssak|skorupiak|mięczak
+Q|1|Kontrabas to instrument:|smyczkowy|perkusyjny|dęty|klawiszowy
+N|2|Koń mechaniczny to jednostka:|mocy|pracy|siły|energii
+H|3|Korzec to dawna polska jednostka:|objętości|masy|długości|powierzchni
+M|1|Kto był ojcem Heraklesa?|Zeus|Posejdon|Apollo|Ares
+L|1|Kto założył Zamość?|Jan Zamoyski|Stefan Batory|Zygmunt August|Jan Kochanowski
+M|2|Która bogini zesłała dwa węże, żeby zabiły Heraklesa?|Hera|Atena|Afrodyta|Artemida
+C|3|Z której części cykorii robi się cykorię paloną?|z korzenia|z łodygi|z liści|z kwiatów
+W|1|Które miasto jest stolicą Argentyny?|Buenos Aires|Santiago|Montevideo|Lima
+W|1|Które miasto jest stolicą Słowacji?|Bratysława|Praga|Budapeszt|Lublana
+G|2|Które państwo ma większą powierzchnię?|Brazylia|Australia|Indie|Argentyna
+L|2|Które województwo jest największe?|mazowieckie|dolnośląskie|wielkopolskie|lubelskie
+U|2|Które z małżonków Curie otrzymało Nagrodę Nobla w 1911 roku?|Maria Skłodowska-Curie|Piotr Curie|oboje|żadne
+W|2|Które państwo bałtyckie ma największą powierzchnię?|Litwa|Łotwa|Estonia|wszystkie są równe
+F|3|Który festiwal filmowy jest starszy?|krakowski|warszawski|gdyński|wrocławski Nowe Horyzonty
+H|2|Który kanał jest najmłodszy?|Panamski|Sueski|Kiloński|Augustowski
+T|2|Który kościół posługuje się kalendarzem juliańskim?|prawosławny|katolicki|anglikański|luterański
+Y|1|Który krewniak konia jest symbolem uporu?|osioł|zebra|muł|kuc
+O|2|Który pierwiastek stanowi 70% masy Słońca?|wodór|hel|tlen|węgiel
+L|1|Który Sejm uchwalił Konstytucję 3 Maja?|Sejm Wielki|Sejm Niemy|Sejm Rozbiorowy|Sejm Grodzieński
+T|1|Który święty jest patronem zakochanych?|św. Walenty|św. Mikołaj|św. Józef|św. Antoni
+H|3|Który kalendarz jest najstarszy?|rzymski|juliański|gregoriański|wszystkie są równie stare
+N|3|Których jonów jest więcej w roztworze o pH niższym od 7?|wodorowych|wodorotlenowych|sodowych|chlorkowych
+N|3|Kwas szczawiowy w temperaturze pokojowej to:|ciało stałe|ciecz|gaz|plazma
+Q|2|Lutnictwo to sztuka budowy instrumentów:|strunowych|blaszanych|perkusyjnych|klawiszowych
+L|3|Jak nazywa się wieś, pod którą w 1831 r. rozegrała się największa bitwa Powstania Listopadowego?|Olszynka Grochowska|Ostrołęka|Stoczek|Iganie
+H|2|Mandaryn to dawna nazwa wysokiego urzędnika w jakim państwie?|w Chinach|w Japonii|w Indiach|w Persji
+H|2|Królową którego kraju była Maria Stuart?|Szkocji|Anglii|Irlandii|Walii
