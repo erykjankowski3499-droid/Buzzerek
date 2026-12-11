@@ -1,0 +1,119 @@
+J|1|Proszę wskazać przyimek w zdaniu „Połóż książkę na stole”.|na|połóż|książkę|stole
+L|2|Na terenie którego państwa stoi odrestaurowany zamek Radziwiłłów w Nieświeżu, obecnie muzeum?|na Białorusi|na Litwie|na Ukrainie|w Polsce
+L|2|Jezioro Sromowieckie i Jezioro Czorsztyńskie to zbiorniki retencyjne na której rzece?|na Dunajcu|na Popradzie|na Sanie|na Wiśle
+R|3|Galion umieszcza się zazwyczaj:|na dziobie statku|na rufie|na maszcie|pod pokładem
+C|3|Francuski sos szodon podaje się zwykle:|do deserów|do mięsa|do ryb|do sałatek
+J|1|Na co w powiedzeniu trafiła kosa?|na kamień|na pień|na drzewo|na ścianę
+S|1|Na czym zawodowo jeździ dżokej?|na koniu|na wielbłądzie|na rowerze|na motocyklu
+G|1|Na którym morzu leży Sardynia?|na Morzu Śródziemnym|na Morzu Egejskim|na Morzu Czarnym|na Morzu Północnym
+J|1|Przedwczesne plany to dzielić skórę na…:|niedźwiedziu|wilku|lisie|zającu
+H|2|Na którym oceanie leży atol Midway znany z bitwy podczas II wojny światowej?|na Oceanie Spokojnym|na Oceanie Indyjskim|na Oceanie Atlantyckim|na Morzu Karaibskim
+L|1|Na którym warszawskim placu stoi Grób Nieznanego Żołnierza?|na placu Piłsudskiego|na placu Zamkowym|na placu Bankowym|na placu Defilad
+H|2|W której części munduru znajdują się naszycia, które nazywano epoletami albo szlifami?|na ramionach|na rękawach|na kołnierzu|na piersi
+H|3|Na ile dłoni dzielony był łokieć, który był podstawową jednostką miary w starożytnym Egipcie?|7|4|5|10
+G|1|Na którym półwyspie leży Norwegia?|na Skandynawskim|na Jutlandzkim|na Kolskim|na Iberyjskim
+Q|2|Na ilu różnych instrumentach grają muzycy tworzący kwartet smyczkowy?|3|2|4|1
+H|2|W którym państwie leży obecnie miasto Chocim, pod którym wojska polskie pokonały Turków?|na Ukrainie|w Mołdawii|w Rumunii|w Polsce
+G|1|Nad którym morzem leży Odessa?|nad Morzem Czarnym|nad Morzem Azowskim|nad Morzem Kaspijskim|nad Bałtykiem
+G|3|Nad którym morzem leży port Narwik?|nad Morzem Norweskim|nad Bałtykiem|nad Morzem Północnym|nad Morzem Barentsa
+G|1|Nad którą wielką rzeką leży stolica Egiptu?|nad Nilem|nad Eufratem|nad Kongo|nad Nigrem
+G|3|Nad którą wielką rzeką leży miasto Ottawa?|nad Ottawą|nad Świętym Wawrzyńcem|nad Missisipi|nad Niagarą
+G|1|Nad którą rzeką leży Londyn?|nad Tamizą|nad Sekwaną|nad Renem|nad Dunajem
+L|2|Nad którą rzeką leżą miasta Zakroczym, Chełmno, Góra Kalwaria?|nad Wisłą|nad Odrą|nad Wartą|nad Bugiem
+H|3|Salvador Allende rządził Chile w latach:|70. XX wieku|50. XX wieku|30. XX wieku|90. XX wieku
+S|2|Shiffrin, Hansdotter i Strachová to:|narciarki alpejskie|pływaczki|tenisistki|łyżwiarki
+U|1|Jak miał na imię Mandela, prezydent Republiki Południowej Afryki?|Nelson|Desmond|Frederik|Jacob
+W|3|Które państwo ma flagę niebędącą czworokątem?|Nepal|Senegal|Mauretania|Bhutan
+R|1|Jak z włoskiego nazywa się waga towaru bez opakowania?|netto|brutto|tara|saldo
+W|2|Do którego morza ma dostęp San Marino?|do żadnego|do Adriatyku|do Morza Liguryjskiego|do Morza Tyrreńskiego
+K|3|W 1936 r. Tomasz Mann został pozbawiony obywatelstwa którego państwa?|Niemiec|Austrii|Szwajcarii|USA
+N|2|Jakiej narodowości był fizyk i matematyk Carl Gauss?|niemieckiej|francuskiej|szwajcarskiej|austriackiej
+N|2|Jakiej narodowości był fizyk Max Planck?|niemieckiej|austriackiej|duńskiej|holenderskiej
+M|1|Co zostało uwolnione po otwarciu puszki Pandory?|nieszczęścia|skarby|bogowie|demony morskie
+K|2|Jak ma na imię główna bohaterka dramatu „Dom lalki” Ibsena?|Nora|Hedda|Solveig|Agnes
+H|1|W 1945 r. Stany Zjednoczone, Wielka Brytania, Francja i Związek Radziecki powołały Międzynarodowy Trybunał Wojskowy. Które miasto wybrano na miejsce procesu?|Norymbergę|Berlin|Monachium|Lipsk
+Y|2|Ile rogów ma nosorożec indyjski?|1|2|3|0
+Y|2|Ptasznik to:|pająk|ptak|ssak|owad
+R|3|Co oznacza skrót DWT w żegludze?|nośność statku|długość statku|prędkość statku|zanurzenie statku
+C|1|Może być włoska, pekińska, głowiasta – o jakie warzywo chodzi?|o kapustę|o sałatę|o cebulę|o marchew
+N|3|Który metal nazwano od imienia mitycznego władcy z Tartaru?|tantal|tytan|promet|niob
+U|2|Urodził się w Warszawie, był doradcą prezydenta Stanów Zjednoczonych Jimiego Cartera, napisał książkę „Druga szansa”. O kogo pytamy?|Zbigniewa Brzezińskiego|Henry'ego Kissingera|Madeleine Albright|Jana Karskiego
+J|2|Jak brzmi poprawne wyrażenie?|obejść się smakiem|obejść się ze smakiem|obejść się na smaku|obejść się do smaku
+Q|3|Rożek angielski jest odmianą:|oboju|rogu|trąbki|klarnetu
+J|1|Defensywa to:|obrona|atak|ucieczka|remis
+G|1|Który ocean jest najgłębszy?|Ocean Spokojny|Ocean Atlantycki|Ocean Indyjski|Ocean Arktyczny
+J|2|Od nazwy którego syryjskiego miasta pochodzi przymiotnik „damasceński”?|od Damaszku|od Damaru|od Dambulli|od Damietty
+K|2|Tytuły kolejnych tomów powieści „Chłopi” to nazwy pór roku. Od której pory roku rozpoczyna się powieść?|od jesieni|od zimy|od wiosny|od lata
+F|3|Rampa w teatrze to rząd lamp oświetlających scenę:|od przodu|od tyłu|z góry|z boku
+Y|2|Jak nazywa się tylny odcinek ciała stawonogów leżący za tułowiem?|odwłok|głowotułów|pancerz|czułek
+K|1|Czyim wiernym psem był Argos, który pojawił się w „Odysei” Homera?|Odyseusza|Achillesa|Hektora|Agamemnona
+K|1|Telemach to bohater:|„Odysei”|„Iliady”|„Eneidy”|„Antygony”
+U|3|Kim był Igor Newerly dla Jarosława Abramowa-Newerlego?|ojcem|bratem|dziadkiem|stryjem
+K|2|„Hrabiego Monte Christo” napisał Aleksander Dumas:|ojciec|syn|wnuk|brat
+L|3|Ile lat żył król Zygmunt Stary?|około 80|około 50|około 60|około 70
+W|2|Ile państw należy do NATO?|około 30|około 10|około 20|około 50
+H|3|Która z tych cywilizacji jest najstarsza?|Olmekowie|Majowie|Aztekowie|Inkowie
+K|3|Jakiego pseudonimu używał poeta i miłośnik Warszawy Artur Oppman?|Or-Ot|Bolesław Prus|Wiech|Boy
+L|2|Które odznaczenie ustanowił król Stanisław August Poniatowski po zwycięskiej bitwie pod Zieleńcami w 1792 r.?|Virtuti Militari|Order Orła Białego|Order Świętego Stanisława|Krzyż Walecznych
+N|2|Acetylen to związek:|organiczny|nieorganiczny|jonowy|metaliczny
+L|3|Co widnieje w herbie Gniezna?|orzeł|anioł|zamek|lew
+C|2|Ricotta to rodzaj:|włoskiego twarożku|makaronu|kiełbasy|wina
+Y|1|Który kolczasty chwast polny nosi łacińską nazwę carduus?|oset|pokrzywa|perz|mlecz
+K|3|Franciszek Zabłocki tworzył w epoce:|oświecenia|baroku|renesansu|romantyzmu
+T|2|Kiedy hiszpańskie dzieci dostają świąteczne prezenty?|w święto Trzech Króli|w Wigilię|w Sylwestra|w Wielkanoc
+U|1|Który niemiecki polityk nosił przydomek żelaznego kanclerza?|Otto von Bismarck|Konrad Adenauer|Wilhelm II|Paul von Hindenburg
+Y|2|Jelonek rogacz to:|owad|ssak|płaz|ptak
+L|3|Która kadencja Sejmu Rzeczypospolitej Polskiej rozpoczęła się w listopadzie 2015 r.?|ósma|siódma|dziewiąta|dziesiąta
+H|3|Jak nazywa się jedno z siedmiu wzgórz Rzymu, według tradycji kolebka miasta i państwa, a w okresie republiki dzielnica bogatych obywateli?|Palatyn|Kapitol|Awentyn|Eskwilin
+G|1|Na którym kontynencie leży Izrael?|w Azji|w Afryce|w Europie|w Australii
+L|1|Co jest wyższe?|Pałac Kultury i Nauki|Big Ben|Krzywa Wieża w Pizie|Statua Wolności
+J|2|Jaką nazwę pochodzącą z greki nosi uniwersalny środek leczniczy przeciw wszystkim chorobom?|panaceum|antidotum|placebo|eliksir
+Y|1|Które zwierzę zagrożone wyginięciem widnieje w logo organizacji działającej na rzecz ochrony środowiska naturalnego WWF?|panda|tygrys|słoń|koala
+J|3|Co znaczy łacińskie powiedzenie „status in statu”?|państwo w państwie|stan wyjątkowy|stan rzeczy|status quo
+S|1|Nowożytne letnie igrzyska olimpijskie odbywają się w latach:|parzystych|nieparzystych|przestępnych|dowolnych
+C|2|Guacamole to:|pasta|zupa|deser|napój
+N|2|Jak nazywa się niebiesko-zielonkawy nalot na powierzchni przedmiotów z miedzi tworzący się pod wpływem czynników atmosferycznych?|patyna|rdza|kamień|osad wapienny
+K|3|Który postimpresjonista namalował obrazy „Żółty Chrystus” i „Biały koń”?|Paul Gauguin|Vincent van Gogh|Paul Cézanne|Henri Toulouse-Lautrec
+T|1|Który zakon ma siedzibę na Jasnej Górze w Częstochowie?|paulini|dominikanie|jezuici|cystersi
+C|3|Pampuch to:|pączek|naleśnik|pierog|placek
+H|3|Który europejski żeglarz pierwszy dotarł do Brazylii?|Pedro Álvares Cabral|Vasco da Gama|Amerigo Vespucci|Bartolomeu Dias
+F|1|Jak nazywa się nowozelandzki reżyser filmowej trylogii „Władca pierścieni”?|Peter Jackson|James Cameron|Ridley Scott|Taika Waititi
+T|1|Który dzień tygodnia jest dniem świątecznym dla muzułmanów?|piątek|sobota|niedziela|czwartek
+J|2|Co oznacza słowo peregrynacja?|pielgrzymka|przeprowadzka|pogoń|przemiana
+E|2|„Sygnały dnia” to poranna audycja której stacji radiowej?|Polskiego Radia Program 1|Radia ZET|RMF FM|Trójki
+W|2|Ilu członków stałych liczy Rada Bezpieczeństwa ONZ?|5|3|7|10
+N|1|Jeżeli dodamy do pewnej liczby 5, to wartość tej liczby się podwoi. Jaka to jest liczba?|5|10|2,5|0
+L|2|Obecne 50 groszy to było ile złotych przed denominacją w 1995 r.?|5000|500|50 000|50
+C|2|Którą potrawę wybierze wegetarianin?|pikle|piklingi|tatar|kaszankę
+Q|1|W którym brytyjskim zespole grali Roger Waters i David Gilmour?|Pink Floyd|Genesis|The Who|Deep Purple
+H|2|Który car uzyskał w 1721 r. szeroki dostęp Rosji do Bałtyku?|Piotr I Wielki|Iwan Groźny|Katarzyna II|Aleksander I
+H|3|Któremu carowi Rosji król Prus podarował w 1716 r. Bursztynową Komnatę?|Piotrowi I Wielkiemu|Katarzynie II|Aleksandrowi I|Pawłowi I
+A|1|Dwa warkocze w kolorze marchewkowo-rudym, piegi i małpka zwana Panem Nilssonem na ramieniu – to atrybuty której literackiej bohaterki?|Pippi Pończoszanka|Ania z Zielonego Wzgórza|Madika|Ronja
+T|1|Jak nazywa się jajko malowane ozdobnie na Wielkanoc?|pisanka|kraszanka|wydmuszka|święconka
+H|2|Która broń ma zwykle więcej nabojów?|pistolet|rewolwer|muszkiet|dubeltówka
+S|3|Jak nazywa się prostokątne podium do walki szermierczej?|plansza|ring|mata|dywan
+J|1|Wziąć kogoś na języki to:|plotkować o nim|chwalić go|uczyć go języków|przesłuchać go
+F|2|Kim był „z zawodu” tytułowy bohater filmu Luca Bessona „Leon Zawodowiec”?|płatnym mordercą|policjantem|kucharzem|ochroniarzem
+J|1|Wyjść niepostrzeżenie, bez pożegnania, to wyjść:|po angielsku|po francusku|po niemiecku|po polsku
+E|2|W polskich warcabach pionki poruszają się po polach:|czarnych|białych|dowolnych|brzegowych
+W|2|Po ile głów mają orły w herbach Albanii, Czarnogóry oraz Rosji?|po dwie|po jednej|po trzy|po cztery
+R|1|Po czym porusza się drezyna?|po szynach|po wodzie|po lodzie|po linie
+L|2|Pod jakim drzewem siedzi Fryderyk Chopin na pomniku w Łazienkach Królewskich?|pod wierzbą|pod dębem|pod lipą|pod brzozą
+H|3|Jak w dawnej Polsce nazywano zastępcę stolnika?|podstoli|podczaszy|łowczy|cześnik
+U|2|W której dziedzinie Theodore Roosevelt dostał Nagrodę Nobla?|pokojowej|literatury|fizyki|ekonomii
+H|1|Jaką potoczną nazwą określa się najazd Szwedów na Polskę w XVII w.?|potop szwedzki|najazd szwedzki|wojna północna|burza szwedzka
+R|2|Osoba wnosząca pozew w procesie cywilnym to:|powód|pozwany|oskarżony|świadek
+K|1|Monet, Renoir, Degas – to czołowi przedstawiciele którego kierunku w malarstwie?|impresjonizmu|kubizmu|surrealizmu|baroku
+L|3|Dzielnicą którego polskiego miasta jest Malta?|Poznania|Krakowa|Gdańska|Wrocławia
+C|1|Świętomarciński rogal to specjał którego miasta?|Poznania|Krakowa|Torunia|Gniezna
+N|3|Jak nazywa się elektron o ładunku dodatnim?|pozyton|neutron|proton|foton
+R|3|W jakiej pozycji używało się szezlongu?|półleżącej|klęczącej|stojącej|siedzącej na brzegu
+D|1|Po której stronie jamy brzusznej leży wątroba?|po prawej|po lewej|na środku|z tyłu
+R|3|Kto w Polsce powołuje i odwołuje wojewodę?|premier|prezydent|Sejm|marszałek Senatu
+W|1|Czyją siedzibą jest budynek przy londyńskiej ulicy Downing Street nr 10?|premiera Wielkiej Brytanii|króla|parlamentu|burmistrza Londynu
+R|3|Kto jest zwierzchnikiem korpusu służby cywilnej?|premier|prezydent|marszałek Sejmu|minister finansów
+S|3|Co zapala ogień olimpijski w Olimpii?|promienie słońca|zapalniczka|pochodnia z Aten|piorun
+K|2|Gustaw Flaubert to francuski:|prozaik|poeta|dramaturg|malarz
+R|2|Przeciwko którym szkodnikom przeprowadza się deratyzację?|gryzoniom|owadom|bakteriom|chwastom
+H|2|Przeciwko któremu państwu Francuzi toczyli wojnę, podczas której cesarz Napoleon III trafił do niewoli pod Sedanem?|przeciwko Prusom|przeciwko Austrii|przeciwko Rosji|przeciwko Anglii
+L|3|Warszawskie zoo powstało:|przed II wojną światową|po II wojnie światowej|w XIX wieku|w 1989 roku

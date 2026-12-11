@@ -1,0 +1,119 @@
+T|1|Sunnita to wyznawca której religii?|islamu|judaizmu|hinduizmu|buddyzmu
+H|2|Która królowa patronowała wyprawom Krzysztofa Kolumba?|Izabela Kastylijska|Elżbieta I|Maria Stuart|Katarzyna Aragońska
+W|2|Premierami którego państwa byli Dawid Ben Gurion i Golda Meir?|Izraela|Egiptu|Jordanii|Libanu
+Y|2|Odmianą którego drzewa owocowego jest reneta?|jabłoni|gruszy|śliwy|wiśni
+F|3|Jak miała na imię córka inżyniera Karwowskiego w serialu „Czterdziestolatek”?|Jagoda|Beata|Magda|Kasia
+Y|1|Pingwiny są:|jajorodne|żyworodne|jajożyworodne|bezpłciowe
+Q|3|Jak miał na imię Offenbach, autor operetek „Orfeusz w piekle”, „Piękna Helena”?|Jakub|Johann|Ludwik|Fryderyk
+A|2|Który polski pisarz stworzył postaci Adama Niezgódki, doktora Paj-Chi-Wo i Golarza Filipa?|Jan Brzechwa|Julian Tuwim|Kornel Makuszyński|Konstanty Ildefons Gałczyński
+N|2|Jak nazywał się gdański astronom, konstruktor największego w jego czasach teleskopu o długości 50 m?|Jan Heweliusz|Mikołaj Kopernik|Marcin Bylica|Jan Brożek
+H|3|Kto dowodził wojskiem polskim w zwycięskiej bitwie z Kozakami i Tatarami pod Beresteczkiem w 1651 r.?|Jan Kazimierz|Jan Sobieski|Stefan Czarniecki|Jeremi Wiśniowiecki
+N|3|Sard to:|minerał|lniany materiał|ryba|przyprawa
+T|2|Który papież ustanowił w kościele katolickim Niedzielę Miłosierdzia Bożego?|Jan Paweł II|Benedykt XVI|Pius XII|Franciszek
+K|2|Czyim sługą był Rzędzian – jeden z bohaterów trylogii Henryka Sienkiewicza?|Jana Skrzetuskiego|Michała Wołodyjowskiego|Andrzeja Kmicica|Onufrego Zagłoby
+K|2|Jak miał na imię chłopiec-wędrowniczek, bohater opowiadania Marii Konopnickiej?|Janek|Michałek|Antek|Staś
+F|3|Który polski operator filmowy dwukrotnie zdobył Oscara?|Janusz Kamiński|Sławomir Idziak|Paweł Edelman|Witold Sobociński
+N|3|Nihonium to nazwa jednego ze sztucznie wytworzonych pierwiastków. Od nazwy którego państwa pochodzi ta nazwa?|Japonii|Chin|Nepalu|Nigerii
+H|2|Shogun, edo, tokugawa – to pojęcia związane z historią którego azjatyckiego państwa?|Japonii|Chin|Korei|Wietnamu
+Q|2|Kto wydał album „Oxygène 3”?|Jean-Michel Jarre|Vangelis|Mike Oldfield|Kitaro
+N|1|Ile kątów rozwartych ma trójkąt rozwartokątny?|1|2|3|0
+S|3|Ile razy długodystansowiec Janusz Kusociński zdobył złoty medal olimpijski?|1|2|3|0
+S|2|Ile razy polscy siatkarze zdobyli złoto olimpijskie?|1|0|2|3
+H|3|Ilu egipskich faraonów nosiło imię Ramzes?|11|3|5|7
+W|2|Bośnia i Hercegowina to:|jedno państwo|dwa państwa|część Serbii|część Chorwacji
+Q|3|Chorał gregoriański to śpiew:|jednogłosowy|wielogłosowy|dwugłosowy|instrumentalny
+S|1|Iloma wiosłami dysponuje kajakarz?|jednym|dwoma|trzema|czterema
+T|2|Który błogosławiony jest patronem Niezależnego Samorządnego Związku Zawodowego Solidarność?|Jerzy Popiełuszko|Jan Paweł II|Maksymilian Kolbe|Adam Chmielowski
+H|2|Jak nazywał się niemiecki minister spraw zagranicznych, który podpisał pakt o nieagresji ze Związkiem Radzieckim w 1939 r.?|Joachim von Ribbentrop|Hermann Göring|Konstantin von Neurath|Rudolf Hess
+K|1|Kto jest autorem powieści „Cierpienia młodego Wertera”?|Johann Wolfgang Goethe|Friedrich Schiller|Thomas Mann|Heinrich Heine
+K|3|Jak nazywał się powstaniec, którego ukrywała Salomea Brynicka w powieści Stefana Żeromskiego „Wierna Rzeka”?|Józef Odrowąż|Ignacy Rzecki|Cezary Baryka|Rafał Olbromski
+L|1|Kto jest autorem słów Mazurka Dąbrowskiego?|Józef Wybicki|Jan Henryk Dąbrowski|Tadeusz Kościuszko|Adam Mickiewicz
+T|1|Talmud to zbiór tradycyjnych praw której religii?|judaizmu|islamu|buddyzmu|hinduizmu
+T|1|Który apostoł miał przydomek Iskariota?|Judasz|Piotr|Tomasz|Mateusz
+G|1|Stalagmit:|rośnie z dna jaskini|zwisa ze stropu|płynie korytarzem|jest jeziorem podziemnym
+A|1|Kto jest autorem wiersza, którego początek brzmi: „Tańcowały dwa Michały, jeden duży, drugi mały”?|Julian Tuwim|Jan Brzechwa|Maria Konopnicka|Wanda Chotomska
+M|2|Jak miała na imię nimfa, u której przez 7 lat mieszkał wracający spod Troi Odyseusz?|Kalipso|Kirke|Penelopa|Nauzykaa
+N|2|Jak nazywała się hipotetyczna substancja, której bezskutecznie poszukiwali alchemicy – miała umożliwić przemianę metali w złoto i być lekarstwem na wszelkie choroby?|kamień filozoficzny|eliksir młodości|alkahest|złote runo
+W|3|Podpisana w 2016 r. umowa CETA to porozumienie gospodarczo-handlowe między Unią Europejską i którym państwem?|Kanadą|USA|Japonią|Meksykiem
+G|2|Jak nazywa się dolina rzeczna o wąskim dnie i bardzo stromych zboczach?|kanion|kotlina|nizina|delta
+K|1|Jak nazywają się bracia z powieści Dostojewskiego?|Karamazow|Raskolnikow|Stawrogin|Myszkin
+H|2|Jak nazywa się typ statków Nina i Pinta, którymi Kolumb dopłynął do Ameryki?|karawela|galeon|fregata|koga
+L|2|Na terenie którego parku narodowego wznosi się góra Szrenica?|Karkonoskiego|Tatrzańskiego|Gór Stołowych|Bieszczadzkiego
+U|1|„Myślę, więc jestem” – czyje to słowa?|Kartezjusza|Sokratesa|Kanta|Platona
+C|1|Jak nazywa się kasza z obłuskanych i polerowanych ziaren prosa?|kasza jaglana|kasza manna|kasza gryczana|kasza perłowa
+S|1|Które państwo było gospodarzem piłkarskich MŚ w 2022 roku?|Katar|Rosja|Brazylia|Arabia Saudyjska
+W|2|Wyznawcy której religii stanowią większość na Malcie?|katolicyzmu|prawosławia|islamu|protestantyzmu
+L|3|Kto był premierem Polski po przewrocie majowym w 1926 r.?|Kazimierz Bartel|Wincenty Witos|Władysław Grabski|Walery Sławek
+R|2|Jak nazywa się urządzenie poruszane przez zwierzę chodzące w kółko?|kierat|młockarnia|żarna|kołowrót
+R|1|Jak nazywa się góralskie obuwie zrobione z jednego płata skóry, wiązane rzemykami?|kierpce|ciupagi|kapcie|łapcie
+G|3|Która wyspa leży na międzynarodowej linii zmiany daty?|Kiribati|Wyspy Cooka|Fidżi|Hawaje
+K|2|Takie samo imię noszą dwie różne postacie – jedna w „Zemście”, druga w „Ślubach panieńskich”. Jakie to imię?|Klara|Aniela|Podstolina|Hanna
+Z|2|Torakochirurgia to chirurgia:|klatki piersiowej|jamy brzusznej|głowy|kończyn
+W|3|Sarong w Tajlandii to strój głównie:|kobiet|mężczyzn|dzieci|mnichów
+K|3|Jak nazywa się majątek państwa Kunickich w powieści „Kariera Nikodema Dyzmy”?|Koborowo|Soplicowo|Korczyn|Wołczy
+F|3|Jak nazywa się komisyjny przegląd filmu połączony zwykle z dyskusją przed wprowadzeniem obrazu na ekrany?|kolaudacja|premiera|recenzja|kalibracja
+H|1|Pod jaką nazwą znamy Amfiteatr Flawiuszów w Rzymie?|Koloseum|Panteon|Circus Maximus|Forum Romanum
+K|3|Co trzyma w ręku chłopiec na obrazie Władysława Podkowińskiego „Dzieci w ogrodzie”?|konewkę|piłkę|łopatkę|kwiaty
+L|2|Jak nazywał się spisek magnatów mający na celu zniesienie reform Sejmu Czteroletniego i obalenie Konstytucji 3 Maja?|konfederacja targowicka|konfederacja barska|rokosz Zebrzydowskiego|konfederacja radomska
+H|2|Jak brzmiał tytuł nadawany przez królów portugalskich i hiszpańskich zdobywcom Ameryki Południowej i Środkowej?|konkwistador|admirał|wicekról|kapitan
+K|3|Kogo Czesław Miłosz ukrył w „Zniewolonym umyśle” pod pseudonimem Delta?|Konstantego Ildefonsa Gałczyńskiego|Jerzego Andrzejewskiego|Tadeusza Borowskiego|Jerzego Putramenta
+Y|2|Jak nazywa się spokrewniony z tarpanem gatunek dzikiego konia, który zamieszkuje stepy Dżungarii i Mongolii?|koń Przewalskiego|tarpan|mustang|kułan
+W|2|Która europejska stolica leży na wyspie Zelandia?|Kopenhaga|Oslo|Sztokholm|Helsinki
+K|2|Kto jest autorem powieści „Awantura o Basię”?|Kornel Makuszyński|Janusz Korczak|Maria Konopnicka|Jan Brzechwa
+L|3|Które zwierzę widnieje w herbie Lublina?|kozioł|niedźwiedź|jeleń|lew
+Y|2|Pancernik jest:|ssakiem|gadem|płazem|ptakiem
+H|3|Jak nazywani są potomkowie hiszpańskich, francuskich i portugalskich kolonizatorów urodzeni w Ameryce Łacińskiej?|Kreole|Metysi|Mulaci|Indianie
+H|1|Który wielki podróżnik w 1492 r. dotarł do dzisiejszej Kuby?|Krzysztof Kolumb|Ferdynand Magellan|Vasco da Gama|Amerigo Vespucci
+Q|3|Kto skomponował utwór „Kadisz” z dedykacją „Łódzkim Abramkom, którzy chcieli żyć. Polakom, którzy ratowali Żydów”?|Krzysztof Penderecki|Henryk Mikołaj Górecki|Wojciech Kilar|Witold Lutosławski
+R|2|Którym towarem handluje bukinista?|książkami|antykami|znaczkami|monetami
+A|1|Jak nazywa się miś, tytułowy bohater książek dla dzieci angielskiego pisarza Alana Alexandra Milne'a?|Kubuś Puchatek|Miś Uszatek|Paddington|Miś Colargol
+Y|2|Którego ptaka nazywamy zazulą?|kukułkę|sowę|wronę|sikorkę
+Y|2|Które zboże pochodzi z Ameryki, gdzie było uprawiane kilka tysięcy lat p.n.e.?|kukurydza|pszenica|jęczmień|żyto
+C|3|Jak nazywa się kirgiski napój alkoholowy sporządzany z mleka klaczy albo oślicy, rozpowszechniony głównie w Azji?|kumys|kefir|ajran|airag
+W|3|Waluta jednego z europejskich państw nazywa się tak jak gatunek niewielkiego, drapieżnego ssaka – jaki to ssak?|kuna|ryś|łasica|norka
+L|3|Jaka figura dla niewidomych widnieje na banknocie 10 zł?|kwadrat|koło|trójkąt|romb
+N|3|Chalcedon jest odmianą:|kwarcu|wapnia|korundu|skalenia
+M|3|Jak nazywał się smok strzegący złotych jabłek w ogrodzie Hesperyd?|Ladon|Pyton|Tyfon|Fafner
+Y|3|Stonoga to:|skorupiak|pajęczak|owad|wij
+M|2|Kogo uwiódł Zeus przybrawszy postać łabędzia?|Ledę|Europę|Danae|Io
+L|1|W okolicach jakiego miasta miała miejsca bitwa z Tatarami, w której zginął książę Henryk II Pobożny?|Legnicy|Krakowa|Wrocławia|Sandomierza
+L|2|Józef Chłopicki i Jan Skrzynecki byli wodzami którego powstania?|listopadowego|styczniowego|kościuszkowskiego|krakowskiego
+N|3|Jak nazywa się najlżejszy metal?|lit|sód|glin|magnez
+K|2|Jakiej narodowości był Konrad Wallenrod, tytułowy bohater poematu Mickiewicza?|litewskiej|niemieckiej|polskiej|pruskiej
+W|1|W której stolicy godziny wybija zegar Big Ben?|Londyn|Paryż|Dublin|Edynburg
+W|3|Miasta Torrance, Pasadena i Glendale należą do aglomeracji którego amerykańskiego miasta?|Los Angeles|San Francisco|San Diego|Las Vegas
+L|3|Kto został koronowany najwcześniej?|Ludwik Węgierski|Władysław Jagiełło|Jadwiga Andegaweńska|Władysław Warneńczyk
+J|1|Jak brzmi synonim słowa zwierciadło?|lustro|okno|szyba|obraz
+K|2|„Człowiek – to brzmi dumnie” – z czyjej sztuki pochodzi ten cytat?|Maksyma Gorkiego|Antoniego Czechowa|Lwa Tołstoja|Nikołaja Gogola
+K|2|Olga Boznańska była:|malarką|rzeźbiarką|aktorką|poetką
+K|3|Takashi Murakami z Japonii to:|artysta malarz|pisarz|reżyser filmowy|kompozytor
+H|3|Jak nazywała się w wojsku rzymskim jednostka licząca dwie centurie?|manipuł|kohorta|legion|turma
+K|2|Kto jest autorem obrazów: „Skrzypek”, „Kochankowie w bzach”, „Upadek Ikara”?|Marc Chagall|Pablo Picasso|Henri Matisse|Joan Miró
+L|3|Jak nazywał się lekarz, który po śmierci Anielewicza był dowódcą sił powstańczych w getcie warszawskim w 1943 r.?|Marek Edelman|Icchak Cukierman|Paweł Frenkel|Mordechaj Tenenbaum
+H|3|Jak brzmiał kryptonim operacji powietrzno-desantowej aliantów pod Arnhem we wrześniu 1944 r.?|Market Garden|Overlord|Torch|Husky
+L|2|Kto w Polsce wyznacza termin wyborów prezydenckich?|marszałek Sejmu|premier|Państwowa Komisja Wyborcza|marszałek Senatu
+F|3|Kto jest reżyserem filmu „Milczenie” z Liamem Neesonem w jednej z głównych ról?|Martin Scorsese|Steven Spielberg|Clint Eastwood|Ridley Scott
+R|1|Jak nazywa się trzeci miesiąc roku?|marzec|luty|kwiecień|maj
+M|2|Który miesiąc starożytni Rzymianie nazwali imieniem boga wojny?|marzec|czerwiec|styczeń|maj
+C|3|Jak nazywa się deser nazwany na cześć słynnej australijskiej śpiewaczki operowej?|melba|pavlova|tiramisu|charlotka
+R|1|Jak nazywa się podziemna kolej miejska?|metro|tramwaj|kolejka linowa|trolejbus
+J|1|Subway, tube, U-Bahn – czego dotyczą te określenia?|metra|taksówek|autobusów|tramwajów
+J|3|Taką samą nazwę nosi nauka o miarach wierszowych oraz wyciąg z akt stanu cywilnego – co to za nazwa?|metryka|metrum|rejestr|prozodia
+N|2|Która warstwa atmosfery leży wyżej?|mezosfera|stratosfera|troposfera|obie tak samo
+K|2|Jak nazywał się włoski malarz barokowy, autor obrazów „Ścięcie św. Jana”, „Bachus”, „Wskrzeszenie Łazarza”?|Caravaggio|Rubens|Rembrandt|Tintoretto
+D|3|Którymi narządami zwierząt i człowieka zajmuje się nauka zwana miologią?|mięśniami|kośćmi|nerwami|naczyniami
+U|2|Który astronom bronił zamku olsztyńskiego przed Krzyżakami w XVI w.?|Mikołaj Kopernik|Jan Heweliusz|Marcin Bylica|Jan z Głogowa
+N|3|Która jednostka ciśnienia atmosferycznego została przed kilkudziesięciu laty zastąpiona równym jej hektopaskalem?|milibar|atmosfera|tor|bar
+A|1|Coralgol, Paddington i Yogi to bajkowe:|misie|tygrysy|psy|koty
+K|2|Co Kaczka Dziwaczka z wiersza Jana Brzechwy chciała kupić w aptece?|mleka pięć deka|aspiryny|syropu|lodów
+C|3|Dawniej „piwo dubeltowe” oznaczało piwo:|mocniejsze|bardzo słabe|ciemne|bezalkoholowe
+T|1|Kto wyprowadził lud Izraela z niewoli egipskiej?|Mojżesz|Abraham|Noe|Dawid
+W|2|Jaki ustrój polityczny panuje w Arabii Saudyjskiej?|monarchia absolutna|republika|monarchia konstytucyjna|teokracja
+G|3|Czego nie nazwano na cześć królowej Wiktorii?|morza|jeziora|wodospadu|stanu w Australii
+H|3|Na przedmieściach którego irakijskiego miasta znajdują się ruiny starożytnego asyryjskiego miasta Niniwa?|Mosulu|Bagdadu|Basry|Kirkuku
+A|1|Mała Mi była koleżanką:|Muminka|Gumisiów|Bolka i Lolka|Smerfów
+L|2|Jak nazywa się schronisko PTTK na Hali Gąsienicowej w Tatrach?|Murowaniec|Morskie Oko|Hala Kondratowa|Pięć Stawów
+T|2|Saum to ścisły post obowiązujący:|muzułmanów|żydów|hinduistów|buddystów
+T|3|Jak nazywa się w judaizmie basen z bieżącą wodą służący do rytualnej kąpieli?|mykwa|chanukija|mezuza|tora
+A|2|Kto pojawił się na ekranie wcześniej?|Myszka Miki|Kaczor Donald|Goofy|Pluto
+G|1|Którą literą na międzynarodowych mapach oznacza się północ?|N|P|S|W

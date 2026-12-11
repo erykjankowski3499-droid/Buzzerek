@@ -1,0 +1,120 @@
+J|1|Według przysłowia kiedy nie należy chwalić dnia?|przed zachodem słońca|przed obiadem|przed świtem|przed północą
+J|2|Co znaczy łacińskie „primum non nocere”?|po pierwsze nie szkodzić|lekarzu, lecz się sam|zdrowie najważniejsze|pierwszy wśród równych
+G|2|Przekraczając strefy czasowe na wschód, zegarek:|przesuwamy do przodu|cofamy|zostawiamy|przestawiamy o 12 godzin
+T|2|Przez co łatwiej jest przejść wielbłądowi niźli bogatemu wejść do królestwa niebieskiego?|przez ucho igielne|przez wąską bramę|przez rzekę|przez pustynię
+N|3|Grafion to:|przyrząd kreślarski|krzywa płaska|minerał|czcionka
+Y|2|Łajki to rasy:|psów|kotów|koni|owiec
+C|2|Krupczatka to gatunek mąki:|pszennej|żytniej|kukurydzianej|ryżowej
+G|2|Jakie punkty na mapie łączy izobara?|o jednakowym ciśnieniu|o jednakowej temperaturze|o jednakowej wysokości|o jednakowych opadach
+J|2|Jak od imienia starożytnego króla Epiru nazywamy zwycięstwo osiągnięte zbyt wysokim kosztem?|pyrrusowe|kadmejskie|achillesowe|tytaniczne
+K|1|W której powieści Henryka Sienkiewicza na polecenie Nerona Rzym zostaje podpalony?|„Quo vadis”|„Krzyżacy”|„Potop”|„Faraon”
+J|2|Jak z łaciny nazywa się ponowne popełnienie przestępstwa przez tą samą osobę?|recydywa|rekursja|regres|rewizja
+L|3|Jak nazywa się gromadny wypęd owiec na odległe hale dozorowany przez bace i juhasów?|redyk|wypas|sałasz|transhumancja
+T|2|Jak nazywa się sala jadalna w klasztorze?|refektarz|kapitularz|wirydarz|dormitorium
+W|2|Grand Old Party to przydomek partii:|Republikańskiej|Demokratycznej|Libertariańskiej|Zielonych
+S|1|Jak nazywa się publiczne popisy kowbojów we władaniu lassem i ujeżdżaniu byków oraz koni?|rodeo|corrida|derby|fiesta
+J|2|Co w gramatyce oznacza łaciński termin „femininum”?|rodzaj żeński|rodzaj męski|liczba mnoga|rodzaj nijaki
+L|3|Felczyńscy to:|rodzina ludwisarzy z Przemyśla|bohaterowie Zapolskiej|dynastia malarzy|ród magnacki
+T|1|Co w tłumaczeniu na polski znaczy łaciński zwrot „anno domini”?|roku Pańskiego|przed Chrystusem|w imię Pana|chwała Panu
+Y|2|Pasternak to:|roślina warzywna|gryzoń|ptak|grzyb
+Y|1|Antylopy to zwierzęta:|roślinożerne|drapieżne|padlinożerne|owadożerne
+K|3|Claude Monet jest autorem cyklu obrazów przedstawiających katedrę w jednym z francuskich miast. O które miasto chodzi?|Rouen|Chartres|Reims|Amiens
+K|3|Jak nazywa się rodowa siedziba Kurcewiczów w „Ogniem i mieczem” Henryka Sienkiewicza?|Rozłogi|Zbaraż|Czehryń|Lubnie
+Q|2|Pęki których białych kwiatów rozkwitały w żołnierskiej piosence o powrocie Jasieńka z wojny?|róż|lilii|bzu|jaśminu
+W|1|Jaka jest jednostka monetarna Szwajcarii?|frank|euro|marka|korona
+F|2|Jak nazywał się pierwowzór głównego bohatera filmu Władysława Pasikowskiego „Jack Strong”?|Ryszard Kukliński|Witold Pilecki|Jan Karski|Józef Światło
+C|1|Które zboże jest głównym składnikiem włoskiej potrawy risotto?|ryż|kasza|makaron|kukurydza
+M|3|Jakiego fortelu użył Hippomenes, aby prześcignąć Atalantę w biegu, a tym samym ocalić życie i zdobyć jej rękę?|rzucał złote jabłka|podstawił jej nogę|zatruł jej wino|ukrył jej sandały
+S|1|Którą konkurencję uprawiał z sukcesami Piotr Małachowski?|rzut dyskiem|rzut młotem|pchnięcie kulą|rzut oszczepem
+R|2|Jak w księgowości nazywa się różnica między sumami przychodu i rozchodu? Słowo pochodzi z języka włoskiego.|saldo|konto|debet|bilans
+K|3|Jak nazywa się grecka wyspa na Morzu Egejskim, gdzie w XIX w. odkryto pomnik Nike wystawiony obecnie w Luwrze?|Samotraka|Melos|Delos|Rodos
+W|2|Stolica którego państwa graniczącego z Włochami leży na zachodnich stokach góry Titano?|San Marino|Watykanu|Monako|Andory
+K|2|Kto jest autorem obrazu „Narodziny Wenus” powstałego we Włoszech w XV w.?|Sandro Botticelli|Leonardo da Vinci|Rafael|Tycjan
+H|2|Które miasto było stolicą Rosji zanim tę funkcję objęła Moskwa?|Sankt Petersburg|Kijów|Nowogród|Włodzimierz
+W|3|Jak nazywa się najdłuższy na świecie podmorski tunel kolejowy w Japonii?|Seikan|Eurotunel|Gotthard|Marmaray
+K|3|Jaką funkcję na dworze Stefana Batorego sprawował Jan Kochanowski?|sekretarza|kanclerza|kapelana|nauczyciela
+N|2|Jak nazywa się jednostka kąta płaskiego równa 1/3600 stopnia?|sekunda|minuta|radian|grad
+C|1|Brie i camembert to francuskie:|sery|wina|przyprawy|desery
+N|3|Która okrągła rocznica publikacji ogólnej teorii względności przypadła w 2016 roku?|100|50|75|200
+C|2|Roślina oleista rodem z Afryki i skarbiec w bajce o Ali Babie i czterdziestu rozbójnikach mają tę samą nazwę – jaką?|sezam|kmin|mak|len
+N|2|Jak nazywa się powierzchnia kuli?|sfera|okrąg|koło|bryła
+N|2|Jak nazywa się związek o wzorze chemicznym H2S?|siarkowodór|kwas siarkowy|dwutlenek siarki|siarczan
+B|3|Jaka jest ostatnia cyfra trzycyfrowych liczb w nazwach obecnie produkowanych pasażerskich Boeingów?|7|0|3|9
+J|2|Co po polsku znaczy łacińskie „vis maior”?|siła wyższa|większa wola|wielka moc|prawo silniejszego
+M|2|Co musiał dźwigać Atlas skazany przez Zeusa za udział w tytanomachii?|sklepienie niebieskie|Ziemię|Olimp|górę Kaukaz
+J|2|Karnacja to określenie dotyczące:|skóry|włosów|oczu|głosu
+Y|1|Który narząd umożliwia rybom oddychanie tlenem rozpuszczonym w wodzie?|skrzela|płuca|pęcherz pławny|płetwy
+Q|2|Jakiego życia życzą członkowie zespołu Kombi w jednej ze swoich piosenek?|słodkiego, miłego|długiego, szczęśliwego|wolnego, wesołego|spokojnego, cichego
+Q|2|Która sylaba w solmizacji odpowiada dźwiękowi g?|sol|fa|la|re
+N|1|Jak nazywa się krzywa płaska wielokrotnie okrążająca określony punkt, z każdym okrążeniem oddalająca się od niego?|spirala|elipsa|parabola|hiperbola
+Z|2|Jodyna to:|spirytusowy roztwór jodu|wodny roztwór jodu|maść z jodem|gaz z jodem
+Y|2|Mandryl to:|ssak|gad|ptak|płaz
+W|1|W którym tureckim mieście stoi Błękitny Meczet z początku XVII w.?|w Stambule|w Ankarze|w Izmirze|w Bursie
+K|2|Kto jest autorem zbioru opowiadań zatytułowanego „Bajki robotów”?|Stanisław Lem|Janusz Zajdel|Sławomir Mrożek|Kornel Makuszyński
+K|2|Który malarz jest twórcą witraży w kościele Franciszkanów w Krakowie?|Stanisław Wyspiański|Józef Mehoffer|Jan Matejko|Jacek Malczewski
+H|3|Na cześć którego króla został nazywany królewski kanał, który łączy Bug z Dnieprem?|Stanisława Augusta|Zygmunta Augusta|Jana III Sobieskiego|Augusta II
+K|2|Na dworze którego polskiego króla tworzył malarz Bernardo Bellotto zwany Canaletto?|Stanisława Augusta|Augusta II Mocnego|Augusta III Sasa|Jana III Sobieskiego
+K|3|Z inicjatywy którego króla powstało czasopismo „Monitor”?|Stanisława Augusta|Augusta III Sasa|Jana III Sobieskiego|Augusta II Mocnego
+S|2|Czyje imię nosi zakopiańska skocznia narciarska Wielka Krokiew?|Stanisława Marusarza|Wojciecha Fortuny|Adama Małysza|Bronisława Czecha
+E|2|Jak nazywała się prowadząca „Wielką grę”, jeden z najpopularniejszych polskich teleturniejów, który mogliśmy oglądać do 2006 r.?|Stanisława Ryster|Irena Dziedzic|Krystyna Loska|Edyta Wojtczak
+L|1|Którego hetmana wymienia polski hymn?|Stefana Czarnieckiego|Jana Zamoyskiego|Stanisława Żółkiewskiego|Jana Karola Chodkiewicza
+N|1|Ile metrów kwadratowych ma 1 ar?|100|10|1000|50
+N|2|Ile procent czystego kruszcu zawiera złoto 24-karatowe?|100|24|75|99
+J|1|Ile wynosi minimalna głębokość wody pod kilem, której życzy się żeglarzom?|stopa|metr|sążeń|łokieć
+R|2|Jak po polsku nazywa się hebel?|strug|dłuto|piła|tarnik
+L|1|Ilu senatorów zasiada w polskim Senacie?|100|50|150|460
+R|1|Jak brzmi polska nazwa handlowa polistyrenu piankowego?|styropian|pianka|polietylen|wata
+J|2|Jak z łaciny nazywa się świadome pozorowanie objawów choroby przez osobę zdrową?|symulowanie|hipochondria|placebo|dysymulacja
+J|2|Pałąk i kabłąk to:|synonimy|antonimy|homonimy|paronimy
+N|2|Aby z dwóch baterii 2 V otrzymać 4 V, łączymy je:|szeregowo|równolegle|krzyżowo|dowolnie
+N|2|Sześć lisów łapie sześć kur w 6 minut. Ilu lisów potrzeba, żeby złapały 60 kur w 60 minut?|6|10|60|36
+O|2|Ile razy przyciąganie grawitacyjne na powierzchni Księżyca jest mniejsze od ziemskiego?|6|2|3|10
+S|3|Którą białą bronią walczą sportowcy w pięcioboju nowoczesnym?|szpadami|szablami|floretami|rapierami
+Z|3|Szpiczak to nowotwór której tkanki?|szpiku kostnego|skóry|płuc|wątroby
+J|2|Co mówi o sztuce i życiu łacińska maksyma „ars longa, vita brevis”?|sztuka trwa, życie jest krótkie|sztuka dla sztuki|życie jest piękne|sztuka wymaga ofiar
+Q|2|Stanisław Hadyna był założycielem i wieloletnim kierownikiem zespołu pieśni i tańca – którego?|Śląsk|Mazowsze|Krakowiacy|Słowianki
+L|2|Jaki przydomek nosił król Bolesław II?|Śmiały|Chrobry|Krzywousty|Wstydliwy
+M|1|Czym syreny wabiły żeglarzy?|śpiewem|tańcem|złotem|winem
+W|2|Czyje imię nosi główny plac Wenecji i stojąca przy nim bazylika?|św. Marka|św. Piotra|św. Pawła|św. Jana
+Y|3|Które zwierzę jest największym w Polsce przedstawicielem rodziny wiewiórkowatych?|świstak|wiewiórka|suseł|popielica
+R|2|Jak nazywa się sproszkowany tytoń, zwykle wciągany przez nos, wywołujący kichanie?|tabaka|machorka|snus|fajka wodna
+J|3|„Malowany król” to władca, który:|nie ma władzy|jest idealny|lubi malarstwo|jest próżny
+G|3|Które afrykańskie jezioro jest najgłębsze?|Tanganika|Wiktorii|Malawi|Czad
+F|2|Jak brzmi nazwa fikcyjnej pustynnej planety, nad którą zachodzą dwa słońca? Ta planeta pojawia się w sadze „Gwiezdne wojny”?|Tatooine|Hoth|Naboo|Endor
+M|2|Mentor był wychowawcą:|Telemacha|Nerona|Aleksandra Wielkiego|Achillesa
+S|2|Łukasz Kubot to:|tenisista|szczypiornista|siatkarz|piłkarz
+D|2|Która krew jest jaśniejsza?|tętnicza|żylna|włośniczkowa|obie tak samo
+Q|2|Gitarzystą i wokalistą którego zespołu był Glenn Frey, autor przeboju „Hotel California”?|Eagles|Doobie Brothers|Fleetwood Mac|Steely Dan
+C|1|2% czego zawiera mleko dwuprocentowe?|tłuszczu|białka|cukru|wapnia
+J|1|Dokończ: „Co nagle…”|to po diable|to niedobre|to szybko|to dwa razy
+G|2|Arktyka i Antarktyka to:|różne obszary|ten sam obszar|obszary częściowo wspólne|nazwy jednej wyspy
+C|3|Szamorodni i aszú to rodzaje którego węgierskiego wina?|tokaju|egri bikavér|kadarki|furminta
+E|2|Jak nazywa się przyrząd gimnastyczny – drążek zawieszony poziomo na linach używany w akrobatyce cyrkowej?|trapez|drążek|kółka|poręcz
+R|1|Wykłady dla seniorów to uniwersytet którego wieku?|trzeciego|złotego|dojrzałego|drugiego
+E|2|Tarcza ruletki podzielona jest na przegródki, do których może wpaść kulka. Iloma kolorami są oznakowane te przegródki?|3|2|4|37
+Z|1|Do oceny których zjawisk geofizycznych stosowana jest skala Richtera?|trzęsień ziemi|huraganów|tsunami|wybuchów wulkanów
+H|1|RAF to skrót nazwy brytyjskich sił:|powietrznych|morskich|lądowych|specjalnych
+K|3|Ile koni było w gospodarstwie Pana Jonesa w książce George Orwella „Folwark zwierzęcy”?|3|2|4|5
+R|3|Ile rodzajów stanów nadzwyczajnych przewiduje polska konstytucja?|3|2|4|5
+H|3|Ile dni miał każdy z 12 miesięcy roku według francuskiego kalendarza rewolucyjnego?|30|28|31|36
+L|2|Jak nazywa się najwyższy szczyt Gorców, masywu górskiego w zachodnich Beskidach?|Turbacz|Lubań|Gorc|Kudłoń
+R|3|Bezanmaszt to maszt:|tylny|przedni|środkowy|pomocniczy na dziobie
+H|2|U kogo średniowieczny rycerz zamawiał zbroję?|u płatnerza|u kowala|u rusznikarza|u ludwisarza
+Q|1|Kto przybył pod okienko panienki w piosence wojskowej z czasu I wojny światowej?|ułani|huzarzy|dragoni|kozacy
+K|1|Jak w powieści „Quo vadis” nazywał się opiekun Ligii, który walczył z turem?|Ursus|Winicjusz|Petroniusz|Chilon
+R|3|Proszę podać pełną nazwę UKE – organu regulacyjnego w zakresie telekomunikacji i poczty.|Urząd Komunikacji Elektronicznej|Urząd Kontroli Ekonomicznej|Urząd Krajowej Ewidencji|Urząd Kontroli Energetyki
+H|3|Jak nazywała się ulica w starożytnym Rzymie łącząca Forum Romanum z zachodnią częścią Palatynu, droga procesji religijnych, pochodów triumfalnych?|Via Sacra|Via Appia|Via Flaminia|Via Aurelia
+K|3|Który malarz jest głównym bohaterem książki Irvinga Stone'a „Pasja życia”?|Vincent van Gogh|Michał Anioł|Paul Gauguin|Rembrandt
+F|3|W której części „Trzech kolorów” Krzysztofa Kieślowskiego zagrał francuski aktor Jean-Louis Trintignant?|w „Czerwonym”|w „Niebieskim”|w „Białym”|w żadnej
+K|3|W której komedii Juliana Ursyna Niemcewicza występuje postać Szarmanckiego?|„Powrót posła”|„Zemsta”|„Damy i huzary”|„Śluby panieńskie”
+K|1|Raptusiewicz, Milczek, Dyndalski – w której sztuce pojawiają się te postaci?|„Zemsta”|„Śluby panieńskie”|„Pan Jowialski”|„Damy i huzary”
+C|2|Udon to japoński rodzaj:|makaronu|ryżu|sosu|ryby
+S|3|W którym roku powstał Międzynarodowy Komitet Olimpijski?|1894|1896|1900|1912
+L|3|W którym roku powstała pierwsza szkoła morska w Polsce?|1920|1918|1925|1930
+L|2|W którym roku został wybrany pierwszy prezydent Rzeczypospolitej Polskiej?|1922|1918|1919|1926
+U|2|W którym roku Charles Lindbergh samotnie jako pierwszy przeleciał Atlantyk?|1927|1919|1932|1936
+H|3|W którym roku Związek Radziecki dokonał agresji na Finlandię?|1939|1940|1941|1944
+L|2|W którym roku obchodziliśmy jubileusz 1000-lecia Chrztu Państwa Polskiego?|1966|1945|1980|2000
+L|3|W którym roku zostały w Polsce wprowadzone kody pocztowe?|1973|1960|1980|1990
+L|1|W którym roku Polacy przyjęli obowiązującą Konstytucję?|1997|1989|1992|2001
+Y|3|Na którym kontynencie żyje żaba goliat – największy płaz bezogonowy?|w Afryce|w Ameryce Południowej|w Azji|w Australii
