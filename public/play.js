@@ -171,7 +171,7 @@ function render() {
       else { redOn = true; st = 'Wciśnij czerwony, gdy znasz odpowiedź!'; }
     } else if (type === 'final' && !finalist) {
       st = 'Finał trwa – kibicuj na telewizorze!';
-    } else if (type === 'thief' && S.out.includes(pid)) st = 'Źle – czekaj na kolejne pytanie';
+    } else if (type === 'thief' && S.out.includes(pid)) st = `Źle! −${S.thiefMiss} pkt – czekaj na kolejne pytanie`;
     else {
       colOn = myPick === null && !me.answered;
       st = colOn ? (type === 'thief' ? 'Odpowiedz pierwszy i kradnij!' : type === 'cake' ? 'Odpowiedz najszybciej i rzucaj tortem!' : 'Wybierz kolor odpowiedzi!') : 'Odpowiedź wysłana';
@@ -255,7 +255,8 @@ function cream(me, ph, lobbyish) {
   }
   creamEl.hidden = !show;
   creamEl.classList.toggle('live', live);
-  creamEl.querySelector('.creamtxt').textContent = live ? 'Zetrzyj krem palcem!' : 'Bęc! Tort w twarz!';
+  const tx = creamEl.querySelector('.creamtxt');
+  tx.textContent = 'Zetrzyj krem palcem!'; tx.hidden = !live;
 }
 function wipeAt(x, y) {
   if (!creamEl.classList.contains('live')) return;

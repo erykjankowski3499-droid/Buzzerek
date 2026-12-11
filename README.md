@@ -11,7 +11,7 @@ Od 1 do 10 graczy. Każdy przed grą tworzy na telefonie własną postać 3D: wy
 2. **Kto pierwszy, ten lepszy** – czerwony buzzer. Pytanie widać od razu w całości, a odpowiedzi pojawiają się na TV literka po literce. Kto wciśnie buzzer, zatrzymuje pisanie (i zegar) i musi odpowiedzieć z tym, co już widać. Dobrze: +500, źle: −250 i pisanie rusza dalej dla pozostałych.
 3. **Tortownica** – pytanie dla wszystkich, jedna próba. Dobrze: +300. Najszybszy z dobrą odpowiedzią dostaje tort: na TV celownik przeskakuje po kolei po wszystkich graczach (także po nim samym – wtedy świeci na żółto), a rzut to wciśnięcie czerwonego przycisku na telefonie. Trafić można też siebie – wtedy przepada premia za odpowiedź i zostaje sama kara −200. Kto przez 10 s nie rzuci, rzuca tam, gdzie akurat jest celownik. Trafiony traci 200 pkt, ma krem na twarzy i przy następnym pytaniu musi najpierw zetrzeć krem palcem z ekranu telefonu.
 4. **Zakłady** – najpierw tylko kategoria; każdy stawia 100/250/500/1000 pkt. Dobrze – wygrywasz stawkę, źle – ją tracisz.
-5. **Złodziej** – kto pierwszy dobrze odpowie, kradnie 300 pkt wybranemu graczowi (jedna próba na pytanie).
+5. **Złodziej** – kto pierwszy dobrze odpowie, kradnie 300 pkt wybranemu graczowi (jedna próba na pytanie). Zła odpowiedź kosztuje 150 pkt – inaczej najbardziej opłacałoby się klikać w ciemno od razu, zanim ktokolwiek zdąży przeczytać pytanie.
 6. **Wielki finał** – trójka z największą liczbą punktów wspina się po drabinie (start: 2, 1 i 0 szczebel). Najszybsza dobra odpowiedź: +2, dobra: +1, zła: −1. Kto pierwszy dotrze na 10. szczebel, wygrywa. Pozostali typują na telefonach zwycięzcę – trafni dostają tytuł najlepszego kibica.
 
 ## Wdrożenie na Railway

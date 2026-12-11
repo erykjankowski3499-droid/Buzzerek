@@ -168,7 +168,7 @@ body.inroom .pad.throw .red{max-height:min(330px,100%);height:auto;width:min(330
   background:radial-gradient(circle at 35% 30%,#fff 0 30%,#fff7ea 45%,#f3e2c6 100%);box-shadow:0 4px 10px #0004,inset -6px -8px 14px #e8d3b0;transition:opacity .15s,transform .15s}
 .cream i.pink{background:radial-gradient(circle at 35% 30%,#ffe3ee 0 25%,#ff9fc2 60%,#e06a98 100%);box-shadow:0 4px 10px #0004,inset -6px -8px 14px #c94d80}
 .cream .creamtxt{position:relative;z-index:1;font-size:22px;color:#7a1f45;background:#fffffff0;padding:8px 16px;border-radius:999px;pointer-events:none;box-shadow:0 4px 14px #0005}
-.cream:not(.live) .creamtxt{color:#fff;background:#d6336c}
+.cream .creamtxt[hidden]{display:none}
 @keyframes splat{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
 .victims{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;margin:6px 0 14px}
 .victims button{min-height:84px;border-radius:20px;font-weight:700;font-size:21px;color:#061a2e;padding:8px 10px;box-shadow:0 5px 0 #0006}

@@ -20,7 +20,7 @@ const LOOK_COLOR = ['skin', 'hairC', 'hatC', 'eyeC', 'mouthC', 'outfitC', 'accC'
 const LOOK_SIZE = ['wide', 'headW'];
 const COLORS = ['#ffd12a', '#ff7eb0', '#6fd3ff', '#b6f36a', '#ff9f43', '#c49bff', '#4de3c1', '#ff6b6b', '#f5f5f5', '#5b8cff'];
 const BETS = [100, 250, 500, 1000];
-const STEAL = 300;
+const STEAL = 300, THIEF_MISS = 150;   // Złodziej: kradzież i kara za złą odpowiedź (żeby zgadywanie w ciemno się nie opłacało)
 const CAKE_OK = 300, CAKE_HIT = 200;   // Tortownica: za dobrą odpowiedź i kara za trafienie tortem
 const LADDER = 10;            // tyle szczebli trzeba pokonać w finale
 const FINAL_START = [2, 1, 0]; // przewaga za miejsce po rundach
@@ -35,7 +35,7 @@ const ROUNDS = [
   { type: 'bet', name: 'Zakłady', count: 4, time: 15, diff: [2, 2, 3, 3],
     desc: 'Najpierw widzisz tylko kategorię. Postaw 100, 250, 500 albo 1000 punktów. Dobrze – wygrywasz stawkę, źle – ją tracisz.' },
   { type: 'thief', name: 'Złodziej', count: 4, time: 20, diff: [2, 3, 2, 3],
-    desc: `Kto pierwszy dobrze odpowie, kradnie ${STEAL} punktów wybranemu graczowi. Masz jedną szansę na pytanie.` },
+    desc: `Kto pierwszy dobrze odpowie, kradnie ${STEAL} punktów wybranemu graczowi. Masz jedną szansę na pytanie, a zła odpowiedź kosztuje ${THIEF_MISS} pkt.` },
   { type: 'final', name: 'Wielki finał', count: 20, time: 15,
     diff: Array.from({ length: 20 }, (_, i) => (i < 2 || i % 3 === 0 ? 2 : 3)),
     desc: `Trójka najlepszych wspina się na szczyt. Najszybsza dobra odpowiedź: 2 szczeble w górę, dobra: 1, zła: 1 w dół. Kto pierwszy dotrze na ${LADDER}. szczebel, wygrywa!` }
@@ -153,7 +153,7 @@ function publicState(room) {
     settings: { len: room.set.len, off: room.set.off, minutes: buildPlan(room.set).minutes, questions: buildPlan(room.set).rounds.reduce((s, r) => s + r.count, 0) },
     allRounds: ALL_ROUNDS, lengths: LENGTH_LIST,
     finalists: room.finalists, winner: room.winner, fans: ph === 'end' ? room.fans : [],
-    ranking: ph === 'end' ? room.ranking : [], ladder: LADDER, bets: BETS, steal: STEAL
+    ranking: ph === 'end' ? room.ranking : [], ladder: LADDER, bets: BETS, steal: STEAL, thiefMiss: THIEF_MISS
   };
 }
 function broadcast(room) { room.lastActive = Date.now(); io.to(room.code).emit('state', publicState(room)); }
@@ -333,7 +333,7 @@ function answerThief(room, p, k) {
   if (room.ans[p.id]) return;
   room.ans[p.id] = { a: k };
   if (k === room.q.c) return startSteal(room, p);
-  room.out.add(p.id);
+  room.out.add(p.id); room.gain[p.id] = -THIEF_MISS; p.score -= THIEF_MISS;
   broadcast(room);
   checkDone(room);
 }
@@ -352,7 +352,7 @@ function doSteal(room, vid) {
   if (room.phase !== 'steal' || !th || !v || v.id === th.id) return;
   clearT(room);
   v.score -= STEAL; th.score += STEAL;
-  room.gain[th.id] = STEAL; room.gain[v.id] = -STEAL; room.victim = v.id;
+  room.gain[th.id] = STEAL; room.gain[v.id] = (room.gain[v.id] || 0) - STEAL; room.victim = v.id;
   showReveal(room, 6500);
 }
 function reveal(room) {

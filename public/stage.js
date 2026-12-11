@@ -354,7 +354,7 @@ export function labelHtml(p, S) {
     if (inFinal && !fin.includes(p.id)) st = '';
     else if (p.cream > 0 && !p.answered) { st = 'ściera krem…'; cls = 'y'; }
     else if (t === 'buzz') { st = S.holder === p.id ? 'BUZZ!' : S.out.includes(p.id) ? '✗ −250' : ''; cls = 'r'; }
-    else if (S.out.includes(p.id)) { st = '✗ pudło'; cls = 'r'; }
+    else if (S.out.includes(p.id)) { st = t === 'thief' && p.gain < 0 ? `✗ ${p.gain}`.replace('-', '−') : '✗ pudło'; cls = 'r'; }
     else { st = p.answered ? '✓ gotowe' : 'myśli…'; cls = p.answered ? 'y' : ''; }
   } else if (ph === 'bet') { st = p.bet ? '✓ postawione' : 'obstawia…'; cls = p.bet ? 'y' : ''; }
   else if (ph === 'steal') { if (p.id === S.thief) { st = 'wybiera ofiarę…'; cls = 'y'; } }
