@@ -1,0 +1,119 @@
+N|2|Samochód przejeżdża kilometr w minutę. W ile sekund przejedzie 100 metrów?|6|10|12|60
+Y|3|Które ptaki wydają głos zwany klangorem?|żurawie|bociany|łabędzie|czaple
+H|3|W którym wieku zbudowano w Berlinie Reichstag?|w XIX wieku|w XVIII wieku|w XX wieku|w XVII wieku
+H|1|W którym wieku doszło do rozbicia Polski na dzielnice?|w XII wieku|w XI wieku|w XIII wieku|w XIV wieku
+N|1|Którą literą oznaczamy jednostkę amper?|A|Am|P|W
+K|1|O co toczy się spór w dramacie Aleksandra Fredry „Zemsta”?|o mur graniczny|o spadek|o rękę Klary|o dług
+Y|2|Dzięki któremu zjawisku nietoperze mogą w ciemnościach omijać przeszkody?|dzięki echolokacji|dzięki węchowi|dzięki wibracjom|dzięki wzrokowi termicznemu
+H|3|W którym wieku został założony uniwersytet w Cambridge?|w XIII wieku|w XI wieku|w XII wieku|w XV wieku
+R|2|Jak kładziemy na talerzu nóż i widelec po zakończeniu jedzenia: równolegle czy na krzyż?|równolegle|na krzyż|po obu stronach talerza|na serwetce
+G|2|Jak nazywamy terytorium państwa lub jego część, ze wszystkich stron otoczone przez terytorium lądowe innego państwa?|enklawa|eksklawa|protektorat|kondominium
+S|2|Który polski bokser zdobył dwa złote medale olimpijskie w Tokio i w Meksyku?|Jerzy Kulej|Zbigniew Pietrzykowski|Leszek Błażyński|Kazimierz Paździor
+N|2|Jak nazywa się wielki francuski filozof i matematyk, żyjący w XVII wieku, który powiedział: „Myślę, więc jestem”?|Kartezjusz|Blaise Pascal|Pierre de Fermat|Baruch Spinoza
+F|1|Przedstawicielem którego gatunku był Manfred, bohater filmu „Epoka lodowcowa”?|mamutem|tygrysem szablozębnym|leniwcem|nosorożcem
+Z|2|Co kaftan bezpieczeństwa ma znacznie dłuższe niż normalny kaftan?|rękawy|kołnierz|poły|kieszenie
+H|1|Kto był jedynym prezydentem ZSRR?|Michaił Gorbaczow|Borys Jelcyn|Leonid Breżniew|Nikita Chruszczow
+H|3|Które państwo dokonało aneksji Bośni i Hercegowiny w 1908 roku?|Austro-Węgry|Serbia|Turcja|Rosja
+N|1|Jaki zapach ma hel?|nie ma zapachu|ma zapach cytrusów|pachnie siarką|pachnie ozonem
+M|1|Co wisiało nad Damoklesem?|miecz|kamień|topór|klatka
+Q|3|Który kompozytor jest autorem operetki „Kraina uśmiechu”?|Franz Lehár|Johann Strauss|Jacques Offenbach|Emmerich Kálmán
+N|1|Jak się nazywa zakład wytwarzający energię elektryczną przy wykorzystaniu reaktora jądrowego?|elektrownia jądrowa|elektrownia wodna|elektrociepłownia|elektrownia wiatrowa
+H|3|W której miejscowości sir Arthur Evans w 1899 roku odkrył ruiny pałacu Minosa?|w Knossos|w Mykenach|w Troi|w Fajstos
+K|2|Kto napisał „Jeden dzień Iwana Denisowicza” i „Archipelag Gułag”?|Aleksandr Sołżenicyn|Borys Pasternak|Michaił Szołochow|Józef Brodski
+Q|3|W którym roku odbyło się otwarcie Filharmonii Warszawskiej?|1901|1886|1918|1925
+K|2|Do zamachu na kogo nawiązuje powieść „Dzień szakala” Frederica Forsytha?|na generała de Gaulle'a|na Indirę Gandhi|na J.F. Kennedy'ego|na Jana Pawła II
+Q|2|W którym włoskim mieście rozgrywa się akcja opery „Tosca” Pucciniego?|w Rzymie|w Mediolanie|w Wenecji|w Neapolu
+J|2|Jak nazywa się nauka o pochodzeniu wyrazów i ich pierwotnym znaczeniu?|etymologia|etnografia|semantyka|fonetyka
+S|1|Ile łącznie minut trwają obie połowy meczu piłkarskiego?|90|80|100|120
+S|3|Ile medali zdobył na Olimpiadzie w Monachium amerykański pływak Mark Spitz?|7|5|6|9
+W|2|W którym mieście południowoamerykańskim odbyły się w 1992 roku obrady Szczytu Ziemi – Międzynarodowej Konferencji „Środowisko i Rozwój”, poświęconej problemom środowiska naturalnego i ekologii?|w Rio de Janeiro|w Buenos Aires|w Limie|w Santiago
+O|1|Czy Słońce znajduje się wewnątrz, czy na zewnątrz układu planetarnego?|wewnątrz|na zewnątrz|na krawędzi|poza Drogą Mleczną
+R|1|Jak potocznie nazywa się cienkie wysokie obcasy w damskich butach?|szpilki|koturny|słupki|klocki
+H|2|Który dzwon jest starszy: Dzwon Zygmunta czy Big Ben?|Dzwon Zygmunta|Big Ben|są w tym samym wieku|zależy od pomiaru
+H|1|Pod jaką nazwą przeszły do historii wojny starożytnego Rzymu z Kartaginą?|wojny punickie|wojny galijskie|wojny samnickie|wojny macedońskie
+J|1|Który wyraz jest błędny w przysłowiu „Co dwie głowy, to nie trzy”?|trzy|dwie|głowy|nie
+N|3|Jak nazywa się teoria głosząca, że nic nie jest absolutnie prawdziwe i zależy od indywidualnych odczuć każdego człowieka?|relatywizm|absolutyzm|dogmatyzm|empiryzm
+K|2|Bohaterem której powieści Stefana Żeromskiego był Rafał Olbromski?|„Popioły”|„Przedwiośnie”|„Ludzie bezdomni”|„Syzyfowe prace”
+A|2|Jakie imię nosiła czarodziejka z legendy o królu Arturze?|Morgana|Ginewra|Pani Jeziora|Izolda
+G|1|Do którego państwa należą wyspy Kanaryjskie?|do Hiszpanii|do Portugalii|do Maroka|do Francji
+Q|3|Współzałożycielem i klawiszowcem której amerykańskiej grupy rockowej był zmarły w 2013 r. Ray Manzarek?|The Doors|Deep Purple|Pink Floyd|The Byrds
+R|1|W którym miesiącu na półkuli północnej rozpoczyna się jesień?|we wrześniu|w październiku|w sierpniu|w listopadzie
+R|3|Jak nazywamy najwyższy organ władzy w spółce akcyjnej?|walne zgromadzenie|zarząd|rada nadzorcza|prezes
+H|2|Jak nazywały się opłaty pobierane za przejazd drogą lądową lub wodną przez mosty lub miasta?|myto|cło|dziesięcina|podymne
+H|2|Kto był przywódcą Czerwonych Khmerów w Kambodży?|Pol Pot|Ho Chi Minh|Kim Ir Sen|Mao Zedong
+M|2|Która córka Agamemnona pomogła bratu Orestesowi zgładzić matkę, mszcząc ojca?|Elektra|Ifigenia|Kasandra|Antygona
+H|3|Ile państw podpisało układ monachijski?|4|2|3|5
+K|1|Jak nazywa się muzeum, w którym znajduje się obraz Leonarda da Vinci „Mona Lisa”?|Luwr|Prado|Uffizi|Ermitaż
+R|1|Jak nazywa się suszona trawa podawana zimą jaka pasza dla zwierząt?|siano|słoma|kiszonka|otręby
+L|3|W którym mieście na Złotej Górze stoi 14-metrowy pomnik Jana Pawła II?|w Częstochowie|w Krakowie|w Wadowicach|w Licheniu
+Z|1|W której chorobie podawana jest insulina?|w cukrzycy|w nadciśnieniu|w astmie|w anemii
+F|3|Jak nazywa się wybitny rosyjski tancerz i baletmistrz, odtwórca głównej roli w amerykańskim filmie „Białe noce”?|Michaił Barysznikow|Rudolf Nuriejew|Wacław Niżyński|Siergiej Połunin
+P|3|Redaktorem naczelnym którego pisma był od 1945 roku Jerzy Turowicz?|„Tygodnika Powszechnego”|„Polityki”|„Przekroju”|„Znaku”
+R|3|Co jest ważniejsze w przypadku pierwszeństwa przejazdu: sygnały świetlne czy znaki drogowe?|sygnały świetlne|znaki drogowe|zasada prawej ręki|są równorzędne
+M|2|Synami którego z bogów byli Remus i Romulus?|Marsa|Jowisza|Neptuna|Saturna
+H|2|Kto był pierwszym kanclerzem Rzeszy Niemieckiej?|Otto von Bismarck|Paul von Hindenburg|Wilhelm I|Leo von Caprivi
+F|1|Kto gra postać Jima Lovella w filmie „Apollo 13”?|Tom Hanks|Kevin Bacon|Bill Paxton|Gary Sinise
+Y|3|Fitofagi to zwierzęta roślinożerne czy składnik ludzkiej krwi?|zwierzęta roślinożerne|składnik krwi|drapieżniki|pasożyty
+T|3|Jak w religii chrześcijańskiej nazywa się anioł z najwyższego w hierarchii chóru anielskiego, przedstawiany w sztuce z trzema parami skrzydeł?|serafin|cherubin|archanioł|tron
+W|3|Jak nazywa się koczowniczy lud berberyjski w środkowej Saharze?|Tuaregowie|Beduini|Masajowie|Zulusi
+H|1|W którym wieku miała miejsce odsiecz oblężonego przez Turków Wiednia?|w XVII wieku|w XVI wieku|w XVIII wieku|w XV wieku
+H|2|Który król polski wzniósł w Warszawie kolumnę o wysokości 22 metrów, którą uwieńczył posąg króla Zygmunta?|Władysław IV Waza|Zygmunt III Waza|Jan II Kazimierz|Stanisław August
+G|2|Który kontynent opływają morza: Timorskie, Arafura, Koralowe i Tasmana?|Australię|Afrykę|Amerykę Południową|Azję
+S|3|Która drużyna była przeciwnikiem „Górnika Zabrze” w finale Pucharu Zdobywców Pucharów w 1970 roku?|Manchester City|Manchester United|Liverpool|Chelsea
+H|3|W którym roku podpisano pokój oliwski?|1660|1629|1667|1686
+R|2|Którą literę w międzynarodowym alfabecie fonetycznym używanym przez pilotów oznacza sierra?|S|Z|C|X
+H|2|Miasto Stambuł nazywało się wcześniej Konstantynopol. A jak nazywało się to miasto w starożytności?|Bizancjum|Troja|Smyrna|Efez
+N|1|Jak nazywamy liczbę, przez którą dzielimy?|dzielnik|dzielna|iloraz|iloczyn
+P|2|Kto przez wiele lat prowadził program dla majsterkowiczów „Zrób to sam”?|Adam Słodowy|Jan Suzin|Tadeusz Sznuk|Edward Mikołajczyk
+Q|2|W którym wieku odbyła się prapremiera opery Stanisława Moniuszki „Straszny Dwór”?|w XIX wieku|w XVIII wieku|w XX wieku|w XVII wieku
+H|1|Jak nazywał się pierwszy król Polski z dynastii Piastów?|Bolesław I Chrobry|Mieszko I|Bolesław Śmiały|Kazimierz Wielki
+N|2|Jaki metal szlachetny imituje tombak, stop miedzi z cynkiem używany do wyrobu taniej biżuterii?|złoto|srebro|platynę|pallad
+Q|1|Która amerykańska wokalistka wylansowała przebój „... Baby One More Time”?|Britney Spears|Christina Aguilera|Jessica Simpson|Mandy Moore
+L|1|Przy której ulicy obraduje polski Sejm?|przy Wiejskiej|przy Krakowskim Przedmieściu|przy Alejach Ujazdowskich|przy Miodowej
+J|3|Czym według Cycerona jest dla człowieka przyzwyczajenie?|drugą naturą|pierwszym grzechem|źródłem szczęścia|kajdanami
+H|3|Jak nazywał się ruch polityczny, którego inicjatorem powstania w 1993 roku był Lech Wałęsa?|BBWR|Porozumienie Centrum|Unia Wolności|AWS
+H|2|W którym mieście w czasie I wojny światowej był więziony Józef Piłsudski?|w Magdeburgu|w Berlinie|w Szczecinie|w Moabicie
+B|3|W którym mieście produkowane są śmigłowce Sokół?|w Świdniku|w Mielcu|w Rzeszowie|w Dęblinie
+W|1|Jak nazywa się pałac, siedziba prezydenta Francji?|Pałac Elizejski|Pałac Wersalski|Luwr|Pałac Burbonów
+T|2|Jak brzmi nazwisko św. Ignacego, założyciela potężnego, charakteryzującego się ściśle przestrzeganą regułą posłuszeństwa, zakonu jezuitów?|Loyola|z Asyżu|z Akwinu|Ksawery
+N|1|Jak nazywa się prosta mająca jeden punkt wspólny z okręgiem?|styczna|sieczna|cięciwa|średnica
+Y|2|Jak nazywa się element kwiatu produkujący pyłek, składający się u roślin okrytonasiennych z główki i nitki?|pręcik|słupek|płatek|działka kielicha
+J|1|Ile kropek liczy wielokropek?|3|2|4|5
+K|3|Który pisarz stworzył postać Philipa Marlowe'a?|Raymond Chandler|Dashiell Hammett|Agatha Christie|Mickey Spillane
+Y|1|Przebiśniegi kwitną wiosną czy późną jesienią?|wiosną|późną jesienią|latem|zimą
+G|1|Które miasto jest stolicą Norwegii?|Oslo|Bergen|Sztokholm|Kopenhaga
+Y|1|Jak nazywają się pasiaste ssaki z rodziny koniowatych?|zebry|okapi|tapiry|osły
+Y|1|Na którym kontynencie żyje naturalnie antylopa gnu?|w Afryce|w Azji|w Ameryce Południowej|w Australii
+H|2|Którą wyspę Morza Śródziemnego wykorzystywali Anglicy w czasie II wojny światowej jako bazę morską i lotniczą?|Maltę|Cypr|Sycylię|Korsykę
+H|2|Gdzie panowała dynastia Arpadów?|na Węgrzech|w Czechach|w Polsce|w Austrii
+K|3|Jak nazywa się autorka książki „Ciemno, prawie noc”?|Joanna Bator|Olga Tokarczuk|Dorota Masłowska|Magdalena Tulli
+H|1|Który europejski dyktator przyjął tytuł Duce?|Benito Mussolini|Francisco Franco|Antonio Salazar|Adolf Hitler
+F|1|Kto grał główną rolę męską w „Casablance” Michaela Curtiza?|Humphrey Bogart|Clark Gable|Cary Grant|James Stewart
+G|2|Na terenie którego państwa leży miasto Kursk?|w Rosji|na Ukrainie|na Białorusi|w Kazachstanie
+N|1|Którymi dwiema literami oznacza się iloraz inteligencji?|IQ|IP|IS|IL
+K|3|Kto namalował krajobraz z miłosiernym Samarytaninem, znajdujący się w muzeum Czartoryskich w Krakowie?|Rembrandt|Leonardo da Vinci|Rubens|Vermeer
+L|2|Wizerunek którego króla znajduje się na banknocie 100-złotowym?|Władysława II Jagiełły|Kazimierza Wielkiego|Bolesława Chrobrego|Zygmunta Starego
+R|3|Jak nazywa się naukowy komentarz do wyroku sądowego?|glosa|kazus|sentencja|apelacja
+K|1|W którym dziele Adam Mickiewicz opisał koncert Jankiela?|w „Panu Tadeuszu”|w „Dziadach”|w „Konradzie Wallenrodzie”|w „Grażynie”
+F|2|Jaki sport uprawia bohaterka filmu Clinta Eastwooda "Za wszelką cenę"?|boks|zapasy|judo|kick-boxing
+H|2|W IX wieku Kraków był ośrodkiem którego plemienia?|Wiślan|Polan|Mazowszan|Ślężan
+H|3|Jaki kierunek rozpoczął na uniwersytecie w Charkowie Józef Piłsudski?|medycynę|prawo|filozofię|historię
+R|2|Jak nazywamy przestępstwo polegające na zabiciu dziecka przez matkę podczas porodu?|dzieciobójstwo|eutanazja|ludobójstwo|zabójstwo w afekcie
+C|1|Z jakiej rośliny, oprócz buraka, wyrabia się cukier?|z trzciny cukrowej|z kukurydzy|z ziemniaków|z pszenicy
+K|1|Kto jest autorem komedii „Skąpiec”?|Molier|Szekspir|Goldoni|Racine
+O|2|Który gaz jest głównym składnikiem atmosfery Wenus?|dwutlenek węgla|azot|tlen|metan
+H|2|Jak nazywa się gród kultury łużyckiej z wczesnej epoki żelaza, odkryty w 1933 r. w Wielkopolsce?|Biskupin|Gniezno|Kalisz|Giecz
+E|1|Czy kier to czerwone serce, czy czerwony romb?|czerwone serce|czerwony romb|czarne serce|czarny liść
+G|2|Czy oceany tworzą jedną całość, czy nie sąsiadują ze sobą?|tworzą jedną całość|nie sąsiadują ze sobą|są oddzielone kontynentami|łączą się tylko na biegunach
+Q|2|Która choroba była przyczyną śmierci Chopina?|gruźlica|cholera|zawał serca|tyfus
+J|3|Jak nazywa się spółgłoska podwojona np. w wyrazie „panna”?|geminata|dyftong|nagłos|zbitka
+Z|2|Jodyna to roztwór jodu w wodzie czy w alkoholu?|w alkoholu|w wodzie|w oleju|w occie
+D|2|Jak inaczej nazywa się trąbka słuchowa?|trąbka Eustachiusza|ślimak|kowadełko|błędnik
+H|2|Który polski król urodził się w Szwecji?|Zygmunt III Waza|Władysław IV Waza|Stefan Batory|Henryk Walezy
+Z|1|Który wybitny lekarz niemiecki żyjący na przełomie XIX i XX wieku odkrył prątka gruźlicy?|Robert Koch|Ludwik Pasteur|Rudolf Virchow|Paul Ehrlich
+F|1|Kto jest autorem powieści, na kanwie której powstał film „Ziemia obiecana”?|Władysław Reymont|Bolesław Prus|Stefan Żeromski|Henryk Sienkiewicz
+A|1|Jakiego koloru był królik z książki „Alicja w krainie czarów”?|białego|szarego|brązowego|czarnego
+L|2|W którym mieście znajduje się Muzeum Historii Żydów Polskich?|w Warszawie|w Krakowie|w Łodzi|w Lublinie
+H|2|W którym państwie uruchomiono pierwszą linię kolejową?|w Wielkiej Brytanii|w Niemczech|we Francji|w USA
+N|1|Czy Epikur był filozofem greckim, czy rzymskim?|greckim|rzymskim|egipskim|perskim
+F|2|Jak nazywa się czeski reżyser, twórca filmów „Lot nad kukułczym gniazdem” i „Amadeusz”?|Miloš Forman|Jiří Menzel|Roman Polański|Emir Kusturica

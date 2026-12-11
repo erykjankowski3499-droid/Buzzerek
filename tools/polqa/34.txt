@@ -1,0 +1,118 @@
+F|2|Jak brzmi nazwisko aktora, który odtwarzał rolę Rzeckiego w telewizyjnym serialu pt. „Lalka”?|Bronisław Pawlik|Jerzy Kamas|Mariusz Dmochowski|Tadeusz Łomnicki
+H|3|W którym roku został utworzony Międzynarodowy Trybunał Karny dla byłej Jugosławii?|1993|1991|1995|1999
+H|2|Jak nazywają się ustawy antyżydowskie wydane w Niemczech w 1935 roku?|ustawy norymberskie|ustawy berlińskie|ustawy monachijskie|dekrety wersalskie
+Q|3|Kto jest kompozytorem opery „Sprzedana narzeczona”?|Bedřich Smetana|Antonín Dvořák|Leoš Janáček|Bohuslav Martinů
+G|1|Która cieśnina łączy Morze Śródziemne z Oceanem Atlantyckim?|Cieśnina Gibraltarska|Bosfor|Dardanele|Cieśnina Mesyńska
+G|3|Które miasto jest konstytucyjną stolicą Holandii?|Amsterdam|Haga|Rotterdam|Utrecht
+H|2|Który prezydent sprawował urząd wcześniej: Narutowicz czy Wojciechowski?|Narutowicz|Wojciechowski|sprawowali jednocześnie|żaden nie był prezydentem
+T|3|Ile dni z rzędu odprawiane są żałobne msze gregoriańskie?|30|7|9|40
+R|1|Co oznacza prostokątny znak drogowy z białą literą P na niebieskim tle?|parking|postój taksówek|pole namiotowe|przystanek
+H|2|Jak nazywa się popularny szkodnik ziemniaków, w latach 50. rzekomo zrzucany przez Amerykanów na polskie pola?|stonka ziemniaczana|szarańcza|mszyca|chrabąszcz
+K|3|Jak nazywał się dramaturg francuski, żyjący w latach 1732–99, autor komedii „Cyrulik Sewilski” i „Wesele Figara”?|Pierre Beaumarchais|Molier|Pierre Corneille|Wolter
+K|3|W którym mieście powstał Teatr 13 Rzędów?|w Opolu|we Wrocławiu|w Krakowie|w Poznaniu
+K|2|Król Lear to mityczny król Brytanii czy Irlandii?|Brytanii|Irlandii|Szkocji|Walii
+N|3|Jak nazywamy procesy powstawania skamieniałości w wyniku przemian organicznych szczątków roślin i zwierząt w nieorganiczne składniki skorupy ziemskiej?|fosylizacja|krystalizacja|sedymentacja|mineralizacja
+H|3|Jak nazywa się piechota polska utworzona za Stefana Batorego, w skład której wchodzili chłopi?|piechota wybraniecka|piechota łanowa|hajducy|dragonia
+K|2|Jak nazywał się legendarny Kozak, lirnik ukraiński?|Wernyhora|Mazepa|Taras Bulba|Sawa
+K|2|Z której krainy pochodzi Geralt, wiedźmin z powieści Andrzeja Sapkowskiego?|z Rivii|z Cintry|z Temerii|z Nilfgaardu
+C|2|W jakie liście zawija się gołąbki na Bałkanach?|w liście winorośli|w liście kapusty|w liście szczawiu|w liście chrzanu
+H|2|Jak nazywane było ugrupowanie polityczne działające w okresie rewolucji francuskiej, które miało siedzibę w klasztorze św. Jakuba w Paryżu?|jakobini|żyrondyści|kordelierzy|sankiuloci
+J|1|Co ciągnie wilka do lasu?|natura|głód|tęsknota|zapach
+J|3|Jak nazywa się tajne głosowanie z użyciem białych i czarnych kartek, słowo pochodzi z francuskiego?|balotaż|referendum|plebiscyt|akklamacja
+N|2|Brom w temperaturze pokojowej ma postać stałą, gazową czy ciekłą?|ciekłą|stałą|gazową|plazmy
+N|1|Iloczyn dwóch liczb o różnych znakach jest dodatni czy ujemny?|ujemny|dodatni|równy zero|zależy od liczb
+H|2|Zdobycie przez Rosjan której części Warszawy stało się faktycznym końcem Insurekcji Kościuszkowskiej?|Pragi|Woli|Mokotowa|Starego Miasta
+N|3|Którą dziedziną nauki zajmował się amerykański uczony Norbert Wiener?|cybernetyką|astronomią|biologią|chemią
+H|3|Który król powołał w XVI w. Komisję Morską, czyli pierwszy Polski urząd do spraw żeglugi?|Zygmunt II August|Zygmunt I Stary|Stefan Batory|Władysław IV
+K|1|Jakiej narodowości był Honoriusz Balzac?|francuskiej|belgijskiej|szwajcarskiej|włoskiej
+T|2|W którym wieku Ignacy Loyola założył zakon jezuitów?|w XVI wieku|w XIV wieku|w XV wieku|w XVII wieku
+A|2|Która postać w Dolinie Muminków pisze pamiętnik z własnej młodości?|Tatuś Muminka|Mama Muminka|Włóczykij|Paszczak
+K|2|Który utwór Mickiewicza powstał wcześniej?|„Dziady”|„Pan Tadeusz”|„Konrad Wallenrod”|„Księgi pielgrzymstwa polskiego”
+H|2|W którym roku odbyła się konferencja teherańska?|1943|1942|1944|1945
+B|2|Jak nazywa się wzrost kursów papierów wartościowych lub cen towarów notowanych na giełdzie?|hossa|bessa|dywidenda|emisja
+K|3|W którym roku urodził się prozaik polski Tadeusz Konwicki?|1926|1918|1932|1945
+J|1|Proszę podać pierwsze trzy litery alfabetu greckiego?|alfa, beta, gamma|alfa, beta, delta|alfa, gamma, delta|alfa, beta, epsilon
+R|3|Jak nazywa się część pługa służąca do podcinania skiby, ostrze krojące glebę?|lemiesz|krój|odkładnica|płoza
+H|1|Jak nazywa się oficer przydzielony do dyspozycji wyższego dowódcy?|adiutant|ordynans|kwatermistrz|szef sztabu
+G|1|Jak się nazywa magma, który wydobyła się na powierzchnię ziemi?|lawa|tuf|bazalt|pumeks
+G|3|Góry Białe, Góry Zielone – to pasma których amerykańskich gór?|Appalachów|Gór Skalistych|Kordylierów|Sierra Nevada
+H|1|Przekraczając którą rzekę Cezar wypowiedział następujące słowa: „Kości zostały rzucone”?|Rubikon|Tybr|Ren|Padus
+Q|2|Znaki chromatyczne (bemol, krzyżyk, kasownik) stawiane są nad nutą, przed nutą czy zamiast nuty?|przed nutą|nad nutą|zamiast nuty|po nucie
+W|1|Jak nazywa się dom północnoamerykańskich Indian?|wigwam|igloo|jurta|szałas
+D|3|Jak nazywa się przystosowanie oka do widzenia przedmiotów z różnych odległości albo do różnego natężenia światła?|akomodacja|adaptacja|konwergencja|refrakcja
+Y|2|Czy krokodyle są żywo-, czy jajorodne?|jajorodne|żyworodne|jajożyworodne|rozmnażają się przez podział
+P|2|Jaki był tytuł serialu telewizyjnego o dramatycznej miłości bogatego plantatora do pięknej niewolnicy?|„Niewolnica Isaura”|„Niewolnica z Pernambuco”|„Dzika róża”|„Esmeralda”
+H|1|Która rocznica Powstania Warszawskiego wypadnie w 2024 r.?|80|70|75|85
+H|3|Kto na mocy testamentu politycznego sporządzonego 29.04.1945 roku przez Adolfa Hitlera został jego następcą?|admirał Karl Dönitz|Hermann Göring|Heinrich Himmler|Joseph Goebbels
+H|2|Jak nazywano ciężkozbrojnych piechurów, uzbrojonych w hełm, pancerz, nagolenniki, tarczę skórzaną, dzidę i miecz, walczących w falandze greckiej i macedońskiej?|hoplici|peltaści|legioniści|hipeis
+S|3|Jak nazywa się polska żeglarka, która jako pierwsza kobieta samotnie opłynęła świat na jachcie „Mazurek”?|Krystyna Chojnowska-Liskiewicz|Teresa Remiszewska|Natasza Caban|Joanna Pajkowska
+K|2|W którym rosyjskim mieście znajduje się sławna Galeria Tretiakowska?|w Moskwie|w Petersburgu|w Kazaniu|w Nowogrodzie
+W|2|Wyznawcy której religii dominują w Indonezji?|islamu|hinduizmu|buddyzmu|chrześcijaństwa
+H|1|W którym roku wzniesiono Mur Berliński?|1961|1949|1953|1968
+F|2|Który reżyser zadebiutował w kinie wcześniej: Andrzej Wajda czy Krzysztof Zanussi?|Andrzej Wajda|Krzysztof Zanussi|zadebiutowali razem|żaden nie był reżyserem
+H|3|„Dalej, bracia, do bułata” to piosenka z okresu powstania listopadowego. Czy wspomniany bułat to rodzaj broni palnej czy siecznej?|siecznej|palnej|obuchowej|drzewcowej
+A|2|Książę Pan to przeciwnik tytułowego bohatera bajki „Rumcajs” czy „Porwanie Baltazara Gąbki”?|„Rumcajs”|„Porwanie Baltazara Gąbki”|„Reksio”|„Bolek i Lolek”
+J|1|Z jakim ptakiem kojarzy się plotka, zmyślona wiadomość podana w prasie?|z kaczką|z sroką|z papugą|z gęsią
+Q|2|Jakiego wielkiego oratorium częścią jest słynne „Alleluja” Jerzego Fryderyka Händla?|„Mesjasz”|„Juda Machabeusz”|„Samson”|„Saul”
+H|2|Który król polski skazał Stanisława ze Szczepanowa za zdradę stanu na śmierć?|Bolesław II Śmiały|Bolesław Chrobry|Mieszko II|Władysław Herman
+G|1|W którym państwie leży Dubrownik, perła Adriatyku?|w Chorwacji|w Czarnogórze|w Słowenii|w Albanii
+Y|1|Jak nazywa się proces w przyrodzie, który przekształca dwutlenek węgla i wodę w cukier i tlen?|fotosynteza|oddychanie|fermentacja|transpiracja
+T|2|Jak nazywał się izraelita w niewoli babilońskiej, który tłumaczył sny Nabuchodonozorowi?|prorok Daniel|prorok Jeremiasz|prorok Izajasz|Józef
+J|1|Dokończ przysłowie: „i wilk syty, i...”|owca cała|pasterz zadowolony|baran wesoły|pies najedzony
+H|3|W grudniu 1982 r. władze PRL wprowadziły zakaz sprzedaży alkoholu przed którą godziną?|przed 13:00|przed 10:00|przed 11:00|przed 15:00
+T|3|Na którą część ciała duchowni greckokatoliccy nakładają kłobuk?|na głowę|na ramiona|na szyję|na ręce
+T|1|Jak nazywa się obowiązkowa bezżenność kapłanów w kościele rzymskokatolickim?|celibat|ascetyzm|post|ślub ubóstwa
+K|2|Ile tygodni trwała podróż balonem w tytule powieści Juliusza Verne'a?|5|3|4|8
+L|2|W którym państwie przyznawany jest medal „Zasłużony Kulturze Gloria Artis”?|w Polsce|w Czechach|na Litwie|na Słowacji
+H|2|Jak brzmiał tytuł gazety będącej organem Komitetu Centralnego PZPR?|„Trybuna Ludu”|„Życie Warszawy”|„Sztandar Młodych”|„Żołnierz Wolności”
+G|3|Jaka jest głębokość Rowu Mariańskiego – większa czy mniejsza niż 10 000 m?|większa|mniejsza|równa dokładnie|nikt jej nie zmierzył
+E|1|Ile czarnych pól ma szachownica 8 x 8?|32|16|24|36
+K|3|Kto w „Fauście” Goethego wygłosił słowa: „Teoria jest szara, a złote drzewo życia jest wiecznie zielone”?|Mefistofeles|Faust|Wagner|Małgorzata
+W|1|W którym stanie USA leży Hollywood?|w Kalifornii|w Nevadzie|w Teksasie|na Florydzie
+G|2|Do którego państwa należy wyspa Jawa?|do Indonezji|do Malezji|do Filipin|do Tajlandii
+Y|2|Na którym kontynencie żyją jaki?|w Azji|w Ameryce Południowej|w Afryce|w Europie
+N|3|Jaki przyrząd rejestruje zmiany ciśnienia atmosferycznego?|barograf|barometr|higrometr|anemometr
+S|3|W której dyscyplinie sportu rekordzistą świata był Janusz Sidło?|w rzucie oszczepem|w rzucie dyskiem|w pchnięciu kulą|w rzucie młotem
+L|2|Jak się nazywa otwarta w 1928 roku w Warszawie centralna biblioteka państwowa?|Biblioteka Narodowa|Biblioteka Jagiellońska|Biblioteka Publiczna|Biblioteka Ossolineum
+W|2|Hippisi to młodzieżowy ruch powstały w latach sześćdziesiątych w którym państwie?|w USA|w Wielkiej Brytanii|we Francji|w Holandii
+H|2|Z wojskami którego państwa walczyła polska armia pod Kircholmem w 1605 r.?|ze Szwecją|z Rosją|z Turcją|z Prusami
+R|1|Eksport to przywóz z zagranicy towarów, kapitału i usług, czy też ich wywóz za granicę?|wywóz za granicę|przywóz z zagranicy|handel wewnętrzny|cło
+D|2|Które ciśnienie krwi jest wyższe: skurczowe czy rozkurczowe?|skurczowe|rozkurczowe|są równe|zależy od pory dnia
+N|3|Jak się nazywa geologiczna jednostka podziału utworów geologicznych – zespół skał powstałych w ciągu epoki?|oddział|piętro|warstwa|seria
+H|2|W której bitwie z armią rosyjską w 1794 roku Tadeusz Kościuszko dostał się do niewoli?|pod Maciejowicami|pod Racławicami|pod Szczekocinami|pod Dubienką
+Y|2|Ile ramion mają zwykle gwiazdki ze śniegu?|6|4|5|8
+L|2|W którym mieście znajduje się obraz Leonarda da Vinci „Dama z łasiczką”?|w Krakowie|w Warszawie|w Gdańsku|we Wrocławiu
+G|2|Które miasto jest stolicą Demokratycznej Republiki Konga?|Kinszasa|Brazzaville|Luanda|Kampala
+N|1|Mosiądz to stop czy pierwiastek?|stop|pierwiastek|minerał|związek organiczny
+K|3|W której dziedzinie Nagrodę Nobla dostał Samuel Beckett?|w dziedzinie literatury|w dziedzinie fizyki|pokojową|w dziedzinie ekonomii
+S|2|W którym mieście odbyły się ostatnie przed II wojną światową Letnie Igrzyska Olimpijskie?|w Berlinie|w Paryżu|w Amsterdamie|w Los Angeles
+J|2|Onomatopeja to dźwiękonaśladownictwo czy nowoczesna forma wiersza?|dźwiękonaśladownictwo|nowoczesna forma wiersza|rym wewnętrzny|przenośnia
+K|2|W której części „Dziadów” Mickiewicz umieścił Wielką Improwizację?|w trzeciej|w drugiej|w czwartej|w pierwszej
+O|2|Jak nazywał się gdański siedemnastowieczny astronom, twórca nowożytnej selenografii?|Jan Heweliusz|Mikołaj Kopernik|Marcin Bylica|Jan Brożek
+P|3|Kto był pierwszym przewodniczącym Krajowej Rady Radiofonii i Telewizji?|Marek Markiewicz|Ryszard Bender|Juliusz Braun|Witold Kołodziejski
+B|3|Jak nazywa się najstarsza uczelnia ekonomiczna w Polsce?|Szkoła Główna Handlowa|Uniwersytet Ekonomiczny w Krakowie|Akademia Leona Koźmińskiego|Uniwersytet Ekonomiczny w Poznaniu
+G|2|Wisła czy Sekwana – która rzeka jest dłuższa?|Wisła|Sekwana|są równe|zależy od pory roku
+H|1|Kto został prezydentem USA po zamordowaniu Johna F. Kennedy'ego?|Lyndon B. Johnson|Richard Nixon|Robert Kennedy|Hubert Humphrey
+K|3|Kto jest autorem powiedzenia: „nową przypowieść Polak sobie kupi, że i przed szkodą, i po szkodzie głupi”?|Jan Kochanowski|Mikołaj Rej|Ignacy Krasicki|Wacław Potocki
+W|3|Pod względem administracyjnym Włochy dzielą się na prowincje, regiony czy landy?|regiony|landy|kantony|departamenty
+L|2|W których polskich górach występuje limba?|w Tatrach|w Bieszczadach|w Sudetach|w Pieninach
+Q|2|Jak nazywa się sztuka budowy strunowych, szyjkowych instrumentów muzycznych?|lutnictwo|organmistrzostwo|ludwisarstwo|snycerstwo
+N|1|Jak nazywa się proces niszczenia tworzyw w wyniku oddziaływań chemicznych i fizykochemicznych otaczającego środowiska?|korozja|erozja|polimeryzacja|patynowanie
+T|1|Jaką nazwę noszą tradycyjne uroczystości obchodzone w Polsce z okazji ukończenia zbioru?|dożynki|andrzejki|sobótki|zaduszki
+K|2|Jak nazywał się etnograf polski, któremu zawdzięczamy olbrzymią wiedzę o wsi i folklorze polskim XIX wieku?|Oskar Kolberg|Zygmunt Gloger|Wincenty Pol|Seweryn Goszczyński
+Q|3|Jak miał na imię polski muzyk jazzowy Karolak?|Wojciech|Tomasz|Zbigniew|Michał
+C|2|Sztokfisz – jaki to gatunek ryby?|dorsz|śledź|łosoś|makrela
+J|2|Jak nazywa się odmiana czasownika przez osoby, czasy, tryby, liczby, strony?|koniugacja|deklinacja|stopniowanie|fleksja imienna
+S|1|Jak nazywają się przylegające do twarzy okulary noszone przez narciarzy i motocyklistów?|gogle|binokle|lornetki|monokle
+H|1|W którym mieście zamordowano Franciszka Ferdynanda?|w Sarajewie|w Wiedniu|w Belgradzie|w Budapeszcie
+H|2|Kto został wybrany prezydentem Francji w wyborach, które odbyły się 7 maja 1995 roku?|Jacques Chirac|François Mitterrand|Nicolas Sarkozy|Lionel Jospin
+Q|2|Kto skomponował „Sonatę patetyczną”?|Ludwig van Beethoven|Wolfgang Amadeusz Mozart|Fryderyk Chopin|Franz Schubert
+H|2|Jak nazywała się królowa Polski (od 1576 roku), żona Stefana Batorego, córka Zygmunta I Starego i Bony?|Anna Jagiellonka|Katarzyna Jagiellonka|Zofia Jagiellonka|Izabela Jagiellonka
+G|3|Jak nazywa się gruba warstwa skały osadowej szczególnie wyraźnie odróżniająca się od skał sąsiednich?|ławica|żyła|dajka|soczewka
+H|2|Na terenie którego państwa znajdują się zabytki pochodzące z Babilonu?|w Iraku|w Iranie|w Syrii|w Egipcie
+H|2|Jak nazywał się jeden z wodzów pierwszej krucjaty, który w 1099 r. został władcą Jerozolimy?|Gotfryd z Bouillon|Ryszard Lwie Serce|Fryderyk Barbarossa|Baldwin I
+N|1|Jak nazywa się zjawisko unoszenia się w powietrzu ciał materialnych?|lewitacja|grawitacja|teleportacja|lokomocja
+V|2|Wieża Eiffla jest konstrukcją nitowaną czy spawaną?|nitowaną|spawaną|klejoną|odlewaną
+N|2|Kryształ górski to bezbarwna odmiana którego minerału?|kwarcu|diamentu|kalcytu|topazu
+J|1|Z którego języka pochodzi nazwa nadwozia małego samochodu ciężarowego „pick up”?|z angielskiego|z niemieckiego|z francuskiego|z hiszpańskiego
+O|1|Jak nazywa się obiekt w przestrzeni kosmicznej, który okrąża inne ciało niebieskie?|satelita|kometa|planetoida|mgławica
