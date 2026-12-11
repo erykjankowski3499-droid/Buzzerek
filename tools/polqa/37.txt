@@ -1,0 +1,118 @@
+N|1|Ile wynosi dziesięć do potęgi drugiej?|100|20|1000|10 000
+L|1|Ile wież ma Kościół Mariacki w Krakowie?|2|1|3|4
+T|1|W okresie których świąt przedstawiane są jasełka?|Świąt Bożego Narodzenia|Wielkanocy|Zielonych Świątek|Wszystkich Świętych
+Y|1|Ile nóg ma hipopotam?|4|2|6|8
+S|2|W której konkurencji Józef Szmidt był rekordzistą świata i dwukrotnym złotym medalistą olimpijskim?|w trójskoku|w skoku w dal|w skoku wzwyż|w biegu na 400 m
+H|2|W którym wieku Wezuwiusz zniszczył rzymskie Pompeje i Herkulanum?|w I wieku|w III wieku p.n.e.|w II wieku|w IV wieku
+G|2|Jak nazywa się najdłuższa rzeka Azji?|Jangcy|Huang He|Mekong|Ob
+H|1|Jak nazywała się istniejąca przed II wojną światową poprzedniczka Organizacji Narodów Zjednoczonych?|Liga Narodów|Rada Europy|Święte Przymierze|Ententa
+H|2|Który władca stoczył bitwę z margrabią Hodonem pod Cedynią?|Mieszko I|Bolesław Chrobry|Siemomysł|Kazimierz Odnowiciel
+H|2|Kto został dowódcą Armii Krajowej po aresztowaniu gen Stefana „Grota” Roweckiego?|Tadeusz Bór-Komorowski|Leopold Okulicki|Władysław Anders|Kazimierz Sosnkowski
+T|1|Jak nazywa się góra, na której Mojżesz otrzymał tablice z dziesięciorgiem przykazań?|na Synaju|na Golgocie|na Taborze|na Ararat
+H|2|Które miasto zostało zdobyte w 410 r. przez Wizygotów pod wodzą Alaryka?|Rzym|Konstantynopol|Ateny|Rawenna
+Q|2|Na którym instrumencie grał Phil Collins, kiedy był członkiem grupy „Genesis”?|na perkusji|na gitarze|na basie|na klawiszach
+G|1|Czy Wielkie Jeziora Amerykańskie są słodkowodne, czy słonowodne?|słodkowodne|słonowodne|słonawe|zależy od jeziora
+N|2|Jak nazywamy sole, najczęściej sodowe, kwasów tłuszczowych?|mydła|estry|alkohole|tłuszcze
+K|2|Pogrzebem którego bohatera kończy się akcja „Iliady”?|Hektora|Achillesa|Patroklosa|Priama
+A|1|Którym instrumentem muzycznym posłużył się szczurołap z Hameln, który wyprowadził gryzonie z miasta w bajce braci Grimm?|fletem|bębnem|skrzypcami|dzwonkiem
+H|2|W którym wieku panował w Rzymie cesarz Kaligula?|w pierwszym|w drugim|w trzecim|w czwartym
+K|1|Do kogo w „Lalce” kieruje swą miłość Wokulski?|do Izabeli Łęckiej|do Heleny Stawskiej|do Kazimiery Wąsowskiej|do Marianny
+R|1|Jak nazywa się wieloczynnościowa maszyna do zbioru roślin uprawnych, m.in. zbóż, buraków i ziemniaków?|kombajn|traktor|kosiarka|siewnik
+C|1|Jak potocznie nazywa się gatunek fasoli o dużych białych ziarnach?|jaś|groszek|bób|soczewica
+H|2|Który profesor chemii w 1926 r. został prezydentem Polski?|Ignacy Mościcki|Stanisław Wojciechowski|Gabriel Narutowicz|Józef Piłsudski
+R|2|Butonierka to dziurka umieszczona, w której części marynarki?|w klapie|w rękawie|w kieszeni|na plecach
+K|2|W którym hiszpańskim mieście znajduje się Muzeum Reina Sofia, w którym można zobaczyć Guernikę Pabla Picassa?|w Madrycie|w Barcelonie|w Bilbao|w Maladze
+F|1|Z ilu części składała się filmowa opowieść o rodzinie Karguli i Pawlaków?|z trzech|z dwóch|z czterech|z pięciu
+K|1|Kto jest autorem obrazu z 1864 r. „Kazania Piotra Skargi”?|Jan Matejko|Artur Grottger|Józef Simmler|Henryk Rodakowski
+W|2|Z ramienia której partii Bill Clinton wygrał wybory prezydenckie w USA w 1992 roku?|Partii Demokratycznej|Partii Republikańskiej|Partii Reform|Partii Zielonych
+G|1|Nad którym morzem leży hiszpańska Barcelona?|nad Morzem Śródziemnym|nad Atlantykiem|nad Zatoką Biskajską|nad Morzem Alborańskim
+G|2|Jak nazywa się największa z Wysp Towarzystwa, archipelagu leżącego na Pacyfiku?|Tahiti|Bora-Bora|Moorea|Huahine
+H|2|W którym roku miał miejsce tzw. „poznański czerwiec”?|1956|1968|1970|1980
+N|1|Jak nazywa się wąska szklana rurka służąca do odmierzania niewielkich ilości cieczy?|pipeta|biureta|kolba|zlewka
+J|1|Dokończ: „Co było, a nie jest, nie pisze się w...”?|rejestr|kalendarz|gazetach|pamiętnik
+C|2|Od nazwy stanu którego z azjatyckich państw wywodzi się nazwa popularnego gatunku herbaty – „Assam”?|Indii|Chin|Sri Lanki|Nepalu
+H|1|Jak nazywał się autor pierwszej kroniki polskiej?|Gall Anonim|Wincenty Kadłubek|Jan Długosz|Kosmas
+V|1|W którym wieku Jan Gutenberg skonstruował prasę drukarską?|w XV wieku|w XIII wieku|w XIV wieku|w XVI wieku
+Z|2|Czy elektrokardiografia rejestruje przepływ krwi w żyłach, czy prądy w mięśniu sercowym?|prądy w mięśniu sercowym|przepływ krwi w żyłach|ciśnienie krwi|pracę płuc
+C|2|Trufla to grzyb naziemny czy podziemny?|podziemny|naziemny|nadrzewny|wodny
+K|3|Kto napisał „Dewajtis”, „Czahary” i ponad 30 innych powieści?|Maria Rodziewiczówna|Eliza Orzeszkowa|Helena Mniszkówna|Gabriela Zapolska
+D|1|Jak nazywa się czerwony barwnik zawarty w erytrocytach?|hemoglobina|melanina|chlorofil|bilirubina
+N|2|Jak nazywa się doktryna etyczna uznająca przyjemność, rozkosz za cel i najwyższe dobro człowieka, a unikanie przykrości za warunek szczęścia?|hedonizm|stoicyzm|cynizm|utylitaryzm
+Q|3|Kto jest kompozytorem baletu „Spartakus”?|Aram Chaczaturian|Siergiej Prokofiew|Piotr Czajkowski|Igor Strawiński
+G|1|Które góry oddzielają Hiszpanię od Francji?|Pireneje|Alpy|Sierra Nevada|Apeniny
+A|1|Co dodaje nadludzkiej siły Gumisiom?|sok z gumijagód|miód z kwiatów|magiczna różdżka|eliksir z grzybów
+K|2|Jak brzmi tytuł powieści Bolesława Prusa, nawiązujący do nasilającego się pod koniec XIX wieku ruchu mającego na celu równouprawnienie kobiet?|„Emancypantki”|„Lalka”|„Placówka”|„Faraon”
+H|3|Kto założył w Warszawie Collegium Nobilium?|Stanisław Konarski|Hugo Kołłątaj|Ignacy Krasicki|Stanisław Staszic
+Q|3|Który kompozytor węgierski jest autorem operetki „Hrabina Marica”?|Imre Kálmán|Franz Lehár|Johann Strauss|Ferenc Erkel
+Q|3|Kto jest kompozytorem opery „Cyganeria”?|Giacomo Puccini|Giuseppe Verdi|Gaetano Donizetti|Vincenzo Bellini
+L|3|Jak nazywano Jana Krzeptowskiego?|Sabała|Bartuś Obrochta|Sabałowa|Janosik
+K|1|Jak wabił się pies, którego dostała Nel – bohaterka powieści Henryka Sienkiewicza pt. „W pustyni i w puszczy”?|Saba|Burek|Kali|Fafik
+L|3|Na terenie którego europejskiego państwa znajduje się Puszcza Biskupia?|w Polsce|w Czechach|na Słowacji|na Litwie
+Y|3|Czy ptak gwarek to szpak, czy papuga?|szpak|papuga|kos|wróbel
+J|1|Jakie cielę dwie matki ssie?|pokorne|grzeczne|ciche|głodne
+C|2|Z czego otrzymuje się cynamon – z kory, liści czy z kwiatów?|z kory|z liści|z kwiatów|z korzeni
+S|2|Na której rzece rozgrywany jest wyścig wioślarski między ósemkami uniwersytetów Cambridge i Oxfordu?|na Tamizie|na Cam|na Avon|na Severn
+D|3|W której części ciała człowieka jest zatoka klinowa?|w nosie|w uchu|w kolanie|w miednicy
+G|1|Lizbona to stolica którego państwa europejskiego?|Portugalii|Hiszpanii|Brazylii|Andory
+Y|2|Które słonie mają większe uszy: indyjskie czy afrykańskie?|afrykańskie|indyjskie|są takie same|zależy od wieku
+Q|3|Która polska pianistka została laureatką I nagrody w pierwszym po wojnie Międzynarodowym Konkursie Chopinowskim w 1949 roku?|Halina Czerny-Stefańska|Maria Szymanowska|Wanda Landowska|Barbara Hesse-Bukowska
+W|2|Jak nazywamy naukę zajmującą się jakościowym i ilościowym badaniem ludności, jej struktury, ruchów, rozwoju i statystyki?|demografia|socjologia|etnografia|statystyka
+J|1|Który przypadek odpowiada na pytania: „o kim? o czym?”|miejscownik|narzędnik|celownik|dopełniacz
+C|2|Z którego miasta pochodzi paprykarz?|ze Szczecina|z Gdańska|z Kołobrzegu|z Gdyni
+Q|2|Jak nazywał się lider i wokalista słynnej amerykańskiej grupy rockowej „The Doors”, zmarły przedwcześnie w 1971 roku?|Jim Morrison|Ray Manzarek|Jimi Hendrix|Robby Krieger
+K|2|Kto jest autorem powieści „Całe zdanie nieboszczyka”?|Joanna Chmielewska|Agnieszka Osiecka|Katarzyna Grochola|Małgorzata Musierowicz
+W|1|Liść klonu jest symbolem którego państwa?|Kanady|USA|Szwecji|Finlandii
+K|2|Kto napisał powieść o problematyce społecznej i wiejskiej pt. „Cham”?|Eliza Orzeszkowa|Maria Konopnicka|Władysław Reymont|Bolesław Prus
+A|2|Jaki stopień w Milicji Obywatelskiej miał Żbik, bohater komiksu?|kapitana|porucznika|majora|sierżanta
+Q|2|Której piosenkarki przebojem jest „Malowana lala”?|Karin Stanek|Helena Majdaniec|Kasia Sobczyk|Teresa Tutinas
+K|1|Z postacią którego duńskiego bajkopisarza związane jest duńskie miasto Odense?|Hansa Christiana Andersena|braci Grimm|Charlesa Perraulta|Selmy Lagerlöf
+T|3|Jak w kościołach chrześcijańskich nazywa się część budowli mieszcząca ołtarz?|prezbiterium|nawa|kruchta|krypta
+N|2|Bryły platońskie to wielościany foremne czy ostrosłupy?|wielościany foremne|ostrosłupy|stożki|graniastosłupy
+C|2|Sto gramów którego owocu ma więcej kalorii: arbuza czy winogron?|winogron|arbuza|mają tyle samo|zależy od odmiany
+B|2|Jak nazywa się pośrednik między osobami chcącymi kupić lub sprzedać papiery wartościowe na rynku wtórnym?|makler|kasjer|komornik|notariusz
+V|2|Jak inaczej nazywa się otwór w kształcie walca, w którym porusza się tłok?|cylinder|tłoczysko|korbowód|zawór
+W|3|Jaką nazwę nosił obszerny płaszcz wełniany z kapturem noszony przez Arabów?|burnus|czador|kaftan|kefija
+L|2|Płynąc Wisłą z Warszawy do Gdańska najpierw miniemy Toruń czy Grudziądz?|Toruń|Grudziądz|Płock|Bydgoszcz
+W|2|Argentyna, Boliwia, Brazylia, Chile – w którym z tych krajów hiszpański nie jest językiem urzędowym?|Brazylia|Argentyna|Boliwia|Chile
+W|3|Jaką inną nazwę nosi lasso?|arkan|bola|bat|harpun
+Y|3|Środowiskiem naturalnym ustonogów są morza, rzeki czy lasy tropikalne?|morza|rzeki|lasy tropikalne|jaskinie
+W|3|Jak do 1984 roku nazywał się kraj Burkina Faso?|Górna Wolta|Złote Wybrzeże|Dahomej|Sudan Francuski
+H|1|Jakie imię nosiła pierwsza żona Napoleona Bonaparte?|Józefina|Maria Luiza|Maria Walewska|Désirée
+T|2|Kto został przyłączony do grona apostołów po śmierci Judasza Iskarioty?|Maciej|Paweł|Barnaba|Szczepan
+I|1|Jak nazywa się urządzenie wejściowe komputera mające postać ruchomej dźwigni, używane głównie w grach komputerowych?|dżojstik|touchpad|tablet|skaner
+N|2|W którym rosyjskim mieście działa uniwersytet im. Michaiła Łomonosowa?|w Moskwie|w Petersburgu|w Kazaniu|w Nowosybirsku
+A|1|Jak nazywa się drewniana lalka, która w powieści Carlo Collodiego stała się chłopcem?|Pinokio|Dżeppetto|Knot|Ogniojad
+H|2|Michaił Gorbaczow został odznaczony Pokojową Nagrodą Nobla w 1990 r. Był wtedy Prezydentem Rosji czy ZSRR?|ZSRR|Rosji|Ukrainy|Gruzji
+L|3|W którym województwie leży Puszcza Biała?|w mazowieckim|w podlaskim|w lubelskim|w łódzkim
+H|2|W której miejscowości cesarz Henryk IV błagał papieża Grzegorza VII o zdjęcie klątwy?|w Kanossie|w Rzymie|w Wormacji|w Akwizgranie
+W|2|Przez oddzielenie części którego państwa powstał Bangladesz?|Pakistanu|Indii|Birmy|Nepalu
+R|3|Jak nazywa się uniform dla służb hotelowych, restauracyjnych, domowych?|liberia|toga|habit|frak
+G|1|Do którego państwa należy wyspa Korsyka?|do Francji|do Włoch|do Hiszpanii|do Grecji
+Y|3|W którym kolorze są ksantofile, barwniki występujące w kwiatach i roślinach?|żółte|niebieskie|fioletowe|zielone
+A|1|Kto napisał baśń pt. „Brzydkie kaczątko”?|Hans Christian Andersen|bracia Grimm|Charles Perrault|Ezop
+H|2|W którym wieku z Francji wyruszyła wyprawa do Egiptu pod wodzą Napoleona I?|w XVIII wieku|w XVII wieku|w XIX wieku|w XVI wieku
+K|3|Kto jest autorem powieści „Msza za miasto Arras”?|Andrzej Szczypiorski|Tadeusz Konwicki|Kazimierz Brandys|Jerzy Andrzejewski
+H|2|Jak nazwano noc z 29 na 30 czerwca 1934 roku, kiedy to w Niemczech miała miejsce seria morderstw politycznych?|Noc Długich Noży|Noc Kryształowa|Noc św. Bartłomieja|Krwawa Niedziela
+W|1|Maharadża jest tytułem władcy indyjskiego, chińskiego czy tureckiego?|indyjskiego|chińskiego|tureckiego|perskiego
+K|2|Jakiego pseudonimu używał Henryk Sienkiewicz?|Litwos|Bolesław Prus|Brat Albert|Kornel Ujejski
+W|2|Jaki kolor miała rewolucja na Ukrainie w 2004 r.?|pomarańczowy|różowy|aksamitny|zielony
+F|3|Jaki stopień pokrewieństwa łączy Jana Englerta z Maciejem?|są braćmi|są kuzynami|to ojciec i syn|to wuj i bratanek
+N|3|„Metoda Mościckiego” to metoda produkcji którego kwasu?|azotowego|siarkowego|solnego|fosforowego
+Z|1|Jak nazywa się okres powrotu do zdrowia po przebytej chorobie?|rekonwalescencja|rehabilitacja|kwarantanna|hospitalizacja
+Z|2|Czy remisja to okresowe ustąpienie objawów choroby, czy ich nasilenie?|ustąpienie objawów|nasilenie objawów|nawrót choroby|zakażenie
+V|3|W którym roku wynaleziono tranzystor?|1947|1927|1937|1957
+G|3|W którym państwie leży krater Ngorongoro, będący naturalnym ogrodem zoologicznym?|w Tanzanii|w Kenii|w Ugandzie|w Zambii
+S|2|Która dyscyplina sportowa jest oznaczana skrótem MTB?|kolarstwo górskie|motocross|bieg terenowy|maraton
+K|2|Jak nazywała się rodzinna wioska Jacka i Placka?|Zapiecek|Bajdocja|Pacanów|Łeba
+J|1|Jak brzmi liczba mnoga słowa „człowiek”?|ludzie|człowieki|człowiekowie|ludy
+K|2|W którym wieku żył Wiktor Hugo?|w XIX wieku|w XVIII wieku|w XX wieku|w XVII wieku
+O|2|W którym gwiazdozbiorze znajduje się Gwiazda Polarna?|Małej Niedźwiedzicy|Wielkiej Niedźwiedzicy|Oriona|Kasjopei
+L|2|W których górach szumi wodospad Siklawa?|w Tatrach|w Karkonoszach|w Bieszczadach|w Pieninach
+T|1|Co przemienił Jezus w wino w Kanie Galilejskiej?|wodę|mleko|oliwę|krew
+G|3|Jak nazywają się gęste, równoległe spękania w skałach, powstałe pod wpływem nacisków?|kliważ|uskok|fałd|szczelina
+T|2|Do którego klasztoru katolickiego należy klasztor na Monte Cassino?|do benedyktynów|do dominikanów|do franciszkanów|do jezuitów
+F|2|Któremu filmowi pierwszemu udało się zdobyć 11 Oscarów?|„Ben-Hur”|„Titanic”|„Przeminęło z wiatrem”|„Lawrence z Arabii”
+W|3|W którym roku została uchwalona przez ONZ „Deklaracja praw dziecka”?|1959|1948|1966|1989
+N|1|W którym roku osoba, która urodziła się w 2011 r., skończy 18 lat?|2029|2027|2028|2030
+L|1|Gdzie urodził się Fryderyk Chopin?|w Żelazowej Woli|w Warszawie|w Krakowie|w Dusznikach
+K|3|Kto jest autorem „Sztukmistrza z Lublina”, sztuki, którą Jan Szurmiej wystawił w Operetce Warszawskiej?|Isaac Bashevis Singer|Szolem Alejchem|Bruno Schulz|Julian Stryjkowski
