@@ -1,0 +1,119 @@
+T|2|Ile listów św. Piotra zawiera Nowy Testament?|2|1|3|4
+K|2|Ilu towarzyszy było w tytule powieści Remarque'a?|3|2|4|7
+Y|2|Co oznacza skrót LOP?|Liga Ochrony Przyrody|Lasy Ochrony Państwowej|Leśna Ochrona Puszcz|Liga Obrony Powietrznej
+T|1|Jak miał na imię pierwszy papież?|Piotr|Paweł|Jan|Linus
+Q|1|Pod jakim pseudonimem występuje gwiazda muzyki rockowej, której prawdziwe nazwisko brzmi Luiza Veronica Ciccone?|Madonna|Lady Gaga|Cher|Pink
+N|2|Jak nazywają się sole kwasu azotowego?|azotany|siarczany|węglany|fosforany
+T|3|Jakiej narodowości była św. Teresa od Dzieciątka Jezus?|francuskiej|hiszpańskiej|włoskiej|belgijskiej
+K|2|Na którym cmentarzu pochowany jest Bolesław Prus?|na Powązkach|na Rossie|na Skałce|na Cmentarzu Rakowickim
+S|3|W której dyscyplinie sportu występowali bracia Kazimierz i Józef Lipieniowie?|w zapasach|w boksie|w judo|w podnoszeniu ciężarów
+Z|2|Jaką polską nazwę nosi glaukoma, choroba oczu?|jaskra|zaćma|krótkowzroczność|jęczmień
+W|1|Grecja jest republiką czy monarchią?|republiką|monarchią|księstwem|dyktaturą
+W|3|Kto był pierwszym prezydentem Izraela?|Chaim Weizmann|Dawid Ben Gurion|Golda Meir|Menachem Begin
+T|1|Jak w buddyzmie i hinduizmie nazywa się suma dobrych uczynków człowieka decydująca o charakterze następnego wcielenia w łańcuchu reinkarnacji?|karma|nirwana|mantra|joga
+H|3|Który car zniósł poddaństwo chłopów w Rosji?|Aleksander II|Mikołaj I|Aleksander III|Piotr Wielki
+K|3|Który z polskich literatów stworzył 232 powieści?|Józef Ignacy Kraszewski|Henryk Sienkiewicz|Bolesław Prus|Józef Weyssenhoff
+L|2|Które polskie miasto stanowi ośrodek sportów zimowych, położony u podnóży Skrzycznego i Klimczoka?|Szczyrk|Wisła|Ustroń|Zakopane
+N|1|Kto jest autorem trzech praw dynamiki?|Isaac Newton|Galileusz|Albert Einstein|Johannes Kepler
+Q|3|Pod jakim nazwiskiem znana jest polska aktorka i piosenkarka, popularna gwiazda lat 30. – Maria Anna z Pietruszyńskich Tyszkiewiczowa?|Hanka Ordonówna|Mira Zimińska|Zula Pogorzelska|Lena Żelichowska
+H|1|Jak nazywał się ostatni król Polski z dynastii Jagiellonów?|Zygmunt II August|Zygmunt I Stary|Aleksander Jagiellończyk|Jan Olbracht
+L|3|W których polskich górach leży wąwóz Kraków?|w Tatrach|w Pieninach|w Beskidach|w Bieszczadach
+K|3|Kto jest autorem dzieła historycznego „Polska Piastów”?|Paweł Jasienica|Jan Długosz|Norman Davies|Stefan Kieniewicz
+H|2|W którym roku Lech Wałęsa otrzymał pokojową nagrodę Nobla?|1983|1980|1989|1990
+W|2|Jak nazywa się wywłaszczenie na rzecz państwa podstawowych środków produkcji, takich jak fabryki, banki, ziemia?|nacjonalizacja|prywatyzacja|kolektywizacja|reprywatyzacja
+H|2|Czy I wojnę światową wygrały państwa skupione w Trójprzymierzu, czy w Trójporozumieniu?|w Trójporozumieniu|w Trójprzymierzu|w Lidze Narodów|w Osi
+Q|3|Z gry na którym instrumencie znana jest Kaja Danczowska?|na skrzypcach|na fortepianie|na wiolonczeli|na harfie
+Q|2|Cień którego ptaka występuje w tytule przeboju Varius Manx?|orła|sokoła|jastrzębia|wrony
+Z|2|W 1967 r. chirurg z Kapsztadu Christiaan Barnard dokonał przełomowej operacji. Czego dotyczyła?|przeszczepu serca|przeszczepu nerki|operacji mózgu|sztucznego zapłodnienia
+S|3|Jak się nazywa fenomenalny bokser węgierski, który zdobył trzykrotnie tytuł mistrza olimpijskiego?|László Papp|Ferenc Puskás|Teófilo Stevenson|Felix Savón
+H|2|Władcą którego państwa był cesarz Dioklecjan?|Cesarstwa Rzymskiego|Bizancjum|Persji|Egiptu
+N|3|Jak nazywa się odmiana mosiądzu zawierająca do 20% cynku (reszta to miedź), o złotawej barwie, używana m.in. do wyrobu taniej biżuterii?|tombak|brąz|mosiądz morski|pakfong
+K|2|W którym języku Herodot napisał swoje „Dzieje”?|po grecku|po łacinie|po aramejsku|po persku
+L|1|W którym mieście stoi zbudowana w średniowieczu Brama Floriańska?|w Krakowie|w Warszawie|w Gdańsku|w Toruniu
+C|1|Z którego państwa pochodzi ser ementalski?|ze Szwajcarii|z Francji|z Holandii|z Austrii
+Y|3|Ile odnóży ma langusta?|10|6|8|12
+K|3|Jak nazywał się teatr Tadeusza Kantora?|Cricot 2|Teatr 8 Dnia|Teatr Laboratorium|Gardzienice
+Y|1|Który wielbłąd ma więcej garbów – dromader czy baktrian?|baktrian|dromader|mają tyle samo|żaden nie ma garbów
+F|2|Jak nazywa się polski reżyser twórca filmów „Róża”, „Drogówka” i „Dom zły”?|Wojciech Smarzowski|Władysław Pasikowski|Patryk Vega|Jan Komasa
+F|1|Kto jest reżyserem filmu amerykańskiego „Park Jurajski”?|Steven Spielberg|James Cameron|George Lucas|Ridley Scott
+H|2|Z której dynastii pochodził król Francji Ludwik XVI?|z Burbonów|z Walezjuszy|z Kapetyngów|z Orleanów
+H|1|Proszę podać datę zamachu na WTC.|11 września 2001|11 września 2000|11 listopada 2001|9 listopada 2001
+K|3|Jak nazywał się najwybitniejszy rzeźbiarz starożytności, autor m.in. posągu Ateny na Akropolu?|Fidiasz|Praksyteles|Myron|Poliklet
+H|2|Bitwa pod Salaminą była lądowa czy morska?|morska|lądowa|powietrzna|nie było takiej bitwy
+K|2|W którym mieście działa Teatr Stary im. Heleny Modrzejewskiej?|w Krakowie|w Warszawie|w Łodzi|w Poznaniu
+K|1|Jaki jest polski odpowiednik terminu „renesans”?|odrodzenie|oświecenie|odnowienie|rozkwit
+H|1|W którym roku miała miejsce rewolucja październikowa w Rosji?|1917|1905|1918|1921
+H|3|Wykute w skale Schody Gemońskie były częścią starożytnego Rzymu czy Aten?|Rzymu|Aten|Sparty|Kartaginy
+G|1|Nigeria i Niger to różne nazwy tego samego państwa w Afryce czy dwa różne państwa?|dwa różne państwa|to samo państwo|prowincje jednego państwa|dwie rzeki
+G|2|Stolicą którego państwa jest miasto Caracas?|Wenezueli|Kolumbii|Ekwadoru|Peru
+F|3|Jak zatytułowany jest pierwszy film fabularny Andrzeja Wajdy?|„Pokolenie”|„Kanał”|„Popiół i diament”|„Lotna”
+W|3|Które miasto było pierwszą siedzibą międzynarodowej organizacji policyjnej Interpol?|Wiedeń|Lyon|Paryż|Genewa
+K|2|Z którego państwa pochodzi Gabriel Garcia Marquez, laureat literackiej Nagrody Nobla, autor „Stu lat samotności”?|z Kolumbii|z Meksyku|z Argentyny|z Peru
+R|1|Przedstawiciel którego zawodu wykonuje trwałą ondulację?|fryzjer|krawiec|kosmetyczka|szewc
+R|1|Jak nazywa się strój noszony przez sędziów i adwokatów podczas rozprawy sądowej?|toga|sutanna|mundur|peleryna
+S|2|Jak nazywa się łódź o dwóch równoległych kadłubach?|katamaran|trimaran|kajak|ponton
+Y|3|Które morskie zwierzęta z typu półstrunowców żyły od kambru do karbonu?|graptolity|trylobity|amonity|belemnity
+Z|1|Brakiem której witaminy spowodowany jest szkorbut?|witaminy C|witaminy D|witaminy A|witaminy B12
+G|1|Jak nazywa się jezioro w Szkocji, w którym rzekomo żyje potwór?|Loch Ness|Loch Lomond|Loch Tay|Loch Awe
+Q|2|Jaką nazwę nosi Państwowy Zespół Pieśni i Tańca założony w 1948 roku przez Tadeusza Sygietyńskiego?|„Mazowsze”|„Śląsk”|„Kurpie”|„Krakowiacy”
+Y|2|Vespa to marka włoskich skuterów i włoska nazwa którego owada?|osy|pszczoły|muchy|szerszenia
+N|2|Ile metrów kwadratowych zawiera kilometr kwadratowy?|1 000 000|1000|10 000|100 000
+R|2|Jaki stopień oficerski jest wyższy od kapitana, ale niższy od podpułkownika?|major|porucznik|pułkownik|generał
+J|1|Co oznacza angielskie powiedzenie „pure nonsense”?|czysty nonsens|czysta prawda|czysty żart|czysta głupota
+G|2|Stolicą którego państwa jest Chartum?|Sudanu|Egiptu|Etiopii|Somalii
+G|2|Na której wyspie leży Dominikana?|na Haiti|na Kubie|na Jamajce|na Portoryko
+H|2|Gdzie znajduje się grób księcia Józefa Poniatowskiego?|na Wawelu|na Powązkach|na Skałce|w Kościele Mariackim
+F|2|Na którym kontynencie rozgrywa się akcja „Czasu Apokalipsy” Coppoli?|w Azji|w Afryce|w Ameryce Południowej|w Europie
+N|1|Ile współrzędnych trzeba podać, żeby określić położenie punktu na płaszczyźnie?|2|1|3|4
+O|1|W którym stanie znajduje się Cape Canaveral, główny poligon kosmiczny USA?|na Florydzie|w Teksasie|w Kalifornii|w Nevadzie
+H|3|Gdzie Dariusz Wielki z dynastii Achmenidów założył swoją stolicę?|w Persepolis|w Babilonie|w Ninive|w Sardes
+Y|3|Jak nazywa się struś południowoamerykański?|nandu|emu|kazuar|kiwi
+E|2|Jak nazywa się w szachach poświęcenie piona lub figury dla zajęcia lepszej pozycji?|gambit|roszada|pat|fianchetto
+G|2|Która roślina jest symbolem Szkocji?|oset|koniczyna|róża|tulipan
+J|3|Jak po łacinie nazywa się okres między datą ogłoszenia aktu prawnego a datą jego wejścia w życie?|vacatio legis|lex retro non agit|dura lex|pacta sunt servanda
+K|2|Jak zatytułowana jest komedia Moliera, której głównego bohatera imię brzmiało Harpagon?|„Skąpiec”|„Świętoszek”|„Mizantrop”|„Chory z urojenia”
+K|2|W którym wieku urodził się Witold Gombrowicz?|w XX wieku|w XIX wieku|w XVIII wieku|w XXI wieku
+N|2|Jak nazywa się nauka zajmująca się badaniami kultur różnych ludów?|etnografia|etymologia|ekologia|archeologia
+H|3|W którym roku polski rząd na uchodźstwie został przeniesiony z Francji do Wielkiej Brytanii?|1940|1939|1941|1943
+T|2|Który zakon kryje się pod skrótem SJ?|jezuici|salezjanie|dominikanie|franciszkanie
+Q|1|Która symfonia Beethovena kończy się „Odą do radości”?|IX|V|VI|III
+J|1|Z czym według przysłowia porywamy się na słońce?|z motyką|z łopatą|z wiadrem|z drabiną
+K|3|W której dziedzinie przyznawana jest nagroda Pritzkera?|architektury|literatury|muzyki|fotografii
+M|2|Jak nazywał się rzymski odpowiedni boga sztuki lekarskiej, czczonego przez Greków pod imieniem Asklepiosa?|Eskulap|Apollo|Merkury|Jowisz
+F|2|Do czyjej niewoli dostają się żołnierze angielscy w filmie „Most na rzece Kwai”?|do japońskiej|do niemieckiej|do włoskiej|do chińskiej
+H|3|W którym miesiącu 1825 r. wybuchło w Rosji zbrojne powstanie dekabrystów?|w grudniu|w październiku|w styczniu|w sierpniu
+W|2|Stolicą którego państwa jest Abu Zabi?|Zjednoczonych Emiratów Arabskich|Kataru|Omanu|Bahrajnu
+T|3|Jaką nazwę nosił główny kierunek średniowiecznej filozofii chrześcijańskiej charakteryzujący się dążeniem do rozumowego udowodnienia słuszności dogmatów religijnych?|scholastyka|patrystyka|mistyka|humanizm
+W|2|Co znajduje się w godle Izraela?|menora|gwiazda Dawida|lew Judy|tablice Mojżesza
+G|2|Jak nazywamy głazy przyniesione przez lądolody?|głazy narzutowe|głazy wulkaniczne|głazy rzeczne|menhiry
+J|2|Co oznacza w dosłownym tłumaczeniu włoskie określenie salto mortale?|skok śmierci|skok na główkę|lot w powietrzu|skok szczęścia
+Y|1|Jak z angielskiego nazywa się gęsta miejska mgła zawierająca cząstki dymu i spalin?|smog|smok|zadymka|opar
+N|2|Jak nazywamy wykres funkcji tangens?|tangensoida|sinusoida|parabola|hiperbola
+Q|3|Jak się nazywają religijne pieśni Murzynów amerykańskich, stanowiące jedno ze źródeł bluesa, które wykonywane początkowo jedynie podczas nabożeństw kościelnych, zanim usamodzielniły się w latach 30. XX wieku?|negro spirituals|ragtime|jazz|gospel funk
+H|2|Jak nazywał się sojusz polityczno-wojskowy Niemiec, Austro-Węgier i Włoch z 1882 roku, który rozpadł się po 1915 roku po przystąpieniu Włoch do Ententy?|Trójprzymierze|Trójporozumienie|Entente|Święte Przymierze
+H|2|Jakiej narodowości był Ernesto Guevara?|argentyńskiej|kubańskiej|meksykańskiej|boliwijskiej
+H|2|Jak potocznie, od nazwiska polityka, nazywano zasiłek dla bezrobotnych?|kuroniówka|becikowe|zapomoga|trzynastka
+R|3|Jak nazywa się nauka o środkach i sposobach wykrywania przestępstw?|kryminalistyka|kryminologia|penologia|wiktymologia
+R|3|Jak nazywa się cienki pomarszczony papier dekoracyjny, rodzaj bibuły?|krepina|bibułka|pergamin|kalka
+K|2|Kto pod dyktando Cześnika stara się napisać list do Wacława w „Zemście”?|Dyndalski|Papkin|Śmigalski|Perełka
+K|2|W którym wieku żyła francuska pisarka George Sand?|w XIX wieku|w XVIII wieku|w XX wieku|w XVII wieku
+Z|2|Co oznacza łacińskie „primum non nocere”?|po pierwsze nie szkodzić|najpierw myśl|lekarz jest pierwszy|zdrowie ponad wszystko
+R|2|Prawo jazdy kategorii Am uprawnia do kierowania motorowerem, tramwajem czy trolejbusem?|motorowerem|tramwajem|trolejbusem|ciągnikiem
+N|3|Któremu procesowi należy poddać ropę naftową, aby otrzymać z niej użyteczne produkty?|rektyfikacji|fermentacji|elektrolizie|krystalizacji
+Q|3|Kto śpiewał piosenkę „Diana” w 1957 roku?|Paul Anka|Elvis Presley|Neil Sedaka|Pat Boone
+I|2|Jak nazywa się urządzenie kreślące za pomocą pisaka, alternatywa dla drukarki komputerowej?|ploter|skaner|projektor|kserokopiarka
+N|3|Siarczkiem którego metalu jest galena?|ołowiu|cynku|żelaza|miedzi
+K|2|Z którego dramatu Gabrieli Zapolskiej pochodzi cytat: „Ja takich pieniędzy dla siebie nie biorę, podatki nimi płacę”?|„Moralność pani Dulskiej”|„Żabusia”|„Ich czworo”|„Śmierć Felicjana Dulskiego”
+K|3|Intarsja to sztuka polegająca na wykładaniu na powierzchniach drewnianych wzoru z którego materiału?|z drewna|z kamienia|ze szkła|z metalu
+K|3|Jak nazywamy odtwórcę głównej roli w dramacie greckim?|protagonista|antagonista|koryfeusz|deuteragonista
+Q|2|Jaki taniec, wprowadzony do operetki przez Jakuba Offenbacha, wzbudził zachwyt wśród mężczyzn, ale i powszechne zgorszenie?|kankan|walc|polka|mazurek
+P|2|Ilu zawodników bierze udział w trzecim etapie teleturnieju „Jeden z dziesięciu”?|3|2|4|5
+S|1|Z ilu 20 minutowych części składa się mecz hokeja na lodzie?|z trzech|z dwóch|z czterech|z pięciu
+J|1|Ile jest kucharek tam, gdzie nie ma co jeść?|sześć|dwie|trzy|siedem
+G|2|Jak nazywa się najdłuższy masyw górski na świecie?|Andy|Himalaje|Góry Skaliste|Ural
+Z|2|Jak nazywa się dziedziczna choroba polegająca na zaburzeniu krzepnięcia krwi?|hemofilia|anemia|białaczka|hemochromatoza
+W|2|Gdzie znajduje się siedziba Międzynarodowego Trybunału Sprawiedliwości?|w Hadze|w Genewie|w Nowym Jorku|w Strasburgu
+D|2|Jak nazywa się pigment występujący w skórze, tęczówce, włosach?|melanina|keratyna|hemoglobina|karoten
+W|1|Jakiego koloru jest liść klonu na kanadyjskiej fladze?|czerwonego|białego|zielonego|złotego
+M|1|Czym żywił się Minotaur, zamknięty w labiryncie?|ludźmi|owocami|zbożem|rybami
+L|3|Jak nazywa się mauzoleum, w którym spoczywają najwybitniejsi przedstawiciele sztuki, kultury i nauki przy Kościele św. Piotra w Krakowie?|Panteon Narodowy|Krypta Zasłużonych|Krypta Wieszczów|Skałka

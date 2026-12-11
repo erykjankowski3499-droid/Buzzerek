@@ -1,0 +1,118 @@
+Z|1|Nazwa której organizacji międzynarodowej ma skrót WHO?|Światowej Organizacji Zdrowia|Światowej Organizacji Handlu|Światowej Organizacji Pracy|Światowej Federacji Lekarzy
+R|1|Jak nazywa się dokument stwierdzający dokonanie ubezpieczenia?|polisa|faktura|akt notarialny|weksel
+N|3|Kto wprowadził pojęcie kwantów energii?|Max Planck|Albert Einstein|Niels Bohr|Erwin Schrödinger
+S|2|Jak w tenisie i siatkówce nazywa się dotknięcie siatki przez piłkę podczas serwowania?|net|let|out|as
+K|3|Na ulicy którego miasta umiera główny bohater powieści Borysa Pasternaka „Doktor Żywago”?|Moskwy|Petersburga|Kijowa|Odessy
+R|1|Jak brzmi nazwa Banku Centralnego w Polsce?|Narodowy Bank Polski|Bank Polski|PKO Bank Polski|Bank Gospodarstwa Krajowego
+T|2|Jak nazywa się duchowny pełniący obowiązki duszpasterskie w wojsku, więzieniu, szpitalu?|kapelan|wikariusz|proboszcz|kanonik
+G|2|Grenlandia jest autonomiczną częścią którego państwa?|Danii|Norwegii|Kanady|Islandii
+J|1|Jakim zdrobniałym imieniem męskim określa się poduszkę w sypialni?|jasiek|kubuś|franek|stasiek
+G|2|Do której rzeki wpada Nysa Łużycka?|do Odry|do Łaby|do Bałtyku|do Warty
+G|2|W którym państwie leży miasto Pampeluna?|w Hiszpanii|we Włoszech|w Portugalii|we Francji
+S|1|Z jakiego miasta pochodzi Adam Małysz?|z Wisły|z Zakopanego|ze Szczyrku|z Ustronia
+Q|2|Jak nazywał się amerykański trębacz i wokalista jazzowy, żyjący w latach 1901–71?|Louis Armstrong|Miles Davis|Dizzy Gillespie|Duke Ellington
+N|2|Które fale mogą rozchodzić się w próżni: dźwiękowe czy radiowe?|radiowe|dźwiękowe|obie|żadne
+Z|1|Jak nazywa się dokument wystawiony przez lekarza, stanowiący zlecenie wydania lub sporządzenia leku przez aptekę?|recepta|skierowanie|zwolnienie|karta pacjenta
+Q|2|Jak nazywał się największy przebój zespołu The Animals, będący przejmującą wersją dawnej amerykańskiej pieśni ludowej?|The House of the Rising Sun|We Gotta Get Out of This Place|Don't Let Me Be Misunderstood|Sweet Home Chicago
+T|2|Która święta była matką Jana Chrzciciela?|św. Elżbieta|św. Anna|św. Maria|św. Marta
+S|2|Z którego państwa pochodzi Maria Szarapowa?|z Rosji|z Ukrainy|z Białorusi|z Serbii
+H|2|W jaki sposób umarł Sokrates?|wypił cykutę|został ścięty|zginął w bitwie|zmarł ze starości
+P|3|Jak nazywa się dziennikarz, publicysta, założyciel i redaktor „Życia i Nowoczesności”, prezes SDP?|Stefan Bratkowski|Jerzy Urban|Daniel Passent|Ryszard Kapuściński
+W|3|W którym państwie Urho Kekkonen sprawował funkcję premiera, a następnie prezydenta?|w Finlandii|w Szwecji|w Norwegii|w Estonii
+R|2|Jak nazywa się następca żaglowca „Dar Pomorza”?|Dar Młodzieży|Fryderyk Chopin|Zawisza Czarny|Pogoria
+H|2|Jaki kryptonim nosił projekt stworzenia przez USA bomby atomowej w czasie II wojny światowej?|Manhattan|Overlord|Trinity|Barbarossa
+N|1|Ile litrów ma jeden decymetr sześcienny?|1|10|100|1000
+Z|1|Jak nazywa się placówka do opieki nad nieuleczalnie chorymi?|hospicjum|sanatorium|prewentorium|ambulatorium
+W|1|Które miasto jest siedzibą szwedzkiego dworu królewskiego?|Sztokholm|Göteborg|Uppsala|Malmö
+O|3|W którym miesiącu Ziemia, krążąc po orbicie, znajduje się najbliżej Słońca?|w styczniu|w lipcu|w marcu|we wrześniu
+S|1|W którym roku reprezentacja Polski w piłce nożnej zdobyła 3 miejsce na mistrzostwach świata w Hiszpanii pod kierownictwem Antoniego Piechniczka?|1982|1974|1978|1986
+C|2|Tortilla w postaci grubego omletu z ziemniakami to specjał którego państwa?|Hiszpanii|Włoch|Portugalii|Grecji
+G|2|Który ocean jest trzeci pod względem wielkości?|Indyjski|Atlantycki|Spokojny|Arktyczny
+N|2|Na jaki kolor zabarwia się lakmus w roztworze kwaśnym?|na czerwony|na niebieski|na zielony|na żółty
+J|3|Z którego języka pochodzi jednostka powierzchni „morga”?|z niemieckiego|z łaciny|z węgierskiego|z czeskiego
+F|2|Kto zagrał rolę Mateusza Birkuta w „Człowieku z marmuru” i „Człowieku z żelaza”?|Jerzy Radziwiłowicz|Daniel Olbrychski|Jerzy Stuhr|Janusz Gajos
+Q|1|Na jakim instrumencie grał Louis Armstrong?|na trąbce|na saksofonie|na puzonie|na klarnecie
+S|3|Z kim reprezentacja polski rozgrywała mecz finałowy w piłce nożnej na olimpiadzie w Monachium?|z Węgrami|z NRD|z ZSRR|z Brazylią
+K|2|Jakim zwierzęciem był Behemot z powieści Mistrz i Małgorzata?|kotem|psem|krukiem|wilkiem
+N|3|Ile stopni wynosi temperatura wrzenia wody w skali Fahrenheita?|212|100|180|273
+H|2|Jak nazywa się podróżnik, który jako pierwszy dotarł drogą morską z Europy do Indii?|Vasco da Gama|Krzysztof Kolumb|Ferdynand Magellan|Bartolomeu Dias
+T|1|W którą szczególną noc raz w roku zakwita paproć?|w noc świętojańską|w Wigilię|w noc sylwestrową|w Wielką Noc
+T|2|Który papież w XX wieku władał Kościołem tylko 33 dni?|Jan Paweł I|Jan XXIII|Pius XII|Paweł VI
+J|1|Jak nazywamy zbiór zasad używania znaków przestankowych?|interpunkcja|ortografia|fonetyka|składnia
+H|1|Które państwo szczyciło się flotą wojenną zwaną Wielką Armadą?|Hiszpania|Anglia|Portugalia|Holandia
+Y|3|Czubatka to polska rasa kur czy kaczek?|kur|kaczek|gęsi|indyków
+Z|1|Który dział medycyny zajmuje się chorobami dziecięcymi?|pediatria|geriatria|ortopedia|neonatologia
+P|2|Jak nazywał się program naukowy prowadzony przez Andrzeja Kurka i Zdzisława Kamińskiego?|„Sonda”|„Spotkania z balladą”|„Pegaz”|„Zwierzyniec”
+S|2|Kto grał z gospodarzami w meczu finałowym w mistrzostwach świata w piłce nożnej w Argentynie w 1978 roku?|Holandia|Brazylia|Niemcy|Włochy
+H|1|Jak nazywały się rzymskie wodociągi?|akwedukty|termy|cysterny|kanały
+R|2|Jak nazywa się forma zabezpieczenia spłaty długu na nieruchomości?|hipoteka|weksel|poręczenie|leasing
+R|3|Jak nazywamy wymianę starej waluty na nową?|denominacja|dewaluacja|inflacja|nominacja
+N|3|Tryt jest promieniotwórczym izotopem którego pierwiastka?|wodoru|helu|węgla|tlenu
+N|3|Który kierunek filozoficzny zakłada, że prawdziwe poznanie rzeczywistości opiera się na doświadczeniu?|empiryzm|racjonalizm|idealizm|sceptycyzm
+Q|2|Enrico Caruso był słynnym basem czy tenorem?|tenorem|basem|barytonem|kontratenorem
+N|3|Jak nazywa się geologiczna jednostka czasu w dziejach Ziemi, która jest częścią okresu i dzieli się na wieki?|epoka|era|eon|piętro
+K|3|Kto jest autorem tragedii pt. „Siedmiu przeciw Tebom”?|Ajschylos|Sofokles|Eurypides|Seneka
+G|2|Na którym kontynencie leży Nizina La Platy?|w Ameryce Południowej|w Afryce|w Azji|w Ameryce Północnej
+Q|3|Z okazji jakiego wydarzenia Józef Verdi skomponował operę „Aida”?|otwarcia Kanału Sueskiego|koronacji Napoleona III|zjednoczenia Włoch|ślubu Franciszka Józefa
+K|2|Jak nazywa się pracownia rzeźbiarza, malarza?|atelier|galeria|warsztat stolarski|kantor
+Q|3|Jak nazywano osobę pompującą powietrze do organowych miechów?|kalikant|organista|kantor|zakrystian
+S|3|W której konkurencji wielokrotnym rekordzistą był Waldemar Baszanowski?|w podnoszeniu ciężarów|w rzucie młotem|w zapasach|w pchnięciu kulą
+K|2|W której dziedzinie polscy nobliści dostali najwięcej nagród?|w literaturze|w fizyce|w chemii|w medycynie
+J|1|Które zwierzę gapi się na malowane wrota?|cielę|koza|owca|kura
+N|1|Jak odczytać rzymską liczbę zapisaną jako CCC?|300|30|3000|200
+W|2|Kogo Latynosi pogardliwie nazywają gringo?|cudzoziemców|tubylców|księży|policjantów
+Q|2|Na jakim instrumencie grała prześliczna instrumentalistka w piosence Skaldów?|na wiolonczeli|na skrzypcach|na harfie|na flecie
+F|2|Kto jest reżyserem filmu „Siedmiu samurajów”?|Akira Kurosawa|Yasujirō Ozu|Takeshi Kitano|Kenji Mizoguchi
+H|2|Przewodniczącym której partii był do momentu objęcia urzędu prezydenta Aleksander Kwaśniewski?|SdRP|SLD|PSL|PZPR
+H|3|W którym wieku powstał kodeks Justyniana?|w VI wieku|w IV wieku|w V wieku|w VIII wieku
+J|1|Która z części mowy – przymiotnik, partykuła, czy przysłówek – odmienia się przez przypadki?|przymiotnik|partykuła|przysłówek|spójnik
+K|2|W którym opowiadaniu Josepha Conrada występują Kurtz i Marlow?|w „Jądrze ciemności”|w „Lordzie Jimie”|w „Smudze cienia”|w „Tajfunie”
+W|2|Która ze stolic Europy Zachodniej jest siedzibą Organizacji Narodów Zjednoczonych ds. Oświaty, Nauki i Kultury, czyli UNESCO?|Paryż|Genewa|Wiedeń|Bruksela
+K|1|W którym mieście rozgrywa się akcja „Ziemi obiecanej”?|w Łodzi|w Warszawie|w Katowicach|w Poznaniu
+P|3|Jak brzmi imię i nazwisko wieloletniego prezentera pogody w telewizji, popularnie nazywanego „Wicherkiem”?|Czesław Nowicki|Tomasz Zubilewicz|Jarosław Kret|Bogumiła Wander
+S|2|Jak nazywa się reprezentant Polski, który zdobył złoty medal olimpijski w żeglarstwie w klasie Finn?|Mateusz Kusznierewicz|Przemysław Miarczyński|Zofia Klepacka|Agnieszka Skrzypulec
+H|2|Odznaczenie wojskowe Krzyż Walecznych zostało ustanowione w Polsce przed czy po II wojnie światowej?|przed II wojną światową|po II wojnie światowej|w czasie II wojny światowej|po 1989 roku
+Q|2|Grą na którym instrumencie zdobyła sławę Wanda Wiłkomirska?|na skrzypcach|na fortepianie|na harfie|na wiolonczeli
+N|3|Jak brzmi nazwisko braci żyjących na przełomie XVIII i XIX wieku, z których Jan był matematykiem, a Jędrzej chemikiem?|Śniadeccy|Kossakowie|Załuscy|Czartoryscy
+H|2|Z flotą którego kraju Polacy walczyli w bitwie pod Oliwą?|ze szwedzką|z duńską|z rosyjską|z angielską
+J|2|Płacić jak za zboże to płacić za mało czy za dużo?|za dużo|za mało|w sam raz|w naturze
+N|1|Jeśli poruszamy się 10 km/h, to w ile minut pokonamy 15 km?|90|60|120|150
+Z|2|Który starożytny lekarz żył wcześniej: Galen czy Hipokrates?|Hipokrates|Galen|żyli w tym samym czasie|żaden z nich nie był lekarzem
+S|1|W którym państwie odbyły się Zimowe Igrzyska Olimpijskie w 2018 r.?|w Korei Południowej|w Japonii|w Chinach|w Rosji
+Y|1|Jak nazywamy szereg grup organizmów ustawionych w takiej kolejności, że każda poprzedzająca jest podstawą pożywienia dla następnej?|łańcuch pokarmowy|piramida ekologiczna|biocenoza|ekosystem
+P|2|Jak nazywał się kolega żaby Moniki, bohater popularnego w latach 90. programu „Ciuchcia”?|Kulfon|Pyzol|Kubuś|Smok Wawelski
+G|1|W którym państwie leży miasto Salzburg?|w Austrii|w Niemczech|w Szwajcarii|na Węgrzech
+Q|2|Co się może zdarzyć według słów przeboju Anity Lipnickiej?|wszystko|nic|cud|miłość
+H|2|Między Rzymem a Kartaginą doszło do trzech wojen zwanych punickimi. Która z nich zakończyła się zwycięstwem Kartaginy?|żadna|pierwsza|druga|trzecia
+W|1|Błękitne hełmy to popularna nazwa sił pokojowych UE, NATO czy ONZ?|ONZ|NATO|UE|OBWE
+K|3|Imię którego reżysera, a zarazem wieloletniego dyrektora nosi Teatr Powszechny w Warszawie?|Zygmunta Hübnera|Kazimierza Dejmka|Adama Hanuszkiewicza|Erwina Axera
+N|2|Jaka jest częstotliwość sieci zasilającej prądu przemiennego w Polsce?|50 Hz|60 Hz|100 Hz|230 Hz
+Y|1|Żądło osy mieści się w przedniej czy tylnej części jej ciała?|w tylnej|w przedniej|w środkowej|w głowie
+F|1|Jaki stopień służbowy miał Sławomir Borewicz, bohater „07 zgłoś się”?|porucznika|kapitana|sierżanta|majora
+J|1|Przychylny stosunek do którego kraju ma germanofil?|do Niemiec|do Francji|do Rosji|do Włoch
+T|1|Jak inaczej nazywamy dziesięcioro przykazań, będących podstawą moralności żydowskiej i chrześcijańskiej, według Biblii objawionych Mojżeszowi na górze Synaj?|dekalog|tora|psalm|kanon
+R|1|Jak nazywa się czynność agrotechniczna, polegająca na umieszczeniu nasion na określonej głębokości, w górnej warstwie gleby, w możliwie równomiernych odstępach i przykryciu ich ziemią?|siew|orka|bronowanie|żniwa
+N|2|Mydło działa lepiej w wodzie twardej czy w miękkiej?|w miękkiej|w twardej|w morskiej|działa tak samo
+H|2|Z kim, pod wodzą księcia Józefa Poniatowskiego, walczyło wojsko polskie w bitwie pod Raszynem?|z Austriakami|z Prusakami|z Rosjanami|ze Szwedami
+H|2|Na którym kontynencie miała znajdować się kraina Eldorado?|w Ameryce Południowej|w Afryce|w Azji|w Australii
+T|3|Z którego państwa przybył do Polski Zakon Ojców Paulinów?|z Węgier|z Czech|z Włoch|z Francji
+H|2|W którym roku odbyła się konferencja w Jałcie?|1945|1943|1944|1946
+T|2|Kto, według Ewangelii św. Jana, powiedział o Chrystusie: „Oto człowiek”?|Piłat|Herod|Kajfasz|Judasz
+R|2|Jak nazywa się wymiana jednego towaru na drugi bez posługiwania się pieniądzem?|barter|aukcja|leasing|kredyt
+L|3|Nad którą rzeką leży Tomaszów Mazowiecki?|nad Pilicą|nad Wartą|nad Bzurą|nad Wisłą
+H|2|Które państwo jako pierwsze uchwaliło konstytucję?|Stany Zjednoczone|Polska|Francja|Wielka Brytania
+H|3|Miarą czego w dawnej Polsce była włóka?|powierzchni|długości|wagi|objętości
+N|2|Który pierwiastek ma symbol chemiczny Ra?|rad|rubid|radon|ren
+N|1|Jak nazywa się element bierny obwodu elektrycznego, którego główną właściwością fizyczną jest opór elektryczny?|opornik|kondensator|cewka|tranzystor
+H|2|Jakiego koloru była czapka frygijska?|czerwonego|niebieskiego|białego|zielonego
+N|2|Ile kwintali ma tona?|10|100|1000|50
+K|2|„Bachantki” Eurypidesa to tragedia, komedia czy misterium?|tragedia|komedia|misterium|satyra
+M|1|Jak miał na imię heros, którego matką była Alkmena?|Herakles|Perseusz|Tezeusz|Jazon
+Q|1|Tenor to głos męski czy żeński?|męski|żeński|dziecięcy|każdy
+G|1|Nad którym morzem leży Tel Awiw?|nad Morzem Śródziemnym|nad Morzem Czerwonym|nad Morzem Martwym|nad Zatoką Perską
+N|3|Jak nazywamy określanie wieku materiałów przy wykorzystaniu praw rozpadu promieniotwórczego, np. metodą izotopów węgla 12C i 14C?|datowanie izotopowe|dendrochronologia|stratygrafia|spektroskopia
+H|2|W bitwie pod Kircholmem w 1605 r. armia szwedzka została pokonana przez armię polską dowodzoną przez kogo?|Jana Karola Chodkiewicza|Stanisława Żółkiewskiego|Stefana Czarnieckiego|Jana Zamoyskiego
+S|2|Ile medali na igrzyskach w Atenach zdobyła Otylia Jędrzejczak?|3|1|2|4
+P|1|Który teleturniej prowadzi od 1994 r. Karol Strasburger?|„Familiadę”|„Koło fortuny”|„Milionerów”|„Jeden z dziesięciu”
+H|2|Jak się nazywało produkcyjne gospodarstwo rolne w ZSRR, gospodarujące na ziemi państwowej, oddanej w bezpłatne użytkowanie spółdzielni rolniczej?|kołchoz|sowchoz|PGR|artel
+T|2|W której religii najważniejszymi świętami są Święto Zakończenia Postu i Święto Ofiar?|w islamie|w judaizmie|w hinduizmie|w buddyzmie
