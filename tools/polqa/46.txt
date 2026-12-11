@@ -1,0 +1,119 @@
+L|3|Jak nazywał się pierwszy dowódca Dywizjonu 303?|Zdzisław Krasnodębski|Witold Urbanowicz|Jan Zumbach|Stanisław Skalski
+L|2|Dukla leży przy granicy z którym państwem?|ze Słowacją|z Ukrainą|z Czechami|z Węgrami
+M|2|Rusałki, piękne i demoniczne istoty, pochodzą z mitologii:|słowiańskiej|greckiej|rzymskiej|nordyckiej
+Q|2|Z którego państwa pochodzi jazzowy wokalista Tony Bennett?|z USA|z Kanady|z Włoch|z Wielkiej Brytanii
+S|2|Z którego państwa pochodzi skoczek narciarski Simon Ammann?|ze Szwajcarii|z Austrii|z Niemiec|z Norwegii
+L|1|Które z tych miast jest stolicą województwa?|Zielona Góra|Siedlce|Kędzierzyn-Koźle|Legnica
+A|3|Jakie warzywo znajduje się w herbie książęcego kucharza Bartłomieja Bartoliniego w serialu „Porwanie Baltazara Gąbki”?|zielona pietruszka|marchewka|rzodkiewka|kapusta
+F|1|Jakiego koloru jest skóra Shreka, tytułowej postaci serii filmów animowanych?|zielonego|niebieskiego|żółtego|szarego
+O|1|Jak nazywa się trzecia, licząc od Słońca, planeta Układu Słonecznego?|Ziemia|Mars|Wenus|Merkury
+G|3|Prąd Kalifornijski jest:|zimny|ciepły|gorący|słodkowodny
+W|1|Z ilu kolorów składa się flaga Holandii?|3|2|4|5
+K|3|Ile władców Polski przedstawia „Poczet królów i książąt polskich” Jana Matejki?|44|32|50|60
+T|2|Ile lat miał kardynał Karol Wojtyła, gdy konklawe obrało go papieżem?|58|48|52|64
+N|2|Ile razy sekunda kątowa jest mniejsza od 1 stopnia?|3600|60|360|100
+K|2|Julian Sorel to główny bohater której powieści Stendhala?|„Czerwone i czarne”|„Pustelnia parmeńska”|„Ojciec Goriot”|„Germinal”
+M|2|Co było napisane na jabłku, o które spierały się Hera, Afrodyta i Atena?|„Dla najpiękniejszej”|„Dla najmądrzejszej”|„Dla bogini”|„Od Zeusa”
+K|2|Jak brzmi tytuł powieści poetyckiej Adama Mickiewicza o bohaterskiej księżnej Nowogródka?|„Grażyna”|„Konrad Wallenrod”|„Żywila”|„Pani Twardowska”
+F|2|Który z tych filmów nie jest oparty na prozie Lema?|„Kontakt”|„Solaris”|„Test pilota Pirxa”|„Przekładaniec”
+A|1|Kłapouchy oraz Królik to bohaterowie której powieści Milne'a?|„Kubuś Puchatek”|„Alicja w Krainie Czarów”|„Piotruś Pan”|„O czym szumią wierzby”
+K|2|Bohaterem której tragedii Szekspira jest król Dunkan?|„Makbet”|„Hamlet”|„Król Lear”|„Ryszard III”
+K|3|„Nie wszystko złoto, co się świeci z góry, ani ten śmiały, co się zwierzchnie sroży” – tak zaczyna się utwór polskiego oświecenia. Który?|„Monachomachia”|„Antymonachomachia”|„Myszeida”|„Pan Podstoli”
+Q|2|Jak nazywał się lokal, w którym „był szeroko niklowany bar” w piosence Czesława Niemena?|„Pod Papugami”|„Pod Baranami”|„Pod Arkadami”|„Pod Gwiazdami”
+F|2|Jak brzmi tytuł filmu Agnieszki Holland na podstawie powieści Olgi Tokarczuk „Prowadź swój pług przez kości umarłych”?|„Pokot”|„Obywatel”|„Rewers”|„W ciemności”
+F|2|Który film wyreżyserował Woody Allen?|„Purpurowa róża z Kairu”|„Czarna róża z Harlemu”|„Biała róża z Paryża”|„Złota róża z Wenecji”
+K|3|Z którego utworu Konstantego Ildefonsa Gałczyńskiego pochodzą słowa „Chcieliście Polski, no to ją macie”?|„Skumbrie w tomacie”|„Zaczarowana dorożka”|„Kronika olsztyńska”|„Bal u Salomona”
+K|1|Nel Rawlison to bohaterka której powieści Henryka Sienkiewicza?|„W pustyni i w puszczy”|„Krzyżacy”|„Potop”|„Quo vadis”
+K|3|Rodzeństwo Viola i Sebastian to bohaterowie której sztuki Szekspira?|„Wieczór Trzech Króli”|„Sen nocy letniej”|„Burza”|„Jak wam się podoba”
+K|3|Jaki tytuł nosiło pierwsze polskie czasopismo literackie wydawane w Warszawie w latach 1770–77?|„Zabawy Przyjemne i Pożyteczne”|„Monitor”|„Kurier Warszawski”|„Gazeta Warszawska”
+K|3|Jak brzmi tytuł sztuki Gabrieli Zapolskiej, która jest zdrobnieniem nazwy zwierzęcia?|„Żabusia”|„Kotek”|„Ptaszek”|„Rybka”
+N|2|Ile mil morskich na godzinę to 10 węzłów?|10|1|5|18,5
+R|3|Ile dni urlopu ma pracownik na pełnym etacie z ponad 10-letnim stażem?|26|20|24|30
+T|1|Jak długo padał deszcz podczas potopu?|40 dni i nocy|7 dni i nocy|12 dni i nocy|100 dni i nocy
+R|1|Jaka jest dopuszczalna prędkość samochodu osobowego na obszarze zabudowanym w dzień?|50 km/h|40 km/h|60 km/h|70 km/h
+S|3|Z jakiej odległości strzela się w biathlonie?|50 m|25 m|100 m|150 m
+N|1|Jeśli w trójkącie prostokątnym jeden z kątów ma 30 stopni, to ile stopni ma drugi kąt ostry?|60 stopni|30 stopni|45 stopni|90 stopni
+M|1|Jak nazywa się postać z „Iliady”, której imieniem zostało nazwane ścięgno w ciele człowieka?|Achilles|Hektor|Odyseusz|Ajaks
+K|1|Kto jest autorem „Sonetów krymskich” i „Sonetów odeskich”?|Adam Mickiewicz|Juliusz Słowacki|Zygmunt Krasiński|Cyprian Norwid
+L|1|Który wieszcz ma pomnik na krakowskim rynku?|Adam Mickiewicz|Juliusz Słowacki|Jan Kochanowski|Zygmunt Krasiński
+W|1|Stolicą którego państwa jest Kabul?|Afganistanu|Pakistanu|Iranu|Tadżykistanu
+L|2|Jaką nazwę nosił pierwotnie Uniwersytet Jagielloński?|Akademia Krakowska|Akademia Zamojska|Kolegium Nobilium|Szkoła Rycerska
+H|3|Jak nazywa się sznur naramienny noszony przez oficerów przy galowym mundurze?|akselbant|epolet|bandolet|temblak
+N|2|Kto jest autorem słów: „To natura wyprodukowała penicylinę, ja ją tylko odkryłem”?|Aleksander Fleming|Ludwik Pasteur|Robert Koch|Paul Ehrlich
+K|1|Kto jest autorem „Ślubów panieńskich”, wystawionych po raz pierwszy w 1833 r.?|Aleksander Fredro|Adam Mickiewicz|Juliusz Słowacki|Gabriela Zapolska
+K|3|Kto napisał sztukę „Ubu Król”?|Alfred Jarry|Eugène Ionesco|Samuel Beckett|Jean Genet
+K|2|„Ostatnia walka Dakotów” to powieść:|Alfreda i Krystyny Szklarskich|Karola Maya|Jamesa F. Coopera|Arkadego Fiedlera
+G|1|Które góry w Europie (bez Kaukazu) są najwyższe?|Alpy|Pireneje|Karpaty|Apeniny
+M|1|Jak nazywał się w mitologii greckiej pokarm bogów zapewniający im nieśmiertelność?|ambrozja|nektar|manna|miód
+B|1|Kto produkuje samoloty Boeing?|Amerykanie|Francuzi|Niemcy|Brytyjczycy
+G|2|Denali to najwyższy szczyt którego kontynentu?|Ameryki Północnej|Ameryki Południowej|Azji|Afryki
+K|2|Jak nazywa się postać małego nagiego chłopca występująca w rzeźbie i malarstwie w renesansie i baroku?|amorek|cherubin|faun|satyr
+F|1|Czyim synem jest Luke Skywalker z „Gwiezdnych wojen”?|Anakina Skywalkera|Obi-Wana Kenobiego|Hana Solo|Yody
+G|1|Jak nazywa się wielki łańcuch górski w Ameryce Południowej, ciągnący się przez ponad 9000 km?|Andy|Kordyliery|Appalachy|Góry Skaliste
+W|2|Jaki jest język urzędowy Ghany?|angielski|francuski|portugalski|suahili
+W|2|Który język, poza maltańskim, jest urzędowy na Malcie?|angielski|włoski|francuski|arabski
+K|3|Którego króla obsługiwał w tytule swojej powieści Bohumil Hrabal?|angielskiego|szwedzkiego|duńskiego|belgijskiego
+U|1|Jakiej narodowości był fizyk i matematyk Isaak Newton?|angielskiej|niemieckiej|francuskiej|szkockiej
+Z|1|Jak nazywa się ostre zapalenie błony śluzowej gardła i migdałków podniebiennych?|angina|grypa|zapalenie oskrzeli|zapalenie zatok
+S|1|Jak nazywa się polska sportsmenka, która w rzucie młotem zdobyła złoty medal na igrzyskach w Tokio w 2020 r.?|Anita Włodarczyk|Kamila Skolimowska|Joanna Fiodorow|Malwina Kopron
+L|3|Autorem książki „Ostatnia z rodu” jest Paweł Jasienica. Kto jest główną bohaterką tej książki?|Anna Jagiellonka|Bona Sforza|Barbara Radziwiłłówna|Jadwiga Andegaweńska
+M|2|Która córka towarzyszyła Edypowi na wygnaniu?|Antygona|Ismena|Elektra|Ifigenia
+M|2|Jak nazywał się egipski bóg zmarłych, który prowadził dusze na sąd i był opiekunem balsamistów?|Anubis|Ozyrys|Horus|Set
+Z|2|W jakiej skali ocenia się noworodka zaraz po urodzeniu?|Apgar|Barthel|Tinetti|Glasgow
+H|2|Produkowany w Polsce Rosomak to:|transporter opancerzony|śmigłowiec|czołg|samolot
+K|3|Polska poetka Julia Hartwig jest autorką monografii poświęconej francuskiemu poecie polskiego pochodzenia. Któremu?|Guillaume Apollinaire|Charles Baudelaire|Paul Verlaine|Arthur Rimbaud
+M|2|Którego boga obdarzono poetyckim przydomkiem Feb albo Febus, czyli z greckiego „jasny, świecący”?|Apollo|Hermes|Dionizos|Ares
+G|2|Ziemia Ognista to:|archipelag|przylądek|półwysep|wulkan
+R|3|Przedstawicieli którego zawodu zrzesza stowarzyszenie, którego skrót nazwy brzmi SARP?|architektów|artystów|aktorów|adwokatów
+Q|3|Jaką grupę założyli w latach 80. Brylewski, Budzyński i Gołaszewski?|Armia|Budka Suflera|Dezerter|Brygada Kryzys
+F|3|Jaka dżungla pojawiła się w tytule powieści Wiliama Burneta i filmie Johna Hustona?|asfaltowa|betonowa|miejska|stalowa
+M|2|Pallas i Partenos to przydomki której bogini?|Ateny|Artemidy|Hery|Afrodyty
+G|2|Jak nazywa się stolica stanu Georgia?|Atlanta|Savannah|Augusta|Macon
+L|2|Jak nazywał się polski generał o pseudonimie Nil, który w 1949 r. został aresztowany, a później skazany na śmierć?|August Emil Fieldorf|Witold Pilecki|Stefan Rowecki|Leopold Okulicki
+G|2|Spośród państw, w których obowiązuje ruch lewostronny, które jest największe?|Australia|Indie|Japonia|RPA
+H|3|RAAF to skrót nazwy wojskowych sił powietrznych którego państwa?|Australii|Austrii|Argentyny|Algierii
+Q|2|Jakiej narodowości był światowej sławy dyrygent Herbert von Karajan?|austriackiej|niemieckiej|szwajcarskiej|węgierskiej
+L|3|Któremu państwu przypadł Zamość po I rozbiorze Polski?|Austrii|Prusom|Rosji|Saksonii
+R|1|Jak nazywa się dobrowolne ubezpieczenie samochodu od wypadku albo kradzieży?|autocasco|OC|assistance|NNW
+R|1|Jak nazywa się pisemne zawiadomienie odbiorcy o nadejściu przesyłki?|awizo|list polecony|przekaz|paragon
+K|1|Jak nazywa się tytułowe więzienie z książki o Harrym Potterze?|Azkaban|Hogwart|Gringott|Durmstrang
+H|2|Montezuma II był władcą:|Azteków|Inków|Majów|Olmeków
+Z|2|Pneumokoki to:|bakterie|wirusy|grzyby|pierwotniaki
+Q|2|Co znaczy używane w muzyce włoskie określenie „molto”?|bardzo|mało|szybko|wolno
+K|3|Przedstawicielem której epoki literackiej był Jan Andrzej Morsztyn?|baroku|renesansu|oświecenia|romantyzmu
+L|3|Której świętej poświęcona jest bazylika przy Stoczni Gdańskiej?|św. Brygidy|św. Barbary|św. Katarzyny|św. Jadwigi
+S|1|Jak w tenisie nazywa się odbicie piłki z lewej strony rakietą trzymaną w prawej ręce?|bekhend|forhend|wolej|smecz
+J|2|Jak od nazwy zakonu określa się mozolną, żmudną i wytrwałą pracę?|benedyktyńska|franciszkańska|dominikańska|jezuicka
+K|3|Kto był założycielem teatru Berliner Ensemble?|Bertolt Brecht|Max Reinhardt|Erwin Piscator|Thomas Mann
+Y|2|Jakiego koloru są kwiaty tarniny?|białego|różowego|żółtego|fioletowego
+Y|1|Jakiego koloru upierzenie mają dorosłe osobniki łabędzia niemego?|białego|czarnego|szarego|brązowego
+D|3|Fibrynogen to:|białko|enzym trawienny|hormon nadnerczy|witamina
+D|2|Miozyna to:|białko|tłuszcz|cukier|witamina
+E|1|W tej grze zręcznościowej są wiosła, bosaki, harpuny. Co to za gra?|bierki|kości|domino|pchełki
+G|1|Polska leży bliżej Zwrotnika:|Raka|Koziorożca|obu jednakowo|żadnego
+D|1|Co oddziela ucho zewnętrzne od ucha środkowego?|błona bębenkowa|kowadełko|ślimak|trąbka Eustachiusza
+M|2|Kim był w Babilonii Marduk?|bogiem|królem|żołnierzem|kapłanem
+S|1|Jaki sport uprawiali Kazimierz Paździor i Leszek Drogosz?|boks|zapasy|judo|podnoszenie ciężarów
+S|2|Tony Bellew i David Haye to brytyjscy:|bokserzy|sprinterzy|piłkarze|kolarze
+L|3|Żoną którego polskiego króla była Emnilda?|Bolesława Chrobrego|Mieszka I|Kazimierza Odnowiciela|Bolesława Śmiałego
+W|2|Mumbaj to hinduska nazwa którego miasta?|Bombaju|Kalkuty|Delhi|Madrasu
+Y|3|Pod jaką inną nazwą znana jest brusznica?|borówka|żurawina|jeżyna|poziomka
+L|3|Który kompleks leśny jest większy?|Bory Dolnośląskie|Bory Tucholskie|Puszcza Białowieska|Puszcza Kampinoska
+S|1|Na której pozycji w reprezentacji Polski w piłce ręcznej grał Sławomir Szmal?|bramkarza|rozgrywającego|skrzydłowego|obrotowego
+J|1|Co opowiada ten, kto plecie androny?|brednie|prawdę|bajki dla dzieci|plotki
+W|3|Który kraj związkowy Niemiec jest najmniejszy?|Brema|Hamburg|Berlin|Saara
+E|1|Jaką nazwę nosi ulica na nowojorskim Manhattanie, która jest synonimem amerykańskiego teatru i rozrywki?|Broadway|Wall Street|Fifth Avenue|Times Square
+J|1|Jak potocznie nazywa się gazetę podającą wiadomości mało ważne, sensacyjne i nie zawsze prawdziwe?|brukowiec|dziennik|biuletyn|kwartalnik
+R|1|Jak nazywa się regularnie oszlifowany diament?|brylant|szmaragd|rubin|szafir
+J|1|Czego chwyta się tonący?|brzytwy|liny|deski|koła
+R|2|Jak nazywał się pokój kobiecy, salonik służący do odpoczynku, zwykle wytwornie umeblowany; słowo pochodzi z francuskiego?|buduar|alkowa|kredens|weranda
+R|1|Którą część garderoby się zzuwa albo wzuwa?|buty|kapelusze|rękawiczki|płaszcze
+S|2|Jakie pokrewieństwo łączyło Helenę Marusarzównę ze Stanisławem Marusarzem?|rodzeństwo|małżeństwo|kuzynostwo|ojciec i córka
+T|2|Jaką godność kościelną piastował kronikarz Wincenty zwany Kadłubkiem?|biskupem|kardynałem|opatem|prymasem
+K|1|Jakim zwierzęciem był Łysek, tytułowy bohater opowiadania Gustawa Morcinka „Łysek z pokładu Idy”?|koniem|psem|osłem|kotem
+U|1|Vasco da Gama był:|Portugalczykiem|Hiszpanem|Włochem|Francuzem
+A|1|Jak nazywa się wysoka na cal dziewczynka z bajki Andersena?|Calineczka|Kopciuszek|Dziewczynka z zapałkami|Królewna Śnieżka
+N|1|Który przedrostek oznacza 1/100 jednostki głównej?|centy-|mili-|decy-|kilo-
+H|2|Julian Apostata był:|cesarzem rzymskim|władcą Antiochii|papieżem|królem Persji
+K|1|Kto jest autorem powieści „Oliver Twist”?|Charles Dickens|William Thackeray|Thomas Hardy|Jane Austen
+Z|3|Jaki środek po raz pierwszy zastosował do ogólnego znieczulenia szkocki ginekolog i położnik James Simpson?|chloroform|eter|podtlenek azotu|morfinę
