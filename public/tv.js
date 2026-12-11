@@ -146,7 +146,11 @@ function render() {
   h.className = 'ph-' + S.phase;
   const fn = { lobby: lobby, intro: intro, bet: bet, q: question, steal: question, aim: question, reveal: question, finalists: finalists, end: end }[S.phase];
   h.innerHTML = fn ? fn() : '';
-  if (S.phase === 'lobby') $('#start').onclick = () => { enableSound(); socket.emit('game:start'); };
+  if (S.phase === 'lobby') {
+    $('#start').onclick = () => { enableSound(); socket.emit('game:start'); };
+    h.querySelectorAll('[data-len]').forEach(b => b.onclick = () => socket.emit('settings', { len: b.dataset.len }));
+    h.querySelectorAll('[data-round]').forEach(b => b.onclick = () => socket.emit('settings', { toggle: b.dataset.round }));
+  }
   if (S.phase === 'end') { $('#again').onclick = () => socket.emit('game:start'); $('#lobby').onclick = () => socket.emit('game:lobby'); }
   tick();
   drawStage();
@@ -166,8 +170,18 @@ function lobby() {
           <button class="btn" id="start" ${n ? '' : 'disabled'}>Zaczynamy!</button>
           <span class="mut">${n}/10 graczy · grę może też zacząć pierwszy gracz z telefonu</span>
         </div>
+        ${settingsBox()}
       </div>
     </div>`;
+}
+// Ustawienia gry: długość i rundy. Klikalne na TV; to samo widzi pierwszy gracz na telefonie.
+function settingsBox() {
+  const st = S.settings; if (!st) return '';
+  return `<div class="sets">
+    <div class="setrow"><span class="mut">Długość:</span>${S.lengths.map(l => `<button class="opt${st.len === l.id ? ' on' : ''}" data-len="${l.id}">${esc(l.name)}</button>`).join('')}
+      <span class="mut">${st.questions > 0 ? `${st.questions} pytań · ok. ${st.minutes} min` : ''}</span></div>
+    <div class="setrow"><span class="mut">Rundy:</span>${S.allRounds.map(r => `<button class="opt${st.off.includes(r.type) ? '' : ' on'}" data-round="${r.type}">${st.off.includes(r.type) ? '' : '✓ '}${esc(r.name)}</button>`).join('')}</div>
+  </div>`;
 }
 function intro() {
   return `<div class="introbox"><div class="mut">Runda ${S.round.no} z ${S.rounds}</div><h2>${esc(S.round.name)}</h2><p>${esc(S.round.desc)}</p></div>`;

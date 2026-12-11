@@ -37,7 +37,10 @@ Port ustawia Railway (zmienna `PORT`), nic nie trzeba konfigurować. Ścieżka `
 1. Na telewizorze (laptop przez HDMI, Smart TV z przeglądarką) otwórz `https://twoj-adres/tv` – pojawi się kod pokoju i QR.
 2. Kliknij **Włącz dźwięk** (albo cokolwiek na ekranie TV) i **Pełny ekran**. W tle gra muzyka dopasowana do fazy gry – wyłączysz ją przyciskiem **Muzyka** w rogu.
 3. Gracze skanują QR albo wchodzą na `https://twoj-adres/play` i wpisują kod.
-4. Start wciska TV albo pierwszy gracz z telefonu.
+4. Przed startem możesz ustawić grę – na TV (pod kodem pokoju) albo na telefonie pierwszego gracza (dotknij linijki „Gra: …” nad przyciskiem startu):
+   - **długość**: krótka (3 pytania na rundę, finał do 12 pytań, ok. 12 min), normalna (4 pytania, ok. 14 min) albo długa (6 pytań, ok. 19 min),
+   - **rundy**: każdą z sześciu można wyłączyć (przynajmniej jedna zostaje). Bez Wielkiego finału gra kończy się podium po ostatniej rundzie.
+5. Start wciska TV albo pierwszy gracz z telefonu.
 
 Telefon, który zgaśnie albo się odświeży, wraca do gry automatycznie jako ten sam gracz.
 
@@ -63,7 +66,7 @@ Kolejność odpowiedzi serwer losuje w każdej grze (poza odpowiedziami liczbowy
 
 Trudność rośnie z rundami: Szybkie palce to głównie łatwe pytania, Kto pierwszy – średnie, Tortownica, Zakłady i Złodziej – średnie i trudne, finał – przeważnie trudne. Ustawia to pole `diff` każdej rundy w `server.js`. Trudność widać na TV (gwiazdki obok kategorii), a w Zakładach także na telefonie przed postawieniem stawki. Pytanie bez `d` liczy się jako średnie.
 
-Jedna gra zużywa 20 pytań w rundach 1–5 i do 20 w finale. Pytania nie powtarzają się między grami – także w nowym pokoju i po restarcie serwera:
+Normalna gra zużywa 20 pytań w rundach 1–5 i do 20 w finale (krótka i długa – odpowiednio mniej lub więcej). Pytania nie powtarzają się między grami – także w nowym pokoju i po restarcie serwera:
 - serwer pamięta, kiedy każde pytanie ostatnio padło (we wszystkich pokojach) i zapisuje to w pliku `.history.json` (inną ścieżkę ustawia zmienna `HISTORY_FILE`; na Railway plik znika przy nowym wdrożeniu, chyba że podepniesz wolumen),
 - przeglądarka TV trzyma własną historię w localStorage i wysyła ją przy zakładaniu pokoju, więc pamięć zostaje nawet po wdrożeniu nowej wersji.
 

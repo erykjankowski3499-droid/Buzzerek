@@ -40,11 +40,30 @@ const ROUNDS = [
     diff: Array.from({ length: 20 }, (_, i) => (i < 2 || i % 3 === 0 ? 2 : 3)),
     desc: `Trójka najlepszych wspina się na szczyt. Najszybsza dobra odpowiedź: 2 szczeble w górę, dobra: 1, zła: 1 w dół. Kto pierwszy dotrze na ${LADDER}. szczebel, wygrywa!` }
 ];
-const ROUND_STARTS = ROUNDS.reduce((a, r, k) => (a.push(k ? a[k - 1] + ROUNDS[k - 1].count : 0), a), []);
-const TOTAL_Q = ROUNDS.reduce((s, r) => s + r.count, 0);
-const PLAN = ROUNDS.flatMap(r => r.diff);
+// Ustawienia gry wybierane w poczekalni: długość i zestaw rund.
+const LENGTHS = {
+  short: { name: 'Krótka', count: 3, final: 12 },
+  normal: { name: 'Normalna', count: 4, final: 20 },
+  long: { name: 'Długa', count: 6, final: 20 }
+};
+const DEFAULT_SET = { len: 'normal', off: [] };
+// Plan gry: wybrane rundy z liczbą pytań i trudnością każdego pytania.
+function buildPlan(set) {
+  const L = LENGTHS[set.len] || LENGTHS.normal;
+  const rounds = ROUNDS.filter(r => !set.off.includes(r.type)).map(r => {
+    const count = r.type === 'final' ? L.final : L.count;
+    const diff = Array.from({ length: count }, (_, k) => r.type === 'final' ? r.diff[k] : r.diff[Math.floor(k * r.diff.length / count)]);
+    return { ...r, count, diff };
+  });
+  const starts = rounds.reduce((a, r, k) => (a.push(k ? a[k - 1] + rounds[k - 1].count : 0), a), []);
+  // przybliżony czas: pytanie z odpowiedziami ~25 s, finał zwykle kończy się po ~10 pytaniach
+  const secs = rounds.reduce((s, r) => s + 7 + (r.type === 'final' ? 25 + Math.min(r.count, 10) * 24 : r.count * (r.type === 'bet' ? 34 : 25)), 0);
+  return { rounds, starts, minutes: Math.max(1, Math.round(secs / 60)) };
+}
 const level = q => q.d || 2;
-const roundIdx = i => { let r = 0; ROUND_STARTS.forEach((s, k) => { if (i >= s) r = k; }); return r; };
+const ALL_ROUNDS = ROUNDS.map(r => ({ type: r.type, name: r.name }));
+const LENGTH_LIST = Object.entries(LENGTHS).map(([id, l]) => ({ id, name: l.name, count: l.count }));
+const roundIdx = (room, i) => { let r = 0; room.plan.starts.forEach((s, k) => { if (i >= s) r = k; }); return r; };
 
 const app = express();
 const server = http.createServer(app);
@@ -84,8 +103,10 @@ function newCode() {
 function createRoom() {
   const room = {
     code: newCode(), hostToken: rid(), players: new Map(), phase: 'lobby', seen: new Map(),
-    timers: [], holdTimer: null, lastActive: Date.now(), i: 0, finalists: [], winner: null, fans: [], ranking: []
+    timers: [], holdTimer: null, lastActive: Date.now(), i: 0, finalists: [], winner: null, fans: [], ranking: [],
+    set: { ...DEFAULT_SET, off: [] }
   };
+  room.plan = buildPlan(room.set);
   rooms.set(room.code, room);
   return room;
 }
@@ -100,13 +121,13 @@ function publicState(room) {
   const rev = ph === 'reveal' || ph === 'steal' || ph === 'aim';
   let label = '';
   if (r) {
-    const ri = ROUNDS.indexOf(r);
-    label = r.type === 'final' ? `Pytanie finałowe ${room.i - ROUND_STARTS[ri] + 1}` : `Pytanie ${room.i - ROUND_STARTS[ri] + 1}/${r.count}`;
+    const ri = room.plan.rounds.indexOf(r);
+    label = r.type === 'final' ? `Pytanie finałowe ${room.i - room.plan.starts[ri] + 1}` : `Pytanie ${room.i - room.plan.starts[ri] + 1}/${r.count}`;
   }
   const showQ = q && (ph === 'q' || rev);
   return {
     code: room.code, phase: ph, serverNow: Date.now(),
-    round: r ? { type: r.type, name: r.name, desc: r.desc, time: r.time, no: ROUNDS.indexOf(r) + 1 } : null, label,
+    round: r ? { type: r.type, name: r.name, desc: r.desc, time: r.time, no: room.plan.rounds.indexOf(r) + 1 } : null, label,
     endAt: room.endAt || 0, holdEnd: room.holdEnd || 0,
     category: q && r && r.type === 'bet' ? q.k : null,
     diff: q && r ? level(q) : null,
@@ -125,7 +146,9 @@ function publicState(room) {
     vip: list(room)[0] ? list(room)[0].id : null,
     holder: room.holder || null, out: room.out ? [...room.out] : [],
     thief: room.thief || null, victim: room.victim || null, fastest: room.fastest || null,
-    thrower: room.thrower || null, target: room.target || null, cake: CAKE_HIT, rounds: ROUNDS.length,
+    thrower: room.thrower || null, target: room.target || null, cake: CAKE_HIT, rounds: room.plan.rounds.length,
+    settings: { len: room.set.len, off: room.set.off, minutes: buildPlan(room.set).minutes, questions: buildPlan(room.set).rounds.reduce((s, r) => s + r.count, 0) },
+    allRounds: ALL_ROUNDS, lengths: LENGTH_LIST,
     finalists: room.finalists, winner: room.winner, fans: ph === 'end' ? room.fans : [],
     ranking: ph === 'end' ? room.ranking : [], ladder: LADDER, bets: BETS, steal: STEAL
   };
@@ -171,7 +194,7 @@ function pickQuestions(room) {
     return p.sort((a, b) => t.get(a) - t.get(b)); // sortowanie stabilne – remisy zostają wymieszane
   });
   const recent = [], now = Date.now();
-  return PLAN.map(d => {
+  return room.plan.rounds.flatMap(r => r.diff).map(d => {
     const order = d === 1 ? [1, 2, 3] : d === 2 ? [2, 3, 1] : [3, 2, 1];
     const pool = pools[order.find(x => pools[x - 1].length) - 1];
     const at = Math.max(0, pool.slice(0, 40).findIndex(i => !recent.includes(QUESTIONS[i].k)));
@@ -183,6 +206,7 @@ function pickQuestions(room) {
 }
 function startGame(room) {
   clearT(room);
+  room.plan = buildPlan(room.set);
   room.qs = pickQuestions(room);
   saveHistory();
   io.to(room.code).emit('history:add', room.qs.map(q => q.id)); // TV dopisuje do swojej historii
@@ -199,10 +223,10 @@ function resetQ(room) {
 function nextQ(room) {
   clearT(room);
   if (room.i >= room.qs.length || room.winner) return endGame(room);
-  const ri = roundIdx(room.i);
-  room.r = ROUNDS[ri]; room.q = room.qs[room.i];
+  const ri = roundIdx(room, room.i);
+  room.r = room.plan.rounds[ri]; room.q = room.qs[room.i];
   resetQ(room);
-  if (ROUND_STARTS[ri] === room.i) {
+  if (room.plan.starts[ri] === room.i) {
     if (room.r.type === 'final') return announceFinal(room);
     room.phase = 'intro'; broadcast(room);
     T(room, () => begin(room), 5000);
@@ -482,6 +506,18 @@ io.on('connection', socket => {
     const isVip = socket.data.role === 'player' && list(room)[0] && list(room)[0].id === socket.data.pid;
     if (socket.data.role !== 'host' && !isVip) return;
     if ((room.phase === 'lobby' || room.phase === 'end') && room.players.size > 0) startGame(room);
+  });
+  // Długość gry i zestaw rund – zmienia TV albo pierwszy gracz, tylko między grami.
+  socket.on('settings', ({ len, toggle } = {}) => {
+    const room = getRoom(); if (!room || (room.phase !== 'lobby' && room.phase !== 'end')) return;
+    const isVip = socket.data.role === 'player' && list(room)[0] && list(room)[0].id === socket.data.pid;
+    if (socket.data.role !== 'host' && !isVip) return;
+    if (len && LENGTHS[len]) room.set.len = len;
+    if (toggle && ROUNDS.some(r => r.type === toggle)) {
+      const off = room.set.off.includes(toggle) ? room.set.off.filter(x => x !== toggle) : [...room.set.off, toggle];
+      if (off.length < ROUNDS.length) room.set.off = off;   // co najmniej jedna runda musi zostać
+    }
+    broadcast(room);
   });
   socket.on('game:lobby', () => {
     const room = getRoom(); if (!room || socket.data.role !== 'host') return;

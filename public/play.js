@@ -106,6 +106,7 @@ function render() {
   const isVip = S.vip === pid;
   const lobbyish = ph === 'lobby' || ph === 'end';
   $('#vip').hidden = !(isVip && lobbyish);
+  settings(isVip && lobbyish);
   $('#start').textContent = ph === 'end' ? 'Zagraj jeszcze raz' : 'Zaczynamy!';
   $('#leave').hidden = !lobbyish;
   document.body.classList.toggle('lobbyish', lobbyish);
@@ -190,6 +191,26 @@ document.querySelectorAll('.cb').forEach(b => b.addEventListener('pointerdown', 
   b.classList.add('pick');
 }));
 $('#start').onclick = () => socket.emit('game:start');
+
+/* ustawienia gry dla pierwszego gracza: skrót nad przyciskiem startu, a po dotknięciu panel z opcjami */
+let panelOpen = false;
+function settings(show) {
+  const st = S.settings, sum = $('#psum'), pan = $('#ppanel');
+  if (!show || !st) { pan.hidden = true; panelOpen = false; return; }
+  const n = S.allRounds.length - st.off.length;
+  sum.textContent = `Gra: ${S.lengths.find(l => l.id === st.len).name.toLowerCase()} · ${n} ${n === 1 ? 'runda' : n < 5 ? 'rundy' : 'rund'} · ok. ${st.minutes} min ✎`;
+  sum.setAttribute('aria-expanded', panelOpen);
+  pan.hidden = !panelOpen;
+  if (!panelOpen) return;
+  pan.innerHTML = `<b>Długość gry</b><div class="prow">${S.lengths.map(l => `<button class="opt${st.len === l.id ? ' on' : ''}" data-len="${l.id}">${esc(l.name)}<small>${l.count} pyt./rundę</small></button>`).join('')}</div>
+    <b>Rundy</b><div class="prow rounds">${S.allRounds.map(r => `<button class="opt${st.off.includes(r.type) ? '' : ' on'}" data-round="${r.type}">${st.off.includes(r.type) ? '' : '✓ '}${esc(r.name)}</button>`).join('')}</div>
+    <div class="mut">${st.questions} pytań · ok. ${st.minutes} min</div>
+    <button class="btn" id="pclose">Gotowe</button>`;
+  pan.querySelectorAll('[data-len]').forEach(b => b.onclick = () => { socket.emit('settings', { len: b.dataset.len }); vib(20); });
+  pan.querySelectorAll('[data-round]').forEach(b => b.onclick = () => { socket.emit('settings', { toggle: b.dataset.round }); vib(20); });
+  $('#pclose').onclick = () => { panelOpen = false; render(); };
+}
+$('#psum').onclick = () => { panelOpen = !panelOpen; render(); };
 
 /* krem z tortu: plamy na pilocie, które trzeba zetrzeć palcem, zanim da się odpowiedzieć */
 const creamEl = document.createElement('div');

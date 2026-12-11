@@ -533,7 +533,8 @@ export function createStage(canvas, labelsEl, hooks = {}) {
         const lx = inTier === 1 ? 0 : (i % 2 ? 0.58 : -0.58);
         a.goal.set(dir * (sideX + lx), tier.y, tier.z);
         a.goalRot = -dir * 0.35; a.goalScale = 0.78; a.ctx = 'free'; a.tower = -1; a.lad = null;
-        a.lab = { obj: a.group, y: 2.45, z: 0, half: 0.55, anchor: 'bottom', small: true };
+        // tylny stopień: tabliczka wyżej, żeby nie wchodziła na tabliczki z przodu
+        a.lab = { obj: a.group, y: i < 2 ? 2.45 : 2.85, z: 0, half: 0.55, anchor: 'bottom', small: true };
         addBox(-0.6, 0.6, 0, 2.7, -0.4, 0.4, goalMatrix(a));
       });
     });
@@ -982,6 +983,8 @@ export function createStage(canvas, labelsEl, hooks = {}) {
       if (a.first) { a.pos.copy(a.goal); a.rotY = a.goalRot; a.first = false; a.drop = now; }
       const dx = a.goal.x - a.pos.x, dz = a.goal.z - a.pos.z, d = Math.hypot(dx, dz);
       const walk = smooth((d - 0.12) / 0.5);
+      // tabliczka gaśnie, gdy postać przechodzi na nowe miejsce, i wraca, gdy dojdzie
+      a.labFade = (a.labFade ?? 1) + ((d > 0.2 || a.drop ? 0 : 1) - (a.labFade ?? 1)) * (1 - Math.exp(-dt * (d > 0.2 ? 14 : 5)));
       if (d > 0.001) { const st = Math.min(d, dt * clamp(d * 3, 1.6, 4.2)); a.pos.x += dx / d * st; a.pos.z += dz / d * st; }
       let baseY;
       let lf = null;
@@ -1077,7 +1080,8 @@ export function createStage(canvas, labelsEl, hooks = {}) {
         const x1 = (v.x * 0.5 + 0.5) * W, sy = (-v.y * 0.5 + 0.5) * H;
         a.label.style.transform = `translate(${((x0 + x1) / 2).toFixed(1)}px, ${sy.toFixed(1)}px) translate(-50%, ${L.anchor === 'center' ? '-50%' : L.anchor === 'top' ? '0' : '-100%'})`;
         a.label.style.width = Math.max(64, x1 - x0).toFixed(0) + 'px';
-        a.label.style.opacity = L.obj === a.podium.g ? clamp((a.podY + 0.3) / 0.3, 0, 1) : '';
+        const op = (L.obj === a.podium.g ? clamp((a.podY + 0.3) / 0.3, 0, 1) : 1) * a.labFade;
+        a.label.style.setProperty('--fade', op > 0.995 ? 1 : op.toFixed(3));
       }
     }
     cakeFrame(now, dt, t);
