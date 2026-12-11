@@ -1,0 +1,118 @@
+G|2|Ile jezior liczy system Wielkich Jezior Amerykańskich?|5|3|4|7
+K|2|Z ilu sylab składa się japońska forma poetycka haiku?|17|11|14|21
+H|3|Która dynastia panowała w Chinach od XIV do XVII wieku?|Ming|Han|Tang|Qing
+R|1|Jeśli mamy 11 par skarpet, to ile mamy wszystkich skarpet?|22|11|20|24
+S|2|Z którego państwa pochodził Edmund Hillary, pierwszy zdobywca Mount Everestu?|z Nowej Zelandii|z Australii|z Wielkiej Brytanii|z Kanady
+L|2|W których górach sudeckich można wejść na Szczeliniec Wielki?|w Górach Stołowych|w Karkonoszach|w Górach Sowich|w Górach Izerskich
+Z|1|Jak nazywa się dział medycyny zajmujący się odpornością?|immunologia|alergologia|hematologia|onkologia
+H|2|Flota którego państwa pokonała w XVI wieku tzw. Wielką Armadę?|Anglii|Francji|Holandii|Portugalii
+E|1|Jak nazywa się gra na wybieraniu pojedynczych patyczków z bezładnego stosu, tak by nie poruszyć innych?|bierki|domino|pchełki|kości
+H|1|Jak nazywał się ostatni król z dynastii Piastów?|Kazimierz III Wielki|Władysław Łokietek|Bolesław Krzywousty|Przemysł II
+R|1|Jak nazywa się miejsce w sądzie, gdzie siadają oskarżeni?|ława oskarżonych|loża oskarżonych|mównica|barierka
+J|3|Jak nazywa się spis spraw sądowych odbywających się tego samego dnia po sobie?|wokanda|agenda|repertorium|protokół
+Y|3|Jakimi organizmami żywymi zajmuje się lichenologia?|porostami|mchami|grzybami|glonami
+J|3|Jak brzmi dopełniacz liczby mnogiej słowa „kobza”?|kobz|kobzów|kobzy|kobzach
+E|3|Jak nazywa się kostka do gry w domino nie zawierająca żadnych kropek, z pustym polem?|mydło|dubel|zero|pustak
+K|3|Jak nazywa się działający do dziś najstarszy polski teatr?|Teatr Narodowy w Warszawie|Teatr Stary w Krakowie|Teatr Polski we Wrocławiu|Teatr im. Słowackiego
+A|1|Jak nazywał się twórca postaci Pana Kleksa?|Jan Brzechwa|Julian Tuwim|Kornel Makuszyński|Jan Grabowski
+L|1|Warszawska dzielnica Praga leży na lewym czy prawym brzegu Wisły?|na prawym|na lewym|na wyspie|na obu
+G|2|Nad jakim jeziorem znajduje się Lozanna?|nad Jeziorem Genewskim|nad Jeziorem Bodeńskim|nad Jeziorem Zuryskim|nad Jeziorem Garda
+K|3|W którym dramacie Mrożka występują XX i AA?|„Emigranci”|„Tango”|„Policja”|„Indyk”
+W|1|Brooklyn jest dzielnicą którego amerykańskiego miasta?|Nowego Jorku|Chicago|Bostonu|Los Angeles
+K|1|Który malarz urodził się w Hiszpanii?|Pablo Picasso|Vincent van Gogh|Claude Monet|Rembrandt
+W|1|Jak nazywa się państwo w północnej Afryce, które ma stolicę w Trypolisie?|Libia|Tunezja|Egipt|Algieria
+J|1|Czego według przysłowia kruk nie wykole krukowi?|oka|pióra|dzioba|gniazda
+W|1|Jak ma na imię Putin?|Władimir|Dmitrij|Siergiej|Borys
+N|2|Profesorem którego uniwersytetu był Izaak Newton?|Cambridge|Oksfordu|Edynburga|Glasgow
+G|3|Na którym kontynencie wznoszą się dwa pasma górskie nazwane imieniem Jana Czerskiego?|w Azji|w Ameryce Północnej|w Europie|w Afryce
+H|3|Co po polsku znaczy kryptonim niemieckiej akcji „Nacht und Nebel”?|„Noc i mgła”|„Ciemność i chłód”|„Krew i honor”|„Ogień i miecz”
+W|2|Na którym kontynencie mieszkają ludy Hutu?|w Afryce|w Azji|w Ameryce Południowej|w Oceanii
+C|2|Z którego państwa pochodzi mocna brandy – Metaxa?|z Grecji|z Hiszpanii|z Włoch|z Cypru
+W|3|W którym roku Chorwacja przystąpiła do Unii Europejskiej?|2013|2004|2007|2016
+Q|2|Do jakiego pociągu można wsiąść w piosence Maryli Rodowicz pt. „Remedium”?|byle jakiego|ostatniego|nocnego|towarowego
+S|3|Jak nazywa się woltyżerka na siodle galopującego konia uprawiana na pokazie?|dżygitówka|ujeżdżenie|woltyż|westernówka
+R|1|Trikorn, kłobuk, fedora – to nakrycia której części ciała?|głowy|szyi|nóg|dłoni
+K|2|Tytułowy bohater komedii Moliera świętoszek uosabia obłudę czy szlachetność?|uosabia obłudę|uosabia szlachetność|uosabia skąpstwo|uosabia odwagę
+W|3|W którym europejskim państwie nadawany jest order Giedymina?|na Litwie|na Łotwie|w Estonii|na Białorusi
+H|1|Jak nazywał się angielski król o przydomku Lwie Serce?|Ryszard I|Henryk II|Jan bez Ziemi|Edward I
+N|3|Kto był twórcą słownictwa chemicznego w Polsce?|Jędrzej Śniadecki|Ignacy Łukasiewicz|Jan Śniadecki|Marie Skłodowska-Curie
+R|1|Jak nazywa się tylna część statku?|rufa|dziób|burta|kil
+W|1|Jeden rubel – ile to kopiejek?|100|10|1000|50
+T|3|Jak nazywa się zwyczajowe prawo, według którego wdowę musi poślubić brat zmarłego?|lewirat|sororat|bigamia|matrylokalność
+N|2|Ile zer ma miliard?|9|6|8|12
+O|2|Gdzie występują takie miejsca: Ocean Burz, Morze Wilgoci, Morze Spokoju, Morze Chmur?|na Księżycu|na Marsie|na Wenus|na Merkurym
+Z|2|Jak z greki nazywa się dychawica oskrzelowa?|astma|angina|gruźlica|alergia
+J|2|Co oznacza łacińskie powiedzenie „amor vincit omnia”?|miłość zwycięża wszystko|miłość jest ślepa|wszystko dla miłości|miłość nie zna granic
+T|2|W którym wieku odbył się Sobór Watykański II?|w XX wieku|w XVIII wieku|w XIX wieku|w XVI wieku
+Q|1|Jaką nazwę nosi grupa rockowa powstała w 1981 r. z inicjatywy Jana Borysewicza?|Lady Pank|Perfect|Budka Suflera|Republika
+R|3|Jak dawniej nazywał się damski notesik do określenia kolejności tańców i partnerów podczas balu?|karnet|bilecik|pamiętnik|kotylion
+N|2|Jakiej narodowości był Celsjusz?|szwedzkiej|duńskiej|niemieckiej|francuskiej
+K|1|Podczas której wojny odbywa się akcja „Przygody dobrego wojaka Szwejka”?|I wojny światowej|II wojny światowej|wojny trzydziestoletniej|wojny krymskiej
+H|3|Jak miał na imię syn Jacka Kuronia?|Maciej|Jacek|Piotr|Paweł
+K|1|Ile czarownic przepowiadało Makbetowi jego losy?|3|2|4|7
+N|1|Jak od nazwy figury geometrycznej nazywamy potęgę o wykładniku 2?|kwadrat|prostokąt|trójkąt|sześcian
+F|3|W którym mieście odbywa się festiwal, na którym wręczane są Złote Muszle?|w San Sebastián|w Cannes|w Wenecji|w Berlinie
+S|1|Jak nazywa się w lekkiej atletyce bieg rozstawny?|sztafeta|maraton|płotki|przełaj
+N|2|W którym wieku została wydana jedna z najważniejszych książek nauki O powstawaniu gatunków Karola Darwina?|w XIX wieku|w XVIII wieku|w XVII wieku|w XX wieku
+G|1|Jaki jest język urzędowy w Islandii?|islandzki|duński|norweski|angielski
+C|2|Małe pierożki nadziewane siekanym mięsem, podawane z rosołem, popularne na Litwie to...?|kołduny|pielmieni|uszka|kartacze
+K|1|Z którego państwa pochodził malarz Francisco Goya?|z Hiszpanii|z Włoch|z Portugalii|z Francji
+F|2|Ile wcieleń miał według tytułu filmu Jan Piszczyk?|6|3|7|9
+H|1|W którym roku miała miejsce krwawa pacyfikacja w kopalni Wujek?|1981|1970|1976|1980
+J|1|Jak z greckiego nazywa się nagły, nieopanowany strach większej liczby osób?|panika|histeria|fobia|mania
+Y|3|Faworytka to odmiana którego owocu?|gruszki|jabłka|śliwki|wiśni
+W|3|W którym mieście znajduje się Międzynarodowy Trybunał Prawa Morza?|w Hamburgu|w Hadze|w Genewie|w Strasburgu
+O|1|Który znak zodiaku nosi tę samą nazwę co urządzenie pomiarowe?|Waga|Wodnik|Strzelec|Baran
+H|3|W którym państwie władał Ashoka?|w Indiach|w Persji|w Chinach|w Egipcie
+L|1|Jak nazywa się krakowskie wzgórze ze Smoczą Jamą i Zamkiem Królewskim?|Wawel|Kopiec Kościuszki|Skałka|Krzemionki
+K|2|Czyją żoną w „Chłopach” Reymonta była Jagna?|Macieja Boryny|Antka Boryny|wójta|kowala
+H|3|Na którym włoskim uniwersytecie studiowali zarówno Kochanowski, jak i Kopernik?|w Padwie|w Bolonii|w Rzymie|we Florencji
+T|1|Przez które morze Mojżesz przeprowadził Izraelitów?|przez Morze Czerwone|przez Morze Martwe|przez Morze Śródziemne|przez Jordan
+L|1|Nad którą rzeką leży Częstochowa?|nad Wartą|nad Pilicą|nad Wisłą|nad Odrą
+T|3|Jak miał na imię ojciec Marii, matki Jezusa?|Joachim|Józef|Zachariasz|Jan
+J|1|Jaka to część mowy: „wczoraj”, „jutro”, „głośno”?|przysłówek|przymiotnik|rzeczownik|czasownik
+L|2|Halny powoduje wzrost temperatury czy jej spadek?|wzrost|spadek|nie zmienia jej|zamarzanie
+W|1|Gdzie znajduje się Harbour Bridge?|w Sydney|w Londynie|w San Francisco|w Nowym Jorku
+Z|3|Jak brzmi polska nazwa malarii?|zimnica|suchoty|czerwonka|szkarlatyna
+E|1|Jak nazywają się kule do gry w bilard?|bile|kręgle|krążki|piłki
+Q|2|Jak brzmi nazwa zespołu, który w 1965 roku założyli Jacek i Andrzej Zielińscy?|Skaldowie|Czerwone Gitary|Trubadurzy|Niebiesko-Czarni
+H|1|Jak nazywały się podziemne cmentarze w starożytnym Rzymie?|katakumby|krypty|kurhany|nekropolie
+O|2|Proxima Centauri to gwiazda czy planeta?|gwiazda|planeta|galaktyka|kometa
+C|2|Jak nazywa się słodkie, mocne wino z doliny rzeki Douro w Portugalii?|porto|madera|sherry|marsala
+K|2|Jak nazywał się autor słów: „Wsi spokojna, wsi wesoła! Który głos twej chwale zdoła?”?|Jan Kochanowski|Mikołaj Rej|Wincenty Pol|Maria Konopnicka
+W|1|Stolicą którego kraju jest Kopenhaga?|Danii|Szwecji|Norwegii|Finlandii
+S|2|Która alpinistka jako pierwsza Europejka weszła na Mount Everest?|Wanda Rutkiewicz|Anna Czerwińska|Junko Tabei|Krystyna Palmowska
+L|1|Jakie zwierzę jest symbolem Tatrzańskiego Parku Narodowego?|kozica|świstak|niedźwiedź|orzeł
+Y|2|Czy biedronka (boża krówka) jest roślinożerna, czy jest drapieżnikiem?|jest drapieżnikiem|jest roślinożerna|jest padlinożerna|żywi się nektarem
+H|1|Kto był przywódcą największego w starożytnym Rzymie powstania niewolników?|Spartakus|Kaligula|Brutus|Hannibal
+H|2|Premierami którego państwa byli Neville Chamberlain i Harold Wilson?|Wielkiej Brytanii|Irlandii|Australii|Kanady
+W|2|W którym mieście w USA znajduje się Columbia University, jeden z najstarszych w USA?|w Nowym Jorku|w Bostonie|w Chicago|w Waszyngtonie
+S|1|W której dyscyplinie odbywa się Turniej Rolanda Garrosa?|w tenisie|w kolarstwie|w golfie|w szermierce
+T|2|Ile trąb zburzyło mury Jerycha?|7|3|10|12
+T|1|Którego dnia obchodzimy Dzień Edukacji Narodowej?|14 października|1 września|1 czerwca|11 listopada
+D|2|Który gruczoł dokrewny wydziela tyroksynę?|tarczyca|trzustka|przysadka|nadnercza
+J|1|Dawać komuś coś, czego ten nie potrafi docenić, to według przysłowia „rzucać perły przed...”?|wieprze|psy|kury|osły
+Y|2|Które owady produkują propolis?|pszczoły|mrówki|osy|trzmiele
+K|2|Który bohater Ernesta Hemingwaya wypowiedział słowa: „Człowieka można zniszczyć, ale nie pokonać”?|Santiago|kapitan Ahab|Robert Jordan|Frederic Henry
+H|2|Z którego miasta pochodził Casanova?|z Wenecji|z Florencji|z Rzymu|z Neapolu
+R|2|Jak nazywa się krótka łopatka używana w wojsku?|saperka|kilof|szpadel|motyka
+W|1|Co po japońsku oznacza „sayonara”?|do widzenia|dzień dobry|dziękuję|na zdrowie
+L|2|W którym województwie leży Puszcza Knyszyńska?|w podlaskim|w warmińsko-mazurskim|w lubelskim|w mazowieckim
+S|1|Jak potocznie nazywa się styl klasyczny w pływaniu?|żabka|kraul|motylek|grzbiet
+F|2|W którym wieku urodził się Walt Disney?|w XX wieku|w XVIII wieku|w XIX wieku|w XXI wieku
+J|1|Proszę dokończyć: „Czego Jaś się nie nauczy, tego Jan...?”|nie będzie umiał|nauczy innych|zapomni|kupi
+K|2|Jak brzmi imię i nazwisko młodzieńczej miłości Adama Mickiewicza?|Maryla Wereszczakówna|Karolina Sobańska|Joanna Zaleska|Celina Szymanowska
+H|3|W którym wieku miała miejsce bitwa pod Akcjum?|w I w. p.n.e.|w III w. p.n.e.|w II w. p.n.e.|w I w. n.e.
+H|3|W którym roku istniała tzw. republika Pińczowska?|1944|1918|1939|1956
+K|1|Akcja którego dramatu Szekspira rozgrywa się na zamku Kronborg?|„Hamleta”|„Makbeta”|„Króla Leara”|„Otella”
+J|1|Jaka część mowy odpowiada na pytanie „co robi”?|czasownik|rzeczownik|przymiotnik|przysłówek
+K|2|Jakiej narodowości był Marcel Proust?|francuskiej|belgijskiej|szwajcarskiej|włoskiej
+J|3|Co dosłownie po łacinie oznacza „vademecum”?|chodź ze mną|zostań tutaj|czytaj uważnie|wiedza to potęga
+O|2|Który uczony w XVII wieku jako jeden z pierwszych obserwował przez lunetę plamy na Słońcu?|Galileusz|Mikołaj Kopernik|Izaak Newton|Tycho Brahe
+V|1|Jak nazywał się polski farmaceuta, który skonstruował lampę naftową?|Ignacy Łukasiewicz|Jan Szczepanik|Kazimierz Prószyński|Stefan Drzewiecki
+S|1|Jakim skrótem oznacza się Międzynarodową Federację Piłki Nożnej?|FIFA|UEFA|FIBA|FIVB
+F|2|Proszę podać imię i nazwisko aktora, który stworzył kreacje Nikodema Dyzmy i Stanisława Anioła?|Roman Wilhelmi|Wojciech Pszoniak|Jerzy Bińczycki|Franciszek Pieczka
+L|3|W którym mieście znajduje się Katedra Polowa Wojska Polskiego?|w Warszawie|w Krakowie|w Gdańsku|w Poznaniu
+T|2|Jak nazywają się członkowie zakonu założonego w 1155 r. na górze Karmel?|karmelici|cystersi|paulini|kameduli
+K|3|W którym mieście odbywa się festiwal teatralny Malta?|w Poznaniu|w Gdańsku|w Krakowie|w Toruniu
+Q|3|Treścią której opery Giuseppe Verdiego są losy Żydów pragnących wyrwać się z niewoli babilońskiej?|Nabucco|Aida|Traviata|Rigoletto
