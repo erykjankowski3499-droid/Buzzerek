@@ -21,6 +21,7 @@ const LOOK_SIZE = ['wide', 'headW'];
 const COLORS = ['#ffd12a', '#ff7eb0', '#6fd3ff', '#b6f36a', '#ff9f43', '#c49bff', '#4de3c1', '#ff6b6b', '#f5f5f5', '#5b8cff'];
 const BETS = [100, 250, 500, 1000];
 const STEAL = 300;
+const CAKE_OK = 300, CAKE_HIT = 200;   // Tortownica: za dobrą odpowiedź i kara za trafienie tortem
 const LADDER = 10;            // tyle szczebli trzeba pokonać w finale
 const FINAL_START = [2, 1, 0]; // przewaga za miejsce po rundach
 const ROUNDS = [
@@ -29,6 +30,8 @@ const ROUNDS = [
     desc: 'Pytanie dla wszystkich. Liczy się dobra odpowiedź i czas – im szybciej, tym więcej punktów.' },
   { type: 'buzz', name: 'Kto pierwszy, ten lepszy', count: 4, time: 20, diff: [1, 2, 2, 2],
     desc: 'Wciśnij czerwony buzzer i odpowiedz. Dobrze: +500, źle: −250 i szansę ma następny.' },
+  { type: 'cake', name: 'Tortownica', count: 4, time: 20, diff: [2, 2, 2, 3],
+    desc: `Pytanie dla wszystkich, jedna próba. Dobrze: +${CAKE_OK}. Najszybszy z dobrą odpowiedzią rzuca tortem w wybranego gracza – trafiony traci ${CAKE_HIT} pkt, a przy następnym pytaniu musi najpierw zetrzeć krem z ekranu telefonu.` },
   { type: 'bet', name: 'Zakłady', count: 4, time: 15, diff: [2, 2, 3, 3],
     desc: 'Najpierw widzisz tylko kategorię. Postaw 100, 250, 500 albo 1000 punktów. Dobrze – wygrywasz stawkę, źle – ją tracisz.' },
   { type: 'thief', name: 'Złodziej', count: 4, time: 20, diff: [2, 3, 2, 3],
@@ -94,7 +97,7 @@ const isFinalist = (room, id) => room.finalists.includes(id);
 
 function publicState(room) {
   const r = room.r, q = room.q, ph = room.phase;
-  const rev = ph === 'reveal' || ph === 'steal';
+  const rev = ph === 'reveal' || ph === 'steal' || ph === 'aim';
   let label = '';
   if (r) {
     const ri = ROUNDS.indexOf(r);
@@ -114,11 +117,15 @@ function publicState(room) {
       answered: !!(room.ans && room.ans[p.id]),
       ans: rev && room.ans && room.ans[p.id] ? room.ans[p.id].a : null,
       bet: room.bets && room.bets[p.id] !== undefined ? (rev ? room.bets[p.id] : true) : null,
-      gain: (room.gain && room.gain[p.id]) || 0
+      gain: (room.gain && room.gain[p.id]) || 0,
+      // krem z tortu: widać go od trafienia do końca następnego pytania; ścierać można dopiero w tym pytaniu
+      cream: p.cream > 0 && (p.creamQ === room.i || p.creamQ === room.i + 1) ? p.cream : 0,
+      creamLock: p.creamQ === room.i + 1
     })),
     vip: list(room)[0] ? list(room)[0].id : null,
     holder: room.holder || null, out: room.out ? [...room.out] : [],
     thief: room.thief || null, victim: room.victim || null, fastest: room.fastest || null,
+    thrower: room.thrower || null, target: room.target || null, cake: CAKE_HIT, rounds: ROUNDS.length,
     finalists: room.finalists, winner: room.winner, fans: ph === 'end' ? room.fans : [],
     ranking: ph === 'end' ? room.ranking : [], ladder: LADDER, bets: BETS, steal: STEAL
   };
@@ -180,12 +187,13 @@ function startGame(room) {
   saveHistory();
   io.to(room.code).emit('history:add', room.qs.map(q => q.id)); // TV dopisuje do swojej historii
   room.i = 0; room.finalists = []; room.winner = null; room.fans = []; room.ranking = [];
-  for (const p of room.players.values()) { p.score = 0; p.step = 0; p.fpick = null; }
+  for (const p of room.players.values()) { p.score = 0; p.step = 0; p.fpick = null; p.cream = 0; p.creamQ = -1; }
   nextQ(room);
 }
 function resetQ(room) {
   room.ans = {}; room.gain = {}; room.out = new Set(); room.bets = {};
   room.holder = null; room.thief = null; room.victim = null; room.fastest = null;
+  room.thrower = null; room.target = null;
   room.endAt = 0; room.holdEnd = 0;
 }
 function nextQ(room) {
@@ -313,8 +321,31 @@ function reveal(room) {
       const g = room.ans[p.id] && room.ans[p.id].a === c ? stake : -stake;
       room.gain[p.id] = g; p.score += g;
     }
-  } else if (r.type === 'final') return revealFinal(room);
+  } else if (r.type === 'cake') return revealCake(room);
+  else if (r.type === 'final') return revealFinal(room);
   showReveal(room);
+}
+// Tortownica: dobre odpowiedzi dostają punkty, a najszybsza z nich – tort do rzucenia.
+function revealCake(room) {
+  const c = room.q.c;
+  const good = Object.entries(room.ans).filter(([, x]) => x.a === c).sort((a, b) => a[1].t - b[1].t).map(([id]) => id);
+  for (const id of good) { const p = room.players.get(id); if (p) { room.gain[id] = CAKE_OK; p.score += CAKE_OK; } }
+  room.thrower = good[0] || null;
+  const targets = list(room).filter(x => x.id !== room.thrower);
+  if (!room.thrower || !targets.length) return showReveal(room);
+  room.phase = 'aim'; room.endAt = Date.now() + 10000;
+  broadcast(room);
+  // Rzucający się nie zdecydował – tort leci w lidera.
+  T(room, () => doThrow(room, targets.slice().sort((a, b) => b.score - a.score)[0].id), 10000);
+}
+function doThrow(room, tid) {
+  const t = room.players.get(tid);
+  if (room.phase !== 'aim' || !t || t.id === room.thrower) return;
+  clearT(room);
+  room.target = t.id;
+  t.score -= CAKE_HIT; room.gain[t.id] = (room.gain[t.id] || 0) - CAKE_HIT;
+  t.cream = 1; t.creamQ = room.i + 1;
+  showReveal(room, 8000);   // dłużej: celownik, lot tortu, trafienie i śmiech studia
 }
 function revealFinal(room) {
   const c = room.q.c;
@@ -464,6 +495,18 @@ io.on('connection', socket => {
   socket.on('steal', vid => {
     const [room, p] = me(); if (!p || room.thief !== p.id) return;
     doSteal(room, String(vid));
+  });
+  socket.on('throw', tid => {
+    const [room, p] = me(); if (!p || room.phase !== 'aim' || room.thrower !== p.id) return;
+    doThrow(room, String(tid));
+  });
+  // Trafiony ściera krem z ekranu telefonu – TV pokazuje, ile kremu zostało mu na twarzy.
+  socket.on('wipe', v => {
+    const [room, p] = me(); if (!p || !(p.cream > 0) || p.creamQ !== room.i) return;
+    const x = Math.max(0, Math.min(1, Number(v) || 0));
+    if (x >= p.cream) return;
+    p.cream = x < 0.05 ? 0 : x;
+    broadcast(room);
   });
   socket.on('disconnect', () => {
     const room = getRoom(); if (!room) return;

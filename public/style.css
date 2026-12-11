@@ -55,7 +55,7 @@ box-shadow:0 18px 50px #0009;backdrop-filter:blur(6px)}
 .who{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}.who .av{width:30px;height:30px;font-size:16px}
 .hold{margin:min(1.6vh,14px) 0 0;padding:10px 16px;border-radius:16px;background:var(--red);font-weight:600;text-align:center;font-size:min(2vw,3.4vh)}
 .hold b{color:#fff!important;text-decoration:underline}
-.hold.thief{background:#5b2bb5}.hold.win{background:var(--yellow);color:#1b1400}.hold.win b{color:#1b1400!important}
+.hold.thief{background:#5b2bb5}.hold.cake{background:#d6336c}.hold.cake.soft{background:#7a1f45;font-size:.8em}.hold.win{background:var(--yellow);color:#1b1400}.hold.win b{color:#1b1400!important}
 .introbox,.betbox,.endbox{text-align:center}
 .introbox h2,.betbox h2{font-size:min(7vw,11vh);margin:0;color:var(--yellow);line-height:1.05}
 .introbox p,.betbox p,.endbox p{font-size:min(2.2vw,3.6vh);max-width:46ch;margin:min(1.6vh,14px) auto 0;text-wrap:balance}
@@ -141,6 +141,16 @@ body.inroom .red{width:auto;height:100%;max-height:250px;max-width:100%;aspect-r
 body.inroom .cb{height:100%;min-height:52px}
 body.inroom .cb span{font-size:clamp(18px,3vh,26px)}
 body.inroom .pad[hidden]{display:none}
+/* krem z tortu na pilocie */
+.pad{position:relative}
+.cream{position:absolute;inset:0;z-index:5;border-radius:inherit;overflow:hidden;touch-action:none;display:grid;place-items:center;animation:splat .35s cubic-bezier(.2,1.6,.4,1)}
+.cream[hidden]{display:none}
+.cream i{position:absolute;transform:translate(-50%,-50%) rotate(var(--r));border-radius:48% 52% 44% 56%/55% 45% 58% 42%;
+  background:radial-gradient(circle at 35% 30%,#fff 0 30%,#fff7ea 45%,#f3e2c6 100%);box-shadow:0 4px 10px #0004,inset -6px -8px 14px #e8d3b0;transition:opacity .15s,transform .15s}
+.cream i.pink{background:radial-gradient(circle at 35% 30%,#ffe3ee 0 25%,#ff9fc2 60%,#e06a98 100%);box-shadow:0 4px 10px #0004,inset -6px -8px 14px #c94d80}
+.cream .creamtxt{position:relative;z-index:1;font-size:22px;color:#7a1f45;background:#fffffff0;padding:8px 16px;border-radius:999px;pointer-events:none;box-shadow:0 4px 14px #0005}
+.cream:not(.live) .creamtxt{color:#fff;background:#d6336c}
+@keyframes splat{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
 .victims{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(320px,100%);margin-bottom:14px}
 .victims button{min-height:54px;border-radius:16px;font-weight:700;font-size:18px;color:#061a2e;padding:6px 10px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

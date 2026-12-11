@@ -112,6 +112,6 @@ export function moodForState(S) {
   if (ph === 'lobby') return 'lobby';
   if (ph === 'end') return 'end';
   if (type === 'final' || ph === 'finalists') return ph === 'q' || ph === 'finalists' ? 'final' : 'show';
-  if (ph === 'q' || ph === 'bet' || ph === 'steal') return 'tense';
+  if (ph === 'q' || ph === 'bet' || ph === 'steal' || ph === 'aim') return 'tense';
   return 'show';
 }

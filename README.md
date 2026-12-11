@@ -9,9 +9,10 @@ Od 1 do 10 graczy. Każdy przed grą tworzy na telefonie własną postać 3D: wy
 
 1. **Szybkie palce** – pytanie dla wszystkich, 4 odpowiedzi. Liczy się poprawność i czas: 200–1000 pkt.
 2. **Kto pierwszy, ten lepszy** – czerwony buzzer. Dobrze: +500, źle: −250 i szansę ma następny.
-3. **Zakłady** – najpierw tylko kategoria; każdy stawia 100/250/500/1000 pkt. Dobrze – wygrywasz stawkę, źle – ją tracisz.
-4. **Złodziej** – kto pierwszy dobrze odpowie, kradnie 300 pkt wybranemu graczowi (jedna próba na pytanie).
-5. **Wielki finał** – trójka z największą liczbą punktów wspina się po drabinie (start: 2, 1 i 0 szczebel). Najszybsza dobra odpowiedź: +2, dobra: +1, zła: −1. Kto pierwszy dotrze na 10. szczebel, wygrywa. Pozostali typują na telefonach zwycięzcę – trafni dostają tytuł najlepszego kibica.
+3. **Tortownica** – pytanie dla wszystkich, jedna próba. Dobrze: +300. Najszybszy z dobrą odpowiedzią wybiera na telefonie, w kogo rzuca tortem – na TV celownik krąży po twarzach, zaciska się na celu i tort leci. Trafiony traci 200 pkt, ma krem na twarzy i przy następnym pytaniu musi najpierw zetrzeć krem palcem z ekranu telefonu.
+4. **Zakłady** – najpierw tylko kategoria; każdy stawia 100/250/500/1000 pkt. Dobrze – wygrywasz stawkę, źle – ją tracisz.
+5. **Złodziej** – kto pierwszy dobrze odpowie, kradnie 300 pkt wybranemu graczowi (jedna próba na pytanie).
+6. **Wielki finał** – trójka z największą liczbą punktów wspina się po drabinie (start: 2, 1 i 0 szczebel). Najszybsza dobra odpowiedź: +2, dobra: +1, zła: −1. Kto pierwszy dotrze na 10. szczebel, wygrywa. Pozostali typują na telefonach zwycięzcę – trafni dostają tytuł najlepszego kibica.
 
 ## Wdrożenie na Railway
 
@@ -60,9 +61,9 @@ Drugi plik, `questions-polqa.json` (6290 pytań: 2035 łatwych, 2583 średnich, 
 
 Kolejność odpowiedzi serwer losuje w każdej grze (poza odpowiedziami liczbowymi, które zostają rosnąco), więc w pliku poprawna może stać na dowolnym miejscu.
 
-Trudność rośnie z rundami: Szybkie palce to głównie łatwe pytania, Kto pierwszy – średnie, Zakłady i Złodziej – średnie i trudne, finał – przeważnie trudne. Ustawia to pole `diff` każdej rundy w `server.js`. Trudność widać na TV (gwiazdki obok kategorii), a w Zakładach także na telefonie przed postawieniem stawki. Pytanie bez `d` liczy się jako średnie.
+Trudność rośnie z rundami: Szybkie palce to głównie łatwe pytania, Kto pierwszy – średnie, Tortownica, Zakłady i Złodziej – średnie i trudne, finał – przeważnie trudne. Ustawia to pole `diff` każdej rundy w `server.js`. Trudność widać na TV (gwiazdki obok kategorii), a w Zakładach także na telefonie przed postawieniem stawki. Pytanie bez `d` liczy się jako średnie.
 
-Jedna gra zużywa 16 pytań w rundach 1–4 i do 20 w finale. Pytania nie powtarzają się między grami – także w nowym pokoju i po restarcie serwera:
+Jedna gra zużywa 20 pytań w rundach 1–5 i do 20 w finale. Pytania nie powtarzają się między grami – także w nowym pokoju i po restarcie serwera:
 - serwer pamięta, kiedy każde pytanie ostatnio padło (we wszystkich pokojach) i zapisuje to w pliku `.history.json` (inną ścieżkę ustawia zmienna `HISTORY_FILE`; na Railway plik znika przy nowym wdrożeniu, chyba że podepniesz wolumen),
 - przeglądarka TV trzyma własną historię w localStorage i wysyła ją przy zakładaniu pokoju, więc pamięć zostaje nawet po wdrożeniu nowej wersji.
 

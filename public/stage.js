@@ -71,7 +71,7 @@ function buildCharacter(look) {
   const mouth = get('Mouth');
   const tall = (cfg.hat !== 'brak' && cfg.hat !== 'sluchawki') || cfg.hair === 'afro' ? 2.45 : 2.2;
   return {
-    root, body, head: get('Head'), mouth, mouthRotX: mouth.rotation.x, legs, tall,
+    root, body, head: get('Head'), face: get('Face'), mouth, mouthRotX: mouth.rotation.x, legs, tall,
     arms: [get('ArmR'), get('ArmL')], elbows: [get('ElbowR'), get('ElbowL')],
     eyes: [get('EyeR'), get('EyeL')], cheer: cfg.cheer
   };
@@ -144,6 +144,64 @@ function buildLadder(color, rungs) {
   return { g, steps, star, top };
 }
 
+/* ---------- Tortownica: tort, celownik i krem na twarzy ---------- */
+// Tort w foremce: biszkopt, warstwa kremu, bita śmietana dookoła i wisienka. Wierzch (krem) to lokalne +y.
+function buildCake() {
+  const g = new THREE.Group();
+  const tin = mesh(G.cyl(0.36, 0.3, 0.1, 24), new THREE.MeshStandardMaterial({ color: '#c9ced8', metalness: 0.6, roughness: 0.35 }), 0, -0.05, 0, g);
+  tin.castShadow = true;
+  mesh(G.cyl(0.33, 0.33, 0.14, 28), toon('#e3a85f'), 0, 0.07, 0, g);
+  mesh(G.cyl(0.335, 0.335, 0.03, 28), toon('#ff8fb8'), 0, 0.06, 0, g);
+  mesh(G.cyl(0.34, 0.34, 0.06, 28), toon('#fffaf0'), 0, 0.17, 0, g);
+  const dollop = new THREE.SphereGeometry(0.075, 12, 8);
+  for (let k = 0; k < 10; k++) { const a = k / 10 * TAU; mesh(dollop, toon('#fffaf0'), Math.cos(a) * 0.27, 0.215, Math.sin(a) * 0.27, g).scale.set(1, 0.8, 1); }
+  mesh(new THREE.SphereGeometry(0.16, 16, 10), toon('#fffaf0'), 0, 0.2, 0, g).scale.set(1, 0.45, 1);
+  mesh(new THREE.SphereGeometry(0.075, 14, 10), new THREE.MeshStandardMaterial({ color: '#d40f2a', roughness: 0.15, emissive: '#5a0010' }), 0, 0.29, 0, g);
+  const stem = mesh(G.cyl(0.008, 0.008, 0.12, 6), toon('#3d7a2a'), 0.03, 0.37, 0, g); stem.rotation.z = -0.4;
+  return g;
+}
+// Celownik: zawsze na wierzchu i zawsze zwrócony do kamery.
+function buildCrosshair() {
+  const g = new THREE.Group(), spin = new THREE.Group(); g.add(spin);
+  const mat = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, depthTest: false, depthWrite: false, toneMapped: false, side: THREE.DoubleSide });
+  const dark = new THREE.MeshBasicMaterial({ color: '#000000', transparent: true, opacity: 0.45, depthTest: false, depthWrite: false, side: THREE.DoubleSide });
+  const add = (geo, m, x, y, rz, parent, order) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, 0); o.rotation.z = rz; o.renderOrder = order; parent.add(o); return o; };
+  add(new THREE.RingGeometry(0.47, 0.6, 56), dark, 0, 0, 0, spin, 998);
+  add(new THREE.RingGeometry(0.5, 0.565, 56, 1, 0.12, Math.PI / 2 - 0.24), mat, 0, 0, 0, spin, 999);
+  add(new THREE.RingGeometry(0.5, 0.565, 56, 1, Math.PI / 2 + 0.12, Math.PI / 2 - 0.24), mat, 0, 0, 0, spin, 999);
+  add(new THREE.RingGeometry(0.5, 0.565, 56, 1, Math.PI + 0.12, Math.PI / 2 - 0.24), mat, 0, 0, 0, spin, 999);
+  add(new THREE.RingGeometry(0.5, 0.565, 56, 1, Math.PI * 1.5 + 0.12, Math.PI / 2 - 0.24), mat, 0, 0, 0, spin, 999);
+  for (let k = 0; k < 4; k++) {
+    const a = k * Math.PI / 2;
+    add(new THREE.PlaneGeometry(0.1, 0.32), dark, Math.cos(a) * 0.5, Math.sin(a) * 0.5, a + Math.PI / 2, g, 998);
+    add(new THREE.PlaneGeometry(0.05, 0.28), mat, Math.cos(a) * 0.5, Math.sin(a) * 0.5, a + Math.PI / 2, g, 999);
+  }
+  add(new THREE.RingGeometry(0.15, 0.185, 32), mat, 0, 0, 0, g, 999);
+  add(new THREE.CircleGeometry(0.035, 16), mat, 0, 0, 0, g, 999);
+  g.visible = false;
+  return { g, spin, mat, dark };
+}
+// Krem na twarzy: plamy na przedzie głowy i kilka zacieków. Przy ścieraniu znikają po kolei.
+const CREAM_SPOTS = [[0, 0.12, 0.2], [-0.36, 0.28, 0.17], [0.38, 0.3, 0.16], [-0.28, -0.18, 0.18], [0.3, -0.12, 0.19],
+  [0.02, -0.38, 0.17], [-0.55, -0.02, 0.13], [0.56, 0.06, 0.13], [0.12, 0.5, 0.15], [-0.14, -0.02, 0.15], [0.2, 0.18, 0.12]];
+function buildCreamMask(ch) {
+  const g = new THREE.Group(), f = ch.face, blobs = [];
+  const sx = f.scale.x * 0.6, sy = f.scale.y * 0.6, sz = f.scale.z * 0.6, n = new THREE.Vector3();
+  const ball = new THREE.SphereGeometry(1, 14, 10), drip = new THREE.CapsuleGeometry(0.045, 0.16, 4, 8);
+  CREAM_SPOTS.forEach(([dx, dy, r], k) => {
+    const dz = Math.sqrt(Math.max(0.05, 1 - dx * dx - dy * dy));
+    const b = new THREE.Group();
+    b.position.set(f.position.x + dx * sx * 1.02, f.position.y + dy * sy * 1.02, f.position.z + dz * sz * 1.02);
+    n.set(dx / sx, dy / sy, dz / sz).normalize();
+    b.lookAt(b.position.clone().add(n));
+    const m = mesh(ball, toon(k % 4 === 3 ? '#ff9fc2' : '#fffaf0'), 0, 0, 0, b); m.scale.set(r * 1.3, r * 1.15, r * 0.5); m.castShadow = false;
+    if (dy < 0 && k % 2 === 0) { const d = mesh(drip, toon('#fffaf0'), 0, -r * 0.9, r * 0.15, b); d.castShadow = false; }
+    b.scale.setScalar(0); g.add(b); blobs.push(b);
+  });
+  ch.head.add(g);
+  return { g, blobs, cur: 0, pop: 0 };
+}
+
 /* ---------- podium końcowe i trybuny dla kibiców ---------- */
 const FINISH_X = [0, -1.65, 1.65], FINISH_H = [1.1, 0.75, 0.5];
 function buildFinish() {
@@ -212,6 +270,22 @@ function pose(mood, t, ph, ctx) {
     }
     case 'wave':
       p.rx = -0.2; p.rz = 2.2 + 0.35 * s(9 * t + ph); p.re = 0; p.smile = 1; p.hz = 0.1 * s(3 * t); break;
+    case 'aim':           // trzyma tort nad ramieniem, drugą ręką celuje
+      p.rx = -2.6; p.rz = 0.35; p.re = -1.3; p.lx = -1.5; p.le = -0.05; p.lz = 0.05; p.lean = 0.05; p.hx = 0.06; p.hy = 0; p.smile = 1;
+      p.y = 0.015 * s(5 * t); break;
+    case 'cower':         // zasłania twarz i zerka zza rąk
+      p.lx = p.rx = -2.0; p.le = p.re = -1.2; p.lz = 0.42; p.rz = -0.42; p.y = -0.03; p.sq = 0.95; p.hx = 0.12;
+      p.x = 0.02 * s(17 * t + ph); p.smile = -0.4; break;
+    case 'wipe': {        // ściera krem z twarzy
+      const w = s(9 * t + ph);
+      p.lx = -2.3 - 0.18 * w; p.rx = -2.3 + 0.18 * w; p.le = -0.5 + 0.2 * w; p.re = -0.5 - 0.2 * w; p.lz = 0.36 + 0.1 * s(9 * t + ph + 1); p.rz = -0.36 - 0.1 * s(9 * t + ph + 2);
+      p.hy = 0.22 * s(5 * t + ph); p.hx = 0.08; p.smile = -0.6; p.talk = 0.3; break;
+    }
+    case 'laugh': {       // zaśmiewa się: trzyma się za brzuch i klepie w pulpit
+      const b = Math.abs(s(14 * t + ph));
+      p.y = 0.03 * b; p.lean = -0.08 + 0.05 * b; p.hx = -0.3; p.smile = 1; p.talk = 1;
+      p.lx = -0.55; p.le = -1.5; p.lz = 0.45; p.rx = -1.2 + 0.3 * b; p.re = -0.3; p.rz = 0.15; break;
+    }
   }
   if (ctx === 'ladder') {
     // na drabinie lewa ręka zawsze trzyma szczebel; prawa trzyma, chyba że postać się cieszy, macha albo myśli
@@ -266,16 +340,19 @@ export function labelHtml(p, S) {
   const ph = S.phase, t = S.round && S.round.type, fin = S.finalists || [];
   let st = '', cls = '';
   const inFinal = fin.length && (t === 'final' || ph === 'finalists');
-  if (ph === 'reveal') {
+  if (ph === 'reveal' || ph === 'aim') {
     if (inFinal && fin.includes(p.id)) { const g = p.gain; st = p.id === S.winner ? 'NA SZCZYCIE!' : g > 0 ? `+${g} ${g > 1 ? 'szczeble' : 'szczebel'}${p.id === S.fastest ? ' · najszybszy!' : ''}` : g < 0 ? '−1 szczebel' : ''; cls = g > 0 || p.id === S.winner ? 'g' : g < 0 ? 'r' : ''; }
     else if (!inFinal) {
       const g = p.gain;
       st = g > 0 ? '+' + g : g < 0 ? '−' + (-g) : (S.question && p.ans !== null && p.ans !== S.question.c ? '✗' : '');
       if (t === 'bet' && typeof p.bet === 'number') st += ` (stawka ${p.bet})`;
       cls = g > 0 ? 'g' : g < 0 || st === '✗' ? 'r' : '';
+      if (ph === 'aim' && p.id === S.thrower) { st += ' · celuje!'; cls = 'y'; }
+      if (ph === 'reveal' && p.id === S.target) st += ' · tort!';
     }
   } else if (ph === 'q') {
     if (inFinal && !fin.includes(p.id)) st = '';
+    else if (p.cream > 0 && !p.answered) { st = 'ściera krem…'; cls = 'y'; }
     else if (t === 'buzz') { st = S.holder === p.id ? 'BUZZ!' : S.out.includes(p.id) ? '✗ −250' : ''; cls = 'r'; }
     else if (S.out.includes(p.id)) { st = '✗ pudło'; cls = 'r'; }
     else { st = p.answered ? '✓ gotowe' : 'myśli…'; cls = p.answered ? 'y' : ''; }
@@ -291,7 +368,7 @@ export function labelHtml(p, S) {
 }
 
 /* ---------- scena ---------- */
-export function createStage(canvas, labelsEl) {
+export function createStage(canvas, labelsEl, hooks = {}) {
   let renderer;
   try {
     renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
@@ -380,10 +457,30 @@ export function createStage(canvas, labelsEl) {
   const confetti = new THREE.Points(confGeo, new THREE.PointsMaterial({ size: 0.12, vertexColors: true, toneMapped: false }));
   confetti.visible = false; scene.add(confetti);
 
+  const V3 = () => new THREE.Vector3();
+  // Tortownica: jeden tort w ręce/w locie, celownik i bryzgi kremu
+  const cake = buildCake(); cake.visible = false; scene.add(cake);
+  const cross = buildCrosshair(); scene.add(cross.g);
+  const SPL = 110;
+  const splGeo = new THREE.BufferGeometry();
+  const splPos = new Float32Array(SPL * 3), splVel = new Float32Array(SPL * 3), splCol = new Float32Array(SPL * 3);
+  for (let k = 0; k < SPL; k++) { const c = new THREE.Color(k % 5 === 0 ? '#ff9fc2' : k % 3 ? '#fffaf0' : '#f3dfc0'); splCol.set([c.r, c.g, c.b], k * 3); }
+  splGeo.setAttribute('position', new THREE.BufferAttribute(splPos, 3));
+  splGeo.setAttribute('color', new THREE.BufferAttribute(splCol, 3));
+  const splash = new THREE.Points(splGeo, new THREE.PointsMaterial({ size: 0.16, vertexColors: true, transparent: true, toneMapped: false }));
+  splash.visible = false; splash.frustumCulled = false; scene.add(splash);
+  // błysk przy trafieniu: biały krąg rozchodzący się od twarzy
+  const flash = new THREE.Mesh(new THREE.RingGeometry(0.2, 0.5, 40), new THREE.MeshBasicMaterial({ color: '#fffaf0', transparent: true, depthWrite: false, toneMapped: false, side: THREE.DoubleSide }));
+  flash.visible = false; scene.add(flash);
+  // Przebieg rzutu w sekundach od wybrania celu: celownik się zaciska, zamach, lot, trafienie.
+  const CK = { LOCK: 0.6, REL: 1.15, STICK: 0.45 };
+  const ck = { mode: null, t0: 0, thrower: null, target: null, fd: 0.7, p0: V3(), p1: V3(), hitDone: true, relDone: true,
+    crossPos: V3(), crossOn: 0, wander: null, wanderAt: 0, fall: null, shakeUntil: 0 };
+  const hitAt = () => ck.t0 + (CK.REL + ck.fd) * 1000;
+
   const actors = new Map();   // id gracza -> postać, pulpit, etykieta
   let layout = 'studio', hudFrac = 0.5, S = null, prevS = null, ladderN = 10, camReady = false;
   const camGoal = { pos: new THREE.Vector3(0, 3, 14), q: new THREE.Quaternion() };
-  const V3 = () => new THREE.Vector3();
 
   function makeActor(p) {
     const now = performance.now();
@@ -399,6 +496,7 @@ export function createStage(canvas, labelsEl) {
     if (a.lookKey === key) return;
     if (a.ch) { a.group.remove(a.ch.root); disposeCharacter(a.ch); a.changed = performance.now(); startFx(a, 'jump'); }
     a.ch = buildCharacter(look); a.lookKey = key; a.group.add(a.ch.root);
+    a.cream = buildCreamMask(a.ch);
   }
   function startFx(a, type, delay = 0) { a.fx = { type, t0: performance.now() + delay }; }
 
@@ -517,7 +615,7 @@ export function createStage(canvas, labelsEl) {
   function deskColor(p, S, now) {
     const ph = S.phase;
     if (ph === 'q' && S.holder === p.id) return Math.floor(now / 120) % 2 ? '#ff2a32' : '#ffffff';
-    if (ph === 'reveal') { if (p.gain > 0) return '#22c065'; if (p.gain < 0 || (S.question && p.ans !== null && p.ans !== S.question.c)) return '#ff2a32'; }
+    if (ph === 'reveal' || ph === 'aim') { if (p.gain > 0) return '#22c065'; if (p.gain < 0 || (S.question && p.ans !== null && p.ans !== S.question.c)) return '#ff2a32'; }
     if ((ph === 'q' && p.answered) || (ph === 'bet' && p.bet)) return '#ffd12a';
     if (ph === 'q' && S.out.includes(p.id)) return '#3a0a10';
     return p.color;
@@ -525,6 +623,8 @@ export function createStage(canvas, labelsEl) {
   // Na kogo patrzą pozostali: na tego, kto wcisnął buzzer, złodzieja albo zwycięzcę.
   function focusId(S) {
     if (!S) return null;
+    if (S.phase === 'aim' && S.thrower) return S.thrower;
+    if (S.phase === 'reveal' && S.target && ck.mode === 'throw') return performance.now() < hitAt() ? S.thrower : S.target;
     if (S.phase === 'q' && S.holder) return S.holder;
     if (S.phase === 'steal' && S.thief) return S.thief;
     if (S.phase === 'reveal' && S.victim) return S.victim;
@@ -546,9 +646,9 @@ export function createStage(canvas, labelsEl) {
       a.podium.panelMat.emissive.set(p.color);
       events(a, a.p, p);
       a.p = p;
-      const html = labelHtml(p, S);
-      if (html !== a.html) { a.label.innerHTML = html; a.html = html; }
     }
+    cakeState(now);
+    for (const a of actors.values()) if (seen.has(a.id)) refreshLabel(a, now);
     for (const [id, a] of actors) if (!seen.has(id)) { scene.remove(a.group); scene.remove(a.podium.g); a.label.remove(); actors.delete(id); }
 
     const t = S.round && S.round.type, fin = S.finalists || [];
@@ -587,12 +687,212 @@ export function createStage(canvas, labelsEl) {
     if (desk && S.phase === 'q' && p.answered && !prev.answered) startFx(a, 'press');
     if (desk && S.phase === 'bet' && p.bet && !prev.bet) startFx(a, 'press');
     if (desk && S.phase === 'q' && S.holder === p.id && prevS.holder !== p.id) startFx(a, 'slam');
-    if (desk && S.phase === 'reveal' && prevS.phase !== 'reveal') {
+    const shown = (S.phase === 'reveal' && prevS.phase !== 'reveal' && prevS.phase !== 'aim') || (S.phase === 'aim' && prevS.phase !== 'aim');
+    if (desk && shown) {
       const wrong = p.gain < 0 || (S.question && p.ans !== null && p.ans !== S.question.c && S.round.type !== 'thief');
       if (p.gain > 0 && S.victim !== p.id) startFx(a, 'jump', 250);
       else if (wrong && S.victim !== p.id) startFx(a, 'shake', 250);
     }
   }
+  function refreshLabel(a, now) {
+    let p = a.p;
+    if (S.phase === 'reveal' && S.target === p.id && ck.mode === 'throw' && now < hitAt()) p = { ...p, score: p.score + S.cake, gain: p.gain + S.cake };
+    const html = labelHtml(p, S);
+    if (html !== a.html) { a.label.innerHTML = html; a.html = html; }
+  }
+  // Tortownica: celowanie trwa, dopóki rzucający wybiera cel; potem jeden rzut z pełną animacją.
+  function cakeState(now) {
+    if (S.phase === 'aim' && S.thrower) {
+      if (ck.mode !== 'aim' || ck.thrower !== S.thrower) {
+        ck.mode = 'aim'; ck.thrower = S.thrower; ck.target = null; ck.wander = null; ck.wanderAt = 0; ck.hitDone = ck.relDone = true;
+        const th = actors.get(S.thrower); if (th) facePoint(th, ck.crossPos, 0.3);
+      }
+    } else if (S.phase === 'reveal' && S.target && S.thrower) {
+      if (ck.mode !== 'throw' || ck.target !== S.target) {
+        const live = prevS && prevS.phase === 'aim';
+        ck.mode = 'throw'; ck.thrower = S.thrower; ck.target = S.target;
+        ck.t0 = live ? now : now - 20000; ck.hitDone = ck.relDone = !live; ck.fall = null;
+        const th = actors.get(S.thrower), tg = actors.get(S.target);
+        ck.fd = th && tg ? clamp(0.5 + th.pos.distanceTo(tg.pos) * 0.05, 0.55, 1.0) : 0.7;
+      }
+    } else if (ck.mode) { ck.mode = null; ck.fall = null; }
+  }
+  // Środek twarzy postaci w świecie (front: jak daleko przed twarz).
+  function facePoint(a, out, front = 0.55) {
+    if (!a.ch) return out.copy(a.group.position).add(new THREE.Vector3(0, 1.9, 0));
+    a.ch.head.updateWorldMatrix(true, false);
+    return a.ch.head.localToWorld(out.set(0, 0.52, front));
+  }
+  const handPoint = (a, out) => { a.ch.elbows[1].updateWorldMatrix(true, false); return a.ch.elbows[1].localToWorld(out.set(0, -0.55, 0.05)); };
+  const UP = new THREE.Vector3(0, 1, 0), tv1 = V3(), tv2 = V3(), tq = new THREE.Quaternion();
+  // Poza rzucającego i trafionego w trakcie rzutu – nakładana wprost, bez wygładzania (ruch ma być ostry).
+  function throwOverlay(a, o, now) {
+    if (ck.mode !== 'throw' || !S) return;
+    const T = (now - ck.t0) / 1000, rel = CK.REL, h = T - rel - ck.fd;
+    if (a.id === ck.thrower && T < rel + 0.45) {
+      const wind = clamp((T - (rel - 0.5)) / 0.42, 0, 1), fwd = clamp((T - (rel - 0.08)) / 0.18, 0, 1), back = clamp((T - rel - 0.15) / 0.3, 0, 1);
+      const P = { ...o };
+      Object.assign(P, { rx: -2.6, rz: 0.35, re: -1.3, lx: -1.5, le: -0.05, lz: 0.05, lean: 0.05, smile: 1 });
+      P.rx = lerp(lerp(-2.6, -3.15, smooth(wind)), -1.35, smooth(fwd)); P.re = lerp(lerp(-1.3, -2.05, smooth(wind)), -0.05, smooth(fwd));
+      P.lean = lerp(lerp(0.05, -0.14, smooth(wind)), 0.2, smooth(fwd)); P.lx = lerp(lerp(-1.5, -1.0, wind), -0.4, fwd);
+      P.y = 0.06 * Math.sin(Math.PI * fwd); P.talk = fwd > 0 ? 1 : 0;
+      const w = 1 - smooth(back);
+      for (const k in P) o[k] = lerp(o[k], P[k], w);
+    }
+    if (a.id === ck.target && h >= 0 && h < 0.8) {
+      const k = Math.exp(-h * 5), w = Math.min(1, (0.8 - h) / 0.3);
+      const P = { ...o, hx: -0.7 * k, lean: -0.24 * k, sq: 1 - 0.12 * k, x: 0.05 * Math.sin(h * 50) * k, lx: -1.1, rx: -1.1, lz: -1.3, rz: 1.3, le: -0.2, re: -0.2, smile: -1, talk: 0.7, hz: 0.25 * Math.sin(h * 30) * k };
+      for (const key in P) o[key] = lerp(o[key], P[key], w);
+    }
+  }
+  function cakeMood(a, mood, now) {
+    if (!S || layout !== 'studio') return mood;
+    const p = a.p;
+    if (S.phase === 'aim') return a.id === S.thrower ? 'aim' : 'cower';
+    if (ck.mode === 'throw' && S.phase === 'reveal') {
+      const T = (now - ck.t0) / 1000, h = T - CK.REL - ck.fd;
+      if (a.id === ck.thrower) return T < CK.REL ? 'aim' : h < 3 ? 'laugh' : mood;
+      if (a.id === ck.target) return h < 0 ? 'cower' : 'wipe';
+      return h > 0 && h < 3.2 ? 'laugh' : mood;
+    }
+    if (p.cream > 0 && (S.phase === 'q' || S.phase === 'bet')) return 'wipe';
+    return mood;
+  }
+  // Celownik, tort w ręce, lot, trafienie, spadająca foremka i bryzgi.
+  function cakeFrame(now, dt, t) {
+    const th = ck.thrower && actors.get(ck.thrower), tg = ck.target && actors.get(ck.target);
+    const kf = r => 1 - Math.exp(-dt * r);
+    let crossWant = 0, cakeIn = null;
+    if (ck.mode === 'aim' && th && th.ch) {
+      // celownik wędruje po twarzach pozostałych graczy, z lekkim drżeniem ręki
+      const cands = [...actors.values()].filter(x => x !== th && x.ch);
+      if (cands.length && (!ck.wander || now > ck.wanderAt || !actors.has(ck.wander))) {
+        const others = cands.filter(x => x.id !== ck.wander);
+        ck.wander = (others.length ? others : cands)[Math.random() * (others.length || cands.length) | 0].id;
+        ck.wanderAt = now + 650 + Math.random() * 600;
+      }
+      const wa = ck.wander && actors.get(ck.wander);
+      if (wa) facePoint(wa, tv1, 0.3); else tv1.copy(ck.crossPos);
+      tv1.x += 0.09 * Math.sin(t * 3.1) + 0.04 * Math.sin(t * 7.3); tv1.y += 0.07 * Math.cos(t * 2.3) + 0.03 * Math.sin(t * 8.1);
+      ck.crossPos.lerp(tv1, kf(4.5));
+      crossWant = 1;
+      cross.mat.color.set('#ffffff');
+      cross.g.scale.setScalar(1.05 + 0.06 * Math.sin(t * 6));
+      cross.spin.rotation.z = t * 0.9;
+      cakeIn = 'hand';
+    } else if (ck.mode === 'throw' && th && tg && th.ch && tg.ch) {
+      const T = (now - ck.t0) / 1000, h = T - CK.REL - ck.fd;
+      // zaciśnięcie celownika na celu: szybki dojazd, zmniejszenie, czerwień i mruganie
+      facePoint(tg, tv1, 0.3);
+      const lk = clamp(T / CK.LOCK, 0, 1);
+      ck.crossPos.lerp(tv1, kf(lk < 1 ? 14 : 30));
+      const sc = h < 0 ? lerp(1.5, 0.78, smooth(lk)) + 0.12 * Math.sin(Math.PI * clamp((T - CK.LOCK) / 0.25, 0, 1)) : 0.78 + h * 3;
+      cross.g.scale.setScalar(sc);
+      cross.spin.rotation.z = lk < 1 ? T * 9 : CK.LOCK * 9 + Math.PI / 4;
+      cross.mat.color.set(T > CK.LOCK * 0.6 ? ((T * 8 | 0) % 2 || T > CK.LOCK ? '#ff2a32' : '#ffffff') : '#ffffff');
+      crossWant = h < 0 ? 1 : Math.max(0, 1 - h * 4);
+      if (T < CK.REL) cakeIn = 'hand';
+      else if (h < 0) cakeIn = 'fly';
+      else cakeIn = 'hit';
+      if (!ck.relDone && T >= CK.REL) { ck.relDone = true; handPoint(th, ck.p0); facePoint(tg, ck.p1, 0.62); hooks.onThrow && hooks.onThrow(); }
+      if (!ck.hitDone && h >= 0) { ck.hitDone = true; splatAt(tg, now); }
+      if (h > CK.STICK && ck.fall && !ck.fall.on) ck.fall.on = true;
+    }
+    // celownik: zawsze przodem do kamery
+    cross.g.visible = crossWant > 0.01;
+    if (cross.g.visible) {
+      cross.g.position.copy(ck.crossPos); cross.g.quaternion.copy(camera.quaternion);
+      cross.mat.opacity = 0.95 * crossWant; cross.dark.opacity = 0.45 * crossWant;
+    }
+    // tort
+    cake.visible = !!cakeIn;
+    if (cakeIn === 'hand' && th && th.ch) {
+      handPoint(th, cake.position);
+      tv2.copy(ck.crossPos).sub(cake.position).normalize();
+      cake.quaternion.setFromUnitVectors(UP, tv2.lerp(UP, 0.35).normalize());
+      cake.scale.setScalar(CS * th.scale);
+    } else if (cakeIn === 'fly') {
+      const T = (now - ck.t0) / 1000, s = clamp((T - CK.REL) / ck.fd, 0, 1);
+      const d = ck.p0.distanceTo(ck.p1), hgt = 0.5 + d * 0.07;
+      cake.position.lerpVectors(ck.p0, ck.p1, s); cake.position.y += hgt * 4 * s * (1 - s);
+      // wierzch tortu leci przodem, foremka lekko się kołysze
+      tv2.subVectors(ck.p1, ck.p0); tv2.y += hgt * 4 * (1 - 2 * s); tv2.normalize();
+      cake.quaternion.setFromUnitVectors(UP, tv2);
+      cake.rotateY(s * Math.PI * 2.2); cake.rotateX(0.15 * Math.sin(s * 9));
+      cake.scale.setScalar(CS * (1 + 0.12 * Math.sin(Math.PI * s)));
+    } else if (cakeIn === 'hit' && tg && tg.ch) {
+      const F = ck.fall;
+      if (F && F.on) {
+        // foremka odkleja się od twarzy i spada na pulpit
+        F.vy -= 9.8 * dt; F.p.addScaledVector(F.v, dt); F.p.y += F.vy * dt;
+        if (F.p.y < F.floor) { F.p.y = F.floor; F.vy = Math.abs(F.vy) > 1.2 ? -F.vy * 0.3 : 0; F.v.multiplyScalar(0.5); }
+        F.rot = Math.min(Math.PI, F.rot + dt * 7);
+        cake.position.copy(F.p);
+        cake.quaternion.setFromAxisAngle(new THREE.Vector3(1, 0, 0), Math.PI / 2 + F.rot * 0.5);
+        cake.visible = now - F.t0 < 2600;
+      } else {
+        facePoint(tg, cake.position, 0.66);
+        tg.ch.head.getWorldQuaternion(tq);
+        cake.quaternion.copy(tq).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), -Math.PI / 2));
+        if (!F) ck.fall = { on: false, p: cake.position.clone(), v: new THREE.Vector3(0, 0, 0.5), vy: 0.6, rot: 0, t0: now, floor: tg.deskOn ? POD_H + 0.12 : 0.05 };
+        else F.p.copy(cake.position), F.t0 = now;
+      }
+    }
+    // bryzgi
+    if (splash.visible) {
+      const age = (now - splash.userData.t0) / 1000;
+      if (age > 1.3) splash.visible = false;
+      else {
+        for (let k = 0; k < SPL; k++) {
+          splVel[k * 3 + 1] -= 9.8 * dt;
+          splPos[k * 3] += splVel[k * 3] * dt; splPos[k * 3 + 1] += splVel[k * 3 + 1] * dt; splPos[k * 3 + 2] += splVel[k * 3 + 2] * dt;
+        }
+        splGeo.attributes.position.needsUpdate = true;
+        splash.material.opacity = 1 - Math.max(0, age - 0.8) / 0.5;
+      }
+    }
+    if (flash.visible) {
+      const u = (now - flash.userData.t0) / 380;
+      if (u >= 1) flash.visible = false;
+      else { flash.quaternion.copy(camera.quaternion); flash.scale.setScalar(0.6 + 2.6 * smooth(u)); flash.material.opacity = 0.9 * (1 - u); }
+    }
+    // potrząśnięcie kamerą przy trafieniu
+    if (now < ck.shakeUntil) {
+      const k = (ck.shakeUntil - now) / 320;
+      camera.position.x += (Math.random() - 0.5) * 0.09 * k; camera.position.y += (Math.random() - 0.5) * 0.07 * k;
+    }
+  }
+  function splatAt(tg, now) {
+    facePoint(tg, tv1, 0.6);
+    for (let k = 0; k < SPL; k++) {
+      const a = Math.random() * TAU, sp = 1.2 + Math.random() * 3.2, up = Math.random();
+      splPos.set([tv1.x, tv1.y, tv1.z], k * 3);
+      splVel.set([Math.cos(a) * sp, 1.2 + up * 2.8 + Math.sin(a) * sp * 0.5, 0.6 + Math.random() * 1.6], k * 3);
+    }
+    splGeo.attributes.position.needsUpdate = true;
+    splash.visible = true; splash.userData.t0 = now;
+    flash.position.copy(tv1); flash.visible = true; flash.userData.t0 = now;
+    if (tg.cream) tg.cream.pop = 1;
+    ck.shakeUntil = now + 320;
+    tg.html = null; refreshLabel(tg, now);
+    hooks.onSplat && hooks.onSplat();
+  }
+  // Krem na twarzy: pojawia się z „plaśnięciem”, a przy ścieraniu znika plama po plamie.
+  function creamFrame(a, now, dt) {
+    const c = a.cream; if (!c || !a.p) return;
+    let want = a.p.cream || 0;
+    if (ck.mode === 'throw' && ck.target === a.id && now < hitAt()) want = 0;
+    if (S && S.phase === 'lobby') want = 0;
+    c.cur += (want - c.cur) * (1 - Math.exp(-dt * 6));
+    c.pop = Math.max(0, c.pop - dt * 2.5);
+    const n = c.blobs.length;
+    c.blobs.forEach((b, k) => {
+      const on = clamp(c.cur * n - k, 0, 1);
+      b.scale.setScalar(on * (1 + 0.35 * c.pop * Math.sin(c.pop * 9)));
+      b.visible = on > 0.01;
+    });
+  }
+
   let towerIds = '';
   function syncTowers(fin, players) {
     const key = fin.join(',') + '|' + ladderN;
@@ -634,7 +934,7 @@ export function createStage(canvas, labelsEl) {
   }
 
   /* ---------- pętla ---------- */
-  const v = new THREE.Vector3();
+  const v = new THREE.Vector3(), lc = new THREE.Vector3();
   let last = performance.now();
   function resize() {
     const w = canvas.clientWidth, h = canvas.clientHeight;
@@ -708,7 +1008,9 @@ export function createStage(canvas, labelsEl) {
       const onTop = a.ctx === 'ladder' && a.lad && a.lad.shown >= ladderN - 0.001;
       const ctx = onTop ? 'free' : a.ctx;
       if (onTop && a.p.id === S.winner) mood = CHEER[ch.cheer] === 'wave' ? 'happy' : (CHEER[ch.cheer] || 'happy');
+      mood = cakeMood(a, mood, now);
       const g = pose(mood, t, a.ph, ctx), c = a.cur;
+      if (mood === 'aim') g.rotY = clamp((ck.crossPos.x - a.pos.x) * 0.12, -0.55, 0.55);   // obraca się za celownikiem
       if (fa && fa !== a && !lf?.move) {       // pozostali odwracają głowę w stronę gracza w akcji
         const look = clamp((fa.pos.x - a.pos.x) * 0.3, -0.75, 0.75);
         g.hy = look * 0.8 + g.hy * 0.3; g.rotY += look * 0.25;
@@ -739,6 +1041,7 @@ export function createStage(canvas, labelsEl) {
           if (F.hit && u > F.hit && u < F.hit + 0.3) btnSq = 0.45 + 0.55 * smooth((u - F.hit) / 0.3);
         }
       }
+      if (ck.mode === 'throw' && (a.id === ck.thrower || a.id === ck.target)) { if (o === c) o = { ...c }; throwOverlay(a, o, now); }
       ch.body.position.set(o.x, o.y, 0); ch.body.rotation.set(o.lean, o.rotY, 0);
       const sq = o.sq, bulge = 1 + (1 - sq) * 0.6;
       ch.body.scale.set(bulge, sq, bulge);
@@ -749,6 +1052,7 @@ export function createStage(canvas, labelsEl) {
       const sm = Math.abs(o.smile), talk = o.talk * Math.abs(Math.sin(t * 15 + a.ph)), open = Math.max(Math.max(0, sm - 0.85) / 0.15, talk);
       ch.mouth.rotation.set(ch.mouthRotX, 0, o.smile >= 0 ? 0 : Math.PI);
       ch.mouth.scale.set(1 + 0.3 * open, 0.25 + 0.4 * sm + 0.6 * open, 1);
+      creamFrame(a, now, dt);
       const blink = ((t + a.ph * 3) % 4.2) < 0.12;
       ch.eyes.forEach(e => { e.scale.y = blink ? 0.08 : 1; });
       if (a.podium.g.visible && S) {
@@ -763,16 +1067,20 @@ export function createStage(canvas, labelsEl) {
       // etykieta na pulpicie, pod drabiną albo nad głową
       const L = a.lab;
       if (L) {
-        L.obj.updateMatrixWorld();
-        v.set(-L.half, L.y, L.z).applyMatrix4(L.obj.matrixWorld).project(camera);
+        // środek tabliczki w świecie; szerokość zawsze wzdłuż osi X sceny, żeby obrót postaci jej nie zwężał
+        if (L.obj === a.group) lc.set(0, L.y, L.z).multiplyScalar(a.scale).add(a.group.position);
+        else { L.obj.updateMatrixWorld(); lc.set(0, L.y, L.z).applyMatrix4(L.obj.matrixWorld); }
+        const hw = L.half * (L.obj === a.group ? a.scale : 1);
+        v.copy(lc).x -= hw; v.project(camera);
         const x0 = (v.x * 0.5 + 0.5) * W;
-        v.set(L.half, L.y, L.z).applyMatrix4(L.obj.matrixWorld).project(camera);
+        v.copy(lc).x += hw; v.project(camera);
         const x1 = (v.x * 0.5 + 0.5) * W, sy = (-v.y * 0.5 + 0.5) * H;
         a.label.style.transform = `translate(${((x0 + x1) / 2).toFixed(1)}px, ${sy.toFixed(1)}px) translate(-50%, ${L.anchor === 'center' ? '-50%' : L.anchor === 'top' ? '0' : '-100%'})`;
         a.label.style.width = Math.max(64, x1 - x0).toFixed(0) + 'px';
         a.label.style.opacity = L.obj === a.podium.g ? clamp((a.podY + 0.3) / 0.3, 0, 1) : '';
       }
     }
+    cakeFrame(now, dt, t);
     // reflektor nad graczem w akcji
     const want = fa ? 1 : 0;
     spotOn += (want - spotOn) * k * 0.6;

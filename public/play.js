@@ -72,8 +72,10 @@ function feedback(a, b) {
   if (!a) return;
   const me = (b.players.find(p => p.id === pid) || {});
   if (b.phase === 'steal' && a.phase !== 'steal' && b.thief === pid) vib([40, 40, 40]);
+  if (b.phase === 'aim' && a.phase !== 'aim' && b.thrower === pid) vib([40, 40, 40]);
   if (b.phase === 'reveal' && a.phase !== 'reveal') {
     if (b.victim === pid) vib([150, 60, 150]);
+    else if (b.target === pid) setTimeout(() => vib([250, 50, 120]), 1300);   // tort doleciał
     else if (me.gain > 0) vib(60); else if (me.gain < 0) vib([60, 40, 60]);
   }
   if (b.phase !== a.phase && ['intro', 'bet', 'finalists'].includes(b.phase)) vib(30);
@@ -109,19 +111,20 @@ function render() {
   document.body.classList.toggle('lobbyish', lobbyish);
   window.dispatchEvent(new CustomEvent('look:state', { detail: { look: me.look, visible: lobbyish } }));
 
-  // lista ofiar dla złodzieja
+  // lista celów: komu złodziej kradnie albo w kogo leci tort
   const vic = $('#victims');
-  const stealing = ph === 'steal' && S.thief === pid;
-  vic.hidden = !stealing;
-  $('#pad').hidden = stealing || lobbyish;
-  if (stealing) {
-    const key = S.players.map(p => p.id + p.score).join();
+  const stealing = ph === 'steal' && S.thief === pid, aiming = ph === 'aim' && S.thrower === pid;
+  vic.hidden = !stealing && !aiming;
+  $('#pad').hidden = stealing || aiming || lobbyish;
+  if (stealing || aiming) {
+    const key = ph + S.players.map(p => p.id + p.score).join();
     if (vic.dataset.key !== key) {
       vic.dataset.key = key;
       vic.innerHTML = S.players.filter(p => p.id !== pid).map(p => `<button data-id="${p.id}" style="background:${p.color}">${esc(p.name)} · ${p.score}</button>`).join('');
-      vic.querySelectorAll('button').forEach(b => b.onclick = () => { socket.emit('steal', b.dataset.id); vib(80); vic.querySelectorAll('button').forEach(x => x.disabled = true); });
+      vic.querySelectorAll('button').forEach(b => b.onclick = () => { socket.emit(aiming ? 'throw' : 'steal', b.dataset.id); vib(80); vic.querySelectorAll('button').forEach(x => x.disabled = true); });
     }
   } else vic.dataset.key = '';
+  cream(me, ph, lobbyish);
 
   if (ph === 'lobby') st = isVip ? `Pokój ${S.code}. Stwórz postać, a gdy wszyscy dołączą – „Zaczynamy!”` : `Pokój ${S.code}. Stwórz postać i czekaj na start…`;
   else if (ph === 'intro') st = `Runda ${S.round.no}: ${S.round.name}!`;
@@ -141,9 +144,13 @@ function render() {
     }
   } else if (ph === 'steal') {
     st = stealing ? `Komu kradniesz ${S.steal} pkt?` : `${name(S.thief)} wybiera, komu ukraść punkty…`;
+  } else if (ph === 'aim') {
+    st = aiming ? `Dobrze i najszybciej! W kogo rzucasz tortem? (−${S.cake} pkt dla trafionego)` : `${name(S.thrower)} celuje tortem… uwaga!`;
   } else if (ph === 'reveal') {
     if (inFinal && !finalist) st = S.winner ? `${name(S.winner)} na szczycie!` : 'Kibicuj!';
     else if (S.victim === pid) st = `${name(S.thief)} ukradł Ci ${S.steal} pkt!`;
+    else if (S.target === pid) st = `${name(S.thrower)} trafił Cię tortem! −${S.cake} pkt. Przy następnym pytaniu zetrzesz krem.`;
+    else if (S.thrower === pid && S.target) st = `Trafiony ${name(S.target)}! A Ty: +${me.gain}`;
     else if (inFinal) { const g = me.gain; st = S.winner === pid ? 'Jesteś na szczycie!' : g > 0 ? `Dobrze! +${g} w górę` : g < 0 ? 'Pudło! Szczebel w dół' : 'Bez zmian'; }
     else { const g = me.gain; st = g > 0 ? `Dobrze! +${g}` : g < 0 ? `Pudło! −${-g}` : myPick !== null ? 'Niestety źle' : 'Bez punktów'; }
   } else if (ph === 'q') {
@@ -157,7 +164,8 @@ function render() {
     } else if (type === 'thief' && S.out.includes(pid)) st = 'Źle – czekaj na kolejne pytanie';
     else {
       colOn = myPick === null && !me.answered;
-      st = colOn ? (type === 'thief' ? 'Odpowiedz pierwszy i kradnij!' : 'Wybierz kolor odpowiedzi!') : 'Odpowiedź wysłana';
+      st = colOn ? (type === 'thief' ? 'Odpowiedz pierwszy i kradnij!' : type === 'cake' ? 'Odpowiedz najszybciej i rzucaj tortem!' : 'Wybierz kolor odpowiedzi!') : 'Odpowiedź wysłana';
+      if (colOn && me.cream > 0) st = 'Masz krem na ekranie – zetrzyj go palcem!';
     }
   }
   const red = $('#red');
@@ -182,4 +190,57 @@ document.querySelectorAll('.cb').forEach(b => b.addEventListener('pointerdown', 
   b.classList.add('pick');
 }));
 $('#start').onclick = () => socket.emit('game:start');
+
+/* krem z tortu: plamy na pilocie, które trzeba zetrzeć palcem, zanim da się odpowiedzieć */
+const creamEl = document.createElement('div');
+creamEl.className = 'cream'; creamEl.hidden = true;
+creamEl.innerHTML = '<b class="creamtxt"></b>';
+$('#pad').appendChild(creamEl);
+let blobs = [], creamKey = '', lastSent = 1;
+function cream(me, ph, lobbyish) {
+  const show = me.cream > 0 && !lobbyish;
+  const live = show && !me.creamLock && (ph === 'q' || ph === 'bet');
+  const key = show ? qKey + '|' + (me.creamLock ? 'lock' : 'live') : '';
+  if (key !== creamKey) {
+    creamKey = key;
+    creamEl.querySelectorAll('i').forEach(b => b.remove());
+    blobs = [];
+    if (show) {
+      // plamy rozłożone po całym pilocie, część większa, część mniejsza; im mniej kremu zostało, tym mniej plam
+      const n = Math.max(3, Math.round(16 * me.cream));
+      for (let k = 0; k < n; k++) {
+        const b = document.createElement('i');
+        const sz = 26 + Math.random() * 26, x = 6 + ((k * 37) % 88) + Math.random() * 6, y = 4 + ((k * 61) % 90) + Math.random() * 4;
+        b.style.cssText = `left:${x}%;top:${y}%;width:${sz}vmin;height:${sz * (0.7 + Math.random() * 0.4)}vmin;--r:${Math.random() * 360}deg`;
+        if (k % 5 === 2) b.classList.add('pink');
+        creamEl.insertBefore(b, creamEl.firstChild);
+        blobs.push({ el: b, life: 1 });
+      }
+      lastSent = me.cream;
+    }
+  }
+  creamEl.hidden = !show;
+  creamEl.classList.toggle('live', live);
+  creamEl.querySelector('.creamtxt').textContent = live ? 'Zetrzyj krem palcem!' : 'Bęc! Tort w twarz!';
+}
+function wipeAt(x, y) {
+  if (!creamEl.classList.contains('live')) return;
+  let hit = false;
+  for (const b of blobs) {
+    if (b.life <= 0) continue;
+    const r = b.el.getBoundingClientRect();
+    const dx = (x - (r.left + r.width / 2)) / (r.width / 2 + 20), dy = (y - (r.top + r.height / 2)) / (r.height / 2 + 20);
+    if (dx * dx + dy * dy > 1) continue;
+    b.life = Math.max(0, b.life - 0.12); hit = true;
+    b.el.style.opacity = b.life; b.el.style.transform = `translate(-50%,-50%) rotate(var(--r)) scale(${0.55 + 0.45 * b.life})`;
+  }
+  if (!hit) return;
+  const left = blobs.reduce((s, b) => s + b.life, 0) / blobs.length;
+  if (left <= 0.04 || lastSent - left > 0.08) {
+    lastSent = left; socket.emit('wipe', left <= 0.04 ? 0 : left); vib(left <= 0.04 ? [30, 30, 60] : 8);
+  }
+  if (left <= 0.04) { creamEl.classList.remove('live'); creamEl.hidden = true; }
+}
+creamEl.addEventListener('pointerdown', e => { e.preventDefault(); creamEl.setPointerCapture(e.pointerId); wipeAt(e.clientX, e.clientY); });
+creamEl.addEventListener('pointermove', e => { if (e.buttons || e.pointerType === 'touch') wipeAt(e.clientX, e.clientY); });
 }

@@ -8,7 +8,11 @@ const COL = ['blue', 'orange', 'green', 'yellow'];
 let S = null, prev = null, offset = 0, joinUrl = '';
 
 /* scena 3D albo – gdy przeglądarka nie ma WebGL – zwykłe kafelki */
-const stage = createStage($('#stage'), $('#labels'));
+// Scena zgłasza moment rzutu i trafienia tortem – wtedy grają dźwięki.
+const stage = createStage($('#stage'), $('#labels'), {
+  onThrow: () => noise(.45, 500, .12, 0, 2600),
+  onSplat: () => { noise(.32, 700, .45); noise(.5, 260, .25, .03); beep(120, .18, 'sine', .18); }
+});
 if (!stage) { document.body.classList.add('flat'); }
 function drawStage() {
   if (!S) return;
@@ -28,6 +32,20 @@ function beep(f, d = .12, t = 'square', v = .08, delay = 0) {
     o.type = t; o.frequency.setValueAtTime(f, t0);
     g.gain.setValueAtTime(v, t0); g.gain.exponentialRampToValueAtTime(.001, t0 + d);
     o.connect(g).connect(ac.destination); o.start(t0); o.stop(t0 + d);
+  } catch (e) {}
+}
+// szum przez filtr: świst lecącego tortu i plaśnięcie
+function noise(d = .3, f = 800, v = .2, delay = 0, f2 = 0) {
+  if (!ac) return;
+  try {
+    const len = Math.ceil(ac.sampleRate * d), buf = ac.createBuffer(1, len, ac.sampleRate), ch = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) ch[i] = Math.random() * 2 - 1;
+    const src = ac.createBufferSource(), flt = ac.createBiquadFilter(), g = ac.createGain(), t0 = ac.currentTime + delay;
+    src.buffer = buf; flt.type = 'bandpass'; flt.Q.value = 1.2; flt.frequency.setValueAtTime(f, t0);
+    if (f2) flt.frequency.exponentialRampToValueAtTime(f2, t0 + d);
+    g.gain.setValueAtTime(v, t0); g.gain.exponentialRampToValueAtTime(.001, t0 + d);
+    src.connect(flt).connect(g).connect(ac.destination); src.start(t0);
+    if (music) music.duck(d + .2);
   } catch (e) {}
 }
 const tune = (notes, step = .14, type = 'square') => {
@@ -100,10 +118,12 @@ function sounds(a, b) {
     if (b.phase === 'bet') tune([600, 500], .12, 'triangle');
     if (b.phase === 'q') beep(880, .08, 'triangle');
     if (b.phase === 'steal') tune([300, 400, 300, 400], .1, 'sawtooth');
+    if (b.phase === 'aim') tune([196, 196, 262, 196, 196, 294], .11, 'triangle');
     if (b.phase === 'finalists') tune([262, 330, 392, 523, 392, 523, 659], .16);
     if (b.phase === 'reveal') {
       if (b.winner) tune([523, 659, 784, 1047, 784, 1047], .15);
       else if (b.victim) tune([700, 500, 300], .12, 'sawtooth');
+      else if (b.target) { if (!stage) { noise(.45, 500, .12, 0, 2600); noise(.32, 700, .45, .8); } }
       else beep(700, .25, 'triangle');
     }
     if (b.phase === 'end') tune([523, 659, 784, 1047], .18);
@@ -124,7 +144,7 @@ function render() {
   if (!S) return;
   const h = $('#hud');
   h.className = 'ph-' + S.phase;
-  const fn = { lobby: lobby, intro: intro, bet: bet, q: question, steal: question, reveal: question, finalists: finalists, end: end }[S.phase];
+  const fn = { lobby: lobby, intro: intro, bet: bet, q: question, steal: question, aim: question, reveal: question, finalists: finalists, end: end }[S.phase];
   h.innerHTML = fn ? fn() : '';
   if (S.phase === 'lobby') $('#start').onclick = () => { enableSound(); socket.emit('game:start'); };
   if (S.phase === 'end') { $('#again').onclick = () => socket.emit('game:start'); $('#lobby').onclick = () => socket.emit('game:lobby'); }
@@ -150,7 +170,7 @@ function lobby() {
     </div>`;
 }
 function intro() {
-  return `<div class="introbox"><div class="mut">Runda ${S.round.no} z 5</div><h2>${esc(S.round.name)}</h2><p>${esc(S.round.desc)}</p></div>`;
+  return `<div class="introbox"><div class="mut">Runda ${S.round.no} z ${S.rounds}</div><h2>${esc(S.round.name)}</h2><p>${esc(S.round.desc)}</p></div>`;
 }
 const LEVELS = ['', 'Łatwe', 'Średnie', 'Trudne'];
 const stars = d => (d ? `<span class="lvl l${d}" title="${LEVELS[d]}">${'★'.repeat(d)}${'☆'.repeat(3 - d)}</span>` : '');
@@ -164,16 +184,23 @@ function banner() {
   const ph = S.phase, t = S.round.type;
   if (ph === 'q' && S.holder) return `<div class="hold">${nm(byId(S.holder))} wcisnął buzzer! Odpowiada… <span id="ht"></span></div>`;
   if (ph === 'steal') return `<div class="hold thief">${nm(byId(S.thief))} odpowiada pierwszy i wybiera, komu ukraść ${S.steal} pkt… <span id="ht"></span></div>`;
+  if (ph === 'aim') return `<div class="hold cake">${nm(byId(S.thrower))} odpowiada najszybciej i celuje tortem… <span id="ht"></span></div>`;
+  if (ph === 'q' && t !== 'final') {
+    const cr = S.players.filter(p => p.cream > 0);
+    if (cr.length) return `<div class="hold cake soft">${cr.map(nm).join(', ')} najpierw ściera krem z telefonu!</div>`;
+  }
   if (ph !== 'reveal') return '';
   if (S.winner) return `<div class="hold win">${nm(byId(S.winner))} jest na szczycie!</div>`;
   if (S.victim) return `<div class="hold thief">${nm(byId(S.thief))} okrada ${nm(byId(S.victim))} z ${S.steal} pkt!</div>`;
   if (t === 'thief') return `<div class="hold">${S.thief ? `${nm(byId(S.thief))} zgarnia ${S.steal} pkt!` : 'Nikt nie odpowiedział dobrze – nikt nie kradnie.'}</div>`;
+  if (S.target) return `<div class="hold cake">${nm(byId(S.thrower))} trafia tortem ${nm(byId(S.target))}! −${S.cake} pkt</div>`;
+  if (t === 'cake') return `<div class="hold">${S.thrower ? `${nm(byId(S.thrower))} zjada tort sam – nie ma w kogo rzucić!` : 'Nikt nie odpowiedział dobrze – tort zostaje na stole.'}</div>`;
   if (t === 'final') return `<div class="hold">${S.fastest ? `Najszybszy: ${nm(byId(S.fastest))} – dwa szczeble w górę!` : 'Nikt nie odpowiedział dobrze.'}</div>`;
   return '';
 }
 function question() {
   const q = S.question; if (!q) return '';
-  const rev = S.phase === 'reveal' || S.phase === 'steal';
+  const rev = S.phase === 'reveal' || S.phase === 'steal' || S.phase === 'aim';
   const cat = q.k ? `<span class="cat">${esc(q.k)}</span>` : '';
   return `${top(`${stars(q.d)}${cat}${esc(S.label)}${S.phase === 'q' ? ' · <span id="sec">–</span> s' : ''}`)}${timer()}
     <h2 class="q">${esc(q.q)}</h2>
@@ -186,7 +213,7 @@ function question() {
 function finalists() {
   const fin = S.finalists.map(byId);
   const fans = S.players.length - fin.length;
-  return `<div class="introbox"><div class="mut">Runda 5 z 5</div><h2>Wielki finał!</h2>
+  return `<div class="introbox"><div class="mut">Runda ${S.rounds} z ${S.rounds}</div><h2>Wielki finał!</h2>
     <p>Do finału wchodzą: ${fin.map(p => `${av(p)} ${nm(p)}`).join(', ')}</p>
     ${fans ? `<p class="small">Pozostali: wybierzcie na telefonach, kto wygra. Za trafny typ – tytuł najlepszego kibica! <span class="mut">(${S.players.filter(p => p.picked).length}/${fans}) · <span id="sec">–</span> s</span></p>` : ''}
     </div>${timer()}`;
@@ -205,13 +232,13 @@ function end() {
 
 function tick() {
   if (!S) return;
-  const timed = ['q', 'bet', 'steal', 'finalists'].includes(S.phase) && S.endAt;
+  const timed = ['q', 'bet', 'steal', 'aim', 'finalists'].includes(S.phase) && S.endAt;
   const bar = $('#bar'), sec = $('#sec'), ht = $('#ht');
   if (!timed) { if (bar) bar.style.width = '0%'; return; }
   const now = Date.now() + offset, left = Math.max(0, S.endAt - now);
   const total = S.phase === 'q' ? S.round.time * 1000 : S.phase === 'finalists' ? (S.players.length > S.finalists.length ? 15000 : 8000) : 10000;
   if (bar) bar.style.width = Math.min(100, left / total * 100) + '%';
   if (sec) sec.textContent = Math.ceil(left / 1000);
-  if (ht) ht.textContent = Math.max(0, Math.ceil(((S.phase === 'steal' ? S.endAt : S.holdEnd) - now) / 1000)) + ' s';
+  if (ht) ht.textContent = Math.max(0, Math.ceil(((S.phase === 'steal' || S.phase === 'aim' ? S.endAt : S.holdEnd) - now) / 1000)) + ' s';
 }
 setInterval(tick, 100);
