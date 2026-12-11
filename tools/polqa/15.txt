@@ -95,7 +95,7 @@ T|2|Jakie święto odbywa się w oktawę Bożego Ciała w Krakowie?|Lajkonik|Juw
 G|3|W jakim województwie znajduje się Ruciane-Nida?|w warmińsko-mazurskim|w podlaskim|w pomorskim|w kujawsko-pomorskim
 K|2|Jak miała na imię główna bohaterka powieści „Wichrowe wzgórza”?|Katarzyna|Izabela|Emily|Nelly
 K|1|Kto prowadził sklep Wokulskiego?|Ignacy Rzecki|Stanisław Wokulski|Szlangbaum|Mraczewski
-N|2|Którą wielką literą alfabetu oznacza się stałą grawitacji Newtona?|G|g|K|H
+N|2|Którą wielką literą alfabetu oznacza się stałą grawitacji Newtona?|G|K|H|N
 N|1|Dekada – ile to lat?|10|100|5|1000
 G|2|W którym województwie leży Zamość?|w lubelskim|w podkarpackim|w świętokrzyskim|w małopolskim
 Q|2|Kto jest liderem i solistą zespołu Wilki?|Robert Gawliński|Robert Chojnacki|Krzysztof Cugowski|Artur Rojek

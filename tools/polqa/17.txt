@@ -1,0 +1,120 @@
+H|2|Jak w państwie krzyżackim nazywał się zarządca okręgu złożonego z jednego albo kilku zamków i przyległego terytorium?|komtur|wojewoda|kasztelan|starosta
+G|1|Do którego morza uchodzi Tamiza?|do Morza Północnego|do Morza Bałtyckiego|do Morza Irlandzkiego|do kanału La Manche
+G|1|Przez który ocean przepływa Golfsztrom?|przez Atlantyk|przez Ocean Spokojny|przez Ocean Indyjski|przez Ocean Arktyczny
+S|3|Jak z niemieckiego nazywamy żeglowanie pod wiatr?|halsowanie|fordewind|szkwał|klar
+L|2|W którym akcie prawnym określona jest stolica Polski?|w konstytucji|w kodeksie cywilnym|w ustawie o samorządzie|w statucie miasta
+N|3|Jak nazywa się przedmiot do pomiaru długości i częstotliwości fali elektromagnetycznej?|falomierz|oscyloskop|amperomierz|barometr
+G|2|Który z tych wulkanów leży w Indonezji, a nie we Włoszech?|Tambora|Etna|Wezuwiusz|Stromboli
+Y|2|Glonojady są rybami czy ślimakami?|rybami|ślimakami|płazami|skorupiakami
+E|2|Kiedy wymyślono sudoku w obecnej postaci?|w XX wieku|w starożytności|w średniowieczu|w XVIII wieku
+J|1|Mówić komuś całą prawdę, niczego nie ukrywając – to według powiedzenia grać w jakie karty?|w otwarte|w znaczone|w ciemno|w pikowe
+Y|3|Czarnogłówki to rasa których zwierząt?|owiec|kóz|krów|świń
+K|2|Z jakich wyrobów użytkowych i artystycznych zasłynął Ćmielów?|z porcelany|ze szkła|z ceramiki ludowej|z kryształów
+A|2|Czego był pełna rzeka, o której śnił kotek w wierszu Tuwima?|mleka|miodu|śmietanki|ryb
+K|2|Z którego języka pochodzi termin „surrealizm”?|z francuskiego|z włoskiego|z hiszpańskiego|z niemieckiego
+F|3|Który reżyser otrzymał trzy Oscary za najlepszy film nieanglojęzyczny?|Ingmar Bergman|Andrzej Wajda|Pedro Almodóvar|François Truffaut
+K|2|Który znany utwór polskiego oświecenia nosi podtytuł „czyli wojna Mnichów”?|Monachomachia|Antymonachomachia|Myszeidos|Pan Podstoli
+H|1|Proszę podać dokładną datę radzieckiej agresji na Polskę w czasie II wojny światowej.|17 września 1939|1 września 1939|22 czerwca 1941|17 stycznia 1945
+L|1|Na terenie którego województwa leży Kampinoski Park Narodowy?|mazowieckiego|łódzkiego|lubelskiego|podlaskiego
+Q|2|Wirtuozem którego instrumentu jest Tomasz Stańko?|trąbki|saksofonu|fortepianu|kontrabasu
+G|1|W której europejskiej stolicy znajdują się Pola Elizejskie?|w Paryżu|w Brukseli|w Rzymie|w Madrycie
+N|2|Według jakiej własności są poszeregowane pierwiastki w układzie Mendelejewa?|liczby atomowej|masy cząsteczkowej|gęstości|temperatury topnienia
+G|3|W którym wieku wybudowano Kanał Koryncki?|w XIX wieku|w XVII wieku|w XVIII wieku|w XX wieku
+H|2|W którym mieście odbywały się sądy skorupkowe (ostracyzm)?|w Atenach|w Sparcie|w Rzymie|w Koryncie
+P|1|Jak nazywa się główny program informacyjny TVP1 nadawany o 19.30?|Wiadomości|Fakty|Wydarzenia|Panorama
+S|3|W którym roku Wanda Rutkiewicz jako pierwsza Europejka zdobyła Mount Everest?|1978|1972|1984|1988
+H|2|W którym państwie znajdował się Szczecin w 1938 roku?|w Niemczech|w Polsce|w Czechosłowacji|w Danii
+Y|2|Na którym kontynencie żyje szop pracz?|w Ameryce Północnej|w Afryce|w Australii|w Azji
+S|2|Ilu zawodników liczy drużyna piłki wodnej?|7|5|6|11
+W|2|Ile gwiazd widnieje na fladze Kuby?|1|3|5|13
+J|1|Kogo według przysłowia nie należy wywoływać z lasu?|wilka|niedźwiedzia|lisa|zająca
+L|3|W jakich górach w Polsce znajdują się złoża marmuru?|w Sudetach|w Bieszczadach|w Pieninach|w Beskidach
+Y|1|Jak nazywa się drzewo z rodziny sosnowatych, które zrzuca igły na zimę?|modrzew|świerk|jodła|cis
+Q|2|Kto oprócz Mozarta i Beethovena należał do trójki klasyków wiedeńskich?|Haydn|Bach|Chopin|Händel
+A|1|Jaki kolor ma stoliczek w dziecięcej wyliczance „Entliczek pentliczek”?|czerwony|zielony|niebieski|żółty
+S|1|Jak nazywa się czterokrotny mistrz olimpijski w chodzie?|Robert Korzeniowski|Rafał Kubacki|Robert Kubica|Tomasz Majewski
+J|1|Do ilu razy sztuka według przysłowia?|do trzech|do dwóch|do czterech|do siedmiu
+A|1|Która część twarzy Pinokia zmieniała wygląd, gdy kłamał?|nos|uszy|usta|włosy
+W|1|Gibraltar jest terytorium zamorskim którego kraju?|Wielkiej Brytanii|Hiszpanii|Portugalii|Maroka
+G|2|Na którym oceanie leży wyspa Cejlon?|na Oceanie Indyjskim|na Oceanie Spokojnym|na Atlantyku|na Morzu Śródziemnym
+L|2|W którym roku otwarto pierwszy odcinek metra w Warszawie?|1995|1983|1999|2008
+K|1|W jakim języku tworzyli Horacy i Wergiliusz?|po łacinie|po grecku|po włosku|po hebrajsku
+H|2|Który król izraelski zdobył w X w. p.n.e. Jerozolimę?|Dawid|Salomon|Saul|Herod
+K|1|Kto jest autorem obrazu „Zawieszenie dzwonu Zygmunta”?|Jan Matejko|Jacek Malczewski|Józef Brandt|Juliusz Kossak
+H|3|Pludry to dawne spodnie do kolan czy do kostek?|do kolan|do kostek|do połowy łydki|do pasa
+J|3|Jak z niemieckiego nazywa się dobre wychowanie?|kindersztuba|savoir-vivre|etykieta|ogłada
+Y|1|Nosorożce są drapieżne czy roślinożerne?|roślinożerne|drapieżne|padlinożerne|wszystkożerne
+J|1|Dokończ powiedzenie: „… i główka to szkolna wymówka”.|paluszek|nosek|brzuszek|ząbek
+L|2|W którym mieście ma siedzibę klub studencki Hybrydy?|w Warszawie|w Krakowie|w Poznaniu|we Wrocławiu
+Y|1|Jaką nazwę nosi ogół drobnych organizmów wodnych unoszących się biernie w toni oceanów i mórz?|plankton|nekton|bentos|plecha
+K|2|Na szczycie której góry Kordian wygłasza swój monolog?|Mont Blanc|Giewont|Monte Rosa|Matterhorn
+F|2|„Pancernik Potiomkin” to film niemy czy dźwiękowy?|niemy|dźwiękowy|animowany|kolorowy
+W|1|Jakie obecne państwo zwane było kiedyś Związkiem Południowej Afryki?|Republika Południowej Afryki|Namibia|Zimbabwe|Botswana
+Q|3|Który pedał w fortepianie służy do przedłużania dźwięków?|prawy|lewy|środkowy|żaden
+H|1|Jak z łaciny nazywa się prawo do zerwania Sejmu przez jednego posła?|liberum veto|pacta conventa|nihil novi|habeas corpus
+H|2|Jak nazywał się pas umocnień zbudowany po I wojnie światowej w północno-wschodniej Francji?|Linia Maginota|Linia Zygfryda|Linia Mannerheima|Wał Atlantycki
+Y|2|Formikarium to pojemnik do obserwacji których zwierząt?|mrówek|pszczół|pająków|chrząszczy
+H|3|W którym roku zniesiono liberum veto?|1791|1764|1768|1793
+N|2|Ile centymetrów sześciennych mieści się w metrze sześciennym?|1 000 000|1000|10 000|100 000
+G|2|Jak nazywa się półwysep oddzielający Zatokę Meksykańską od Morza Karaibskiego?|Jukatan|Floryda|Kalifornia|Baja California
+G|1|Jaki język używany jest w Meksyku?|hiszpański|portugalski|angielski|francuski
+A|1|Jak nazywa się miasto, które według legendy mieli założyć Wars i Sawa?|Warszawa|Kraków|Gniezno|Płock
+H|3|Ile lat w USA obowiązywała prohibicja?|13|5|9|20
+Y|2|Ile pestek liczy owoc palmy daktylowej?|1|2|3|5
+N|3|Jak nazywa się najstarsze tworzywo termoplastyczne, z którego robiono klisze fotograficzne?|celuloid|bakelit|nylon|teflon
+R|1|Jak nazywa się ręczne narzędzie do ścinania trawy i zboża?|sierp|kosa|grabie|motyka
+F|1|Film „Zemsta Sithów” opowiada o Rycerzach Okrągłego Stołu czy o rycerzach Jedi?|o rycerzach Jedi|o Rycerzach Okrągłego Stołu|o templariuszach|o samurajach
+J|1|Jak nazywa się ostatnia litera alfabetu greckiego?|omega|alfa|zeta|psi
+W|2|Z ilu izb składa się rosyjski parlament?|z dwóch|z jednej|z trzech|z czterech
+R|3|Do czego służył temporalik?|do ostrzenia gęsich piór|do mierzenia czasu|do ważenia złota|do pieczętowania listów
+Q|1|Która piosenkarka wylansowała przeboje „Poker face”, „Paparazzi”?|Lady Gaga|Madonna|Rihanna|Beyoncé
+K|2|Kto jest autorem komedii politycznej pt. „Powrót posła”?|Julian Ursyn Niemcewicz|Ignacy Krasicki|Franciszek Zabłocki|Aleksander Fredro
+T|3|Z liści jakiej rośliny jest wieniec na krzyżu harcerskim?|wawrzynu (lauru)|dębu|lipy|ruty
+N|2|W którym wieku żył Grzegorz Mendel?|w XIX wieku|w XVII wieku|w XVIII wieku|w XX wieku
+H|2|Kto w XIV wieku nadał szlachcie przywilej koszycki?|Ludwik Węgierski|Kazimierz Wielki|Władysław Jagiełło|Władysław Łokietek
+K|3|Nadwornym malarzem którego angielskiego króla był Hans Holbein syn żyjący na przełomie XV i XVI wieku?|Henryka VIII|Ryszarda III|Edwarda VI|Henryka VII
+F|2|Jak nazywa się tytułowy porucznik policji grany przez Telly'ego Savalasa?|Kojak|Columbo|Kojot|Magnum
+T|2|Genesis to Księga Rodzaju czy Księga Wyjścia?|Księga Rodzaju|Księga Wyjścia|Księga Liczb|Księga Kapłańska
+C|2|Które warzywo jest podstawowym składnikiem farszu burrito?|fasola|ziemniaki|kapusta|marchew
+L|3|Który warszawski zamek jest związany z legendą o złotej kaczce?|Zamek Ostrogskich|Zamek Królewski|Zamek Ujazdowski|Zamek w Wilanowie
+L|1|Jak nazywa się melodia grana co godzinę z wieży Kościoła Mariackiego?|hejnał|kurant|capstrzyk|pobudka
+Q|2|W jakim metrum komponowane są walce?|trzy czwarte|dwie czwarte|cztery czwarte|sześć ósmych
+H|2|Jak nazywał się egiptolog, który odnalazł grób Tutenchamona?|Howard Carter|Heinrich Schliemann|Jean-François Champollion|Arthur Evans
+W|2|W którym współczesnym państwie europejskim włada król Harald V?|w Norwegii|w Szwecji|w Danii|w Belgii
+K|3|Jak brzmi nazwa tkaniny wywodząca się od stolicy Syrii?|adamaszek|muślin|tafta|kaszmir
+A|2|Z którymi górami związane są opowieści o Liczyrzepie?|z Karkonoszami|z Tatrami|z Bieszczadami|z Górami Świętokrzyskimi
+Q|2|Kto w piosence harcerskiej opowiada starodawne dzieje?|drużynowy|komendant|harcmistrz|zastępowy
+P|3|Francuski Libération to dziennik czy tygodnik?|dziennik|tygodnik|miesięcznik|kwartalnik
+W|1|Które amerykańskie miasto leży w Dystrykcie Kolumbii?|Waszyngton|Nowy Jork|Filadelfia|Boston
+K|2|Bohaterem której powieści Witolda Gombrowicza jest profesor Pimko?|Ferdydurke|Trans-Atlantyk|Kosmos|Pornografia
+S|3|W którym wieku rozegrano pierwszą Wielką Pardubicką?|w XIX wieku|w XVIII wieku|w XX wieku|w XVII wieku
+W|1|Do którego państwa należą Hawaje?|do USA|do Japonii|do Australii|do Wielkiej Brytanii
+H|1|Jak nazywa się maszyna do ścinania głów?|gilotyna|szafot|pręgierz|katownia
+Y|3|Jak po polsku nazywa się cyklamen?|fiołek alpejski|pierwiosnek|zawilec|szafirek
+J|2|Jak z francuskiego nazywamy czasopismo poświęcone modzie?|żurnal|magazyn|brukowiec|almanach
+P|3|W którym roku ukazał się pierwszy numer "Przyjaciółki", polskiego pisma kobiecego?|1948|1935|1956|1968
+T|1|Z jakiego powodu flagi państwowe opuszczane są do połowy masztu?|żałoby narodowej|święta państwowego|wyborów|złej pogody
+N|1|Woda zamarzając zwiększa czy zmniejsza swoją objętość?|zwiększa|zmniejsza|nie zmienia|zależy od soli
+H|2|Która królowa Szkocji została ścięta w 1587 roku na rozkaz Elżbiety I?|Maria Stuart|Anna Boleyn|Maria Tudor|Joanna Grey
+H|2|Jak zginął Jan Hus?|został spalony na stosie|został ścięty|zginął w bitwie|został otruty
+G|1|Na którym oceanie leży wyspa Kuba?|na Atlantyku|na Oceanie Spokojnym|na Oceanie Indyjskim|na Morzu Śródziemnym
+Y|2|Jak nazywa się postać rozwojowa owadów między larwą a postacią dojrzałą?|poczwarka|imago|gąsienica|nimfa
+W|2|Jaka waluta obowiązuje w Indiach?|rupia|jen|juan|bat
+M|1|Jak w mitologii rzymskiej nazywał się bóg wina, odpowiednik greckiego Dionizosa?|Bachus|Merkury|Neptun|Wulkan
+H|1|Który władca w 44 p.n.e. został zasztyletowany w rzymskim Senacie?|Juliusz Cezar|Oktawian August|Neron|Kaligula
+N|3|Jak nazywa się podstawowy węglowodór aromatyczny o wzorze C6H6?|benzen|metan|etanol|toluen
+C|2|Jaką nazwę noszą kluski w kształcie rombu, wykonane z jajek, mąki i ziemniaków?|kopytka|kluski śląskie|pyzy|knedle
+H|3|Jaki stopień kościelny miał Wincenty Kadłubek?|biskupa|kardynała|opata|prymasa
+J|1|Którą broń należy zakopać kończąc spór?|topór|miecz|łuk|kopię
+L|2|Która rzeka uchodzi do Wisły w Bydgoszczy?|Brda|Wda|Drwęca|Noteć
+H|3|W którym roku, nazywanym Rokiem Afryki, 17 państw Afryki uzyskało niepodległość?|1960|1945|1957|1975
+N|2|Jak nazywał się niemiecki lekarz, który odkrył prątek gruźlicy?|Robert Koch|Ludwik Pasteur|Aleksander Fleming|Rudolf Virchow
+F|2|Która aktorka zagrała główną rolę w filmie „Pożegnanie z Afryką”?|Meryl Streep|Jane Fonda|Diane Keaton|Glenn Close
+J|1|Według przysłowia kto nie jest taki straszny jak go malują?|diabeł|wilk|smok|kat
+A|1|Gdzie stała samochwała w wierszu Brzechwy?|w kącie|na stole|w oknie|pod drzwiami
+F|2|Jak nazywa się aktor grający główną rolę w filmie „Lot nad kukułczym gniazdem”?|Jack Nicholson|Robert De Niro|Al Pacino|Dustin Hoffman
+Y|1|Który znak zodiaku jest pajęczakiem?|Skorpion|Rak|Koziorożec|Strzelec
+G|2|Jak nazywa się druga najdłuższa rzeka Europy po Wołdze?|Dunaj|Ren|Dniepr|Łaba
+V|3|Jakim materiałem był pokryty walec, na którym po raz pierwszy nagrano dźwięk?|folią cynową|woskiem|papierem|gumą
+K|3|Kto był autorem przedwojennego hasła reklamowego „cukier krzepi”?|Melchior Wańkowicz|Julian Tuwim|Kornel Makuszyński|Jan Brzechwa
+N|2|Z którego kontynentu pochodzą najstarsze znane kamienne narzędzia?|z Afryki|z Azji|z Europy|z Ameryki Południowej

@@ -1,0 +1,119 @@
+S|3|Ile kategorii wagowych istnieje w sumo?|1|3|5|8
+N|2|Jaki pierwiastek ma symbol B?|bor|bar|beryl|brom
+J|1|Co jest bliższe ciału niż suknia według przysłowia?|koszula|płaszcz|skóra|kamizelka
+K|1|Kogo goniła Alicja z Krainy Czarów, kiedy wpadła do nory?|białego królika|kota z Cheshire|Kapelusznika|Królową Kier
+H|2|W którym miesiącu w Poznaniu w 1956 miał miejsce masowy protest robotników?|w czerwcu|w październiku|w grudniu|w sierpniu
+H|3|Które miasto było po pierwszym rozbiorze Polski siedzibą władz austriackich w Galicji?|Lwów|Kraków|Przemyśl|Tarnów
+O|1|Która planeta Układu Słonecznego świeci własnym światłem?|żadna|Jowisz|Wenus|Słońce
+T|1|W co została zamieniona żona Lota?|w słup soli|w kamień|w drzewo|w kozę
+H|2|Jakim terminem pochodzącym z greki nazywamy epokę kamienia łupanego?|paleolit|neolit|mezolit|eneolit
+K|3|Jak miał na imię włoski malarz Modigliani?|Amedeo|Alessandro|Antonio|Andrea
+N|2|Ile razy objętość stożka jest mniejsza od objętości walca o tej samej podstawie?|3 razy|2 razy|4 razy|π razy
+C|1|Jak nazywa się nadzienie do pierogów albo naleśników? Słowo pochodzi z języka francuskiego.|farsz|sos|panierka|bulion
+L|2|Rozwiń skrót „CBŚ”.|Centralne Biuro Śledcze|Centralne Biuro Środowiskowe|Centrum Bezpieczeństwa Śródlądowego|Centralny Bank Świętokrzyski
+T|1|Liśćmi której rośliny zakryli swoje okolice intymne Adam i Ewa?|figowca|palmy|winorośli|dębu
+S|2|Który kolarz jest dyrektorem generalnym wyścigu Tour de Pologne?|Czesław Lang|Ryszard Szurkowski|Zenon Jaskuła|Lech Piasecki
+F|1|Kto zagrał tytułową rolę w cyklu filmów o Rambo?|Sylvester Stallone|Arnold Schwarzenegger|Bruce Willis|Chuck Norris
+M|3|Z którym greckim bóstwem był utożsamiany Liber, staroitalski bóg urodzaju?|z Dionizosem|z Hermesem|z Apollinem|z Demeter
+K|2|W którym wieku urodził się barceloński architekt Antonio Gaudi?|w XIX|w XVIII|w XX|w XVII
+A|1|Czyimi siostrzeńcami byli Dyzio, Hyzio i Zyzio?|kaczora Donalda|Myszki Miki|Sknerusa McKwacza|Goofy'ego
+K|1|Który brytyjski pisarz wprowadził do literatury pojęcie Wielkiego Brata?|George Orwell|Aldous Huxley|H.G. Wells|Ray Bradbury
+T|1|Który znak zodiaku panuje na przełomie grudnia i stycznia?|Koziorożec|Strzelec|Wodnik|Ryby
+N|2|Jak nazywamy obraz powstały po rozszczepieniu światła białego na składowe o różnych długościach?|widmo|tęcza|interferencja|dyfrakcja
+H|3|Do którego roku obowiązywała tzw. Mała Konstytucja z 1947 r.?|do 1952|do 1956|do 1950|do 1989
+K|2|W którym wieku tworzył Salvador Dali?|w XX|w XIX|w XVIII|w XXI
+W|1|Z ilu kolorów składa się flaga Ukrainy?|z dwóch|z trzech|z jednego|z czterech
+H|1|Czarna flaga z czaszką i dwoma piszczelami – kto pływa pod taką banderą?|piraci|wikingowie|korsarze królewscy|marynarka wojenna
+B|1|Z którego państwa pochodzi Giorgio Armani?|z Włoch|z Francji|z Hiszpanii|z Argentyny
+Q|1|Liderem którego zespołu jest Muniek Staszczyk?|T.Love|Lady Pank|Perfect|Kult
+G|2|Jak nazywa się tatrzański szlak turystyczny, który łączy przełęcze Zawrat i Krzyżne?|Orla Perć|Droga pod Reglami|Ścieżka nad Reglami|Dolina Pięciu Stawów
+O|3|Kalipso jest księżycem której planety Układu Słonecznego?|Saturna|Jowisza|Urana|Neptuna
+K|2|W której noweli Marii Konopnickiej występowała rodzina Mostowiaków?|„Nasza szkapa”|„Dym”|„Mendel Gdański”|„Miłosierdzie gminy”
+H|3|Który z braci Grabskich był ministrem finansów?|Władysław|Stanisław|Jan|Tadeusz
+G|1|Na którym pojezierzu leży jezioro Śniardwy?|na Mazurskim|na Pomorskim|na Kaszubskim|na Suwalskim
+T|1|Jak brzmi muzułmańskie imię Boga Stworzyciela?|Allah|Jahwe|Brahma|Budda
+H|3|Jak inaczej nazywany jest gaz musztardowy?|iperyt|sarin|fosgen|cyklon B
+G|1|Które państwo zajmuje 1/8 powierzchni lądowej Ziemi i graniczy z 14 państwami na lądzie?|Rosja|Chiny|Kanada|USA
+K|2|Jak z włoskiego nazywa się łuk oparty na dwóch podporach?|arkada|kolumnada|portal|kopuła
+S|1|W którym państwie odbyły się Mistrzostwa Świata w Piłce Nożnej w 2014 roku?|w Brazylii|w RPA|w Niemczech|w Rosji
+H|2|Które państwo zajęło w 1942 r. należący do Wielkiej Brytanii Singapur?|Japonia|Niemcy|Chiny|Tajlandia
+K|2|Jak nazywał się XVIII- i XIX-wieczny malarz hiszpański obrazujący okrucieństwa wojny?|Francisco Goya|El Greco|Diego Velázquez|Bartolomé Murillo
+D|3|Jak nazywa się surowicza błona okrywająca większość narządów jamy brzusznej i miednicy?|otrzewna|opłucna|osierdzie|przepona
+H|2|W którym europejskim mieście jego najstarsza część jest otoczona przez Mury Aureliana?|w Rzymie|w Atenach|w Konstantynopolu|w Wiedniu
+H|1|Jak nazywało się indiańskie trofeum wojenne w postaci skóry z włosami zdartej z czaszki pokonanego wroga?|skalp|totem|wampum|tomahawk
+J|2|Jak z greki nazywa się przesadne przekonanie o własnej wartości, mania wielkości?|megalomania|kleptomania|egoizm|hipochondria
+J|2|Galicyzmy to zapożyczenia z którego języka?|z francuskiego|z niemieckiego|z hiszpańskiego|z włoskiego
+U|1|Co z angielskiego oznacza „Jack the Ripper”?|Kuba Rozpruwacz|Jaś Fasola|Kuba Wędrowiec|Jacek Placek
+J|1|Z którego języka pochodzi skrót LTD oznaczający spółkę z ograniczoną odpowiedzialnością?|z angielskiego|z niemieckiego|z francuskiego|z łaciny
+K|1|W którym języku Wergiliusz napisał „Eneidę”?|po łacinie|po grecku|po włosku|po hebrajsku
+K|2|Bohaterką której powieści Makuszyńskiego jest Ewa Tyszowska?|„Szaleństwa panny Ewy”|„Panna z mokrą głową”|„Awantura o Basię”|„Szatan z siódmej klasy”
+K|1|Jak według legendy arturiańskiej miała na imię żona króla Artura, ukochana rycerza Lancelota?|Ginewra|Izolda|Morgana|Elaine
+E|2|Jak ma na imię znany satyryk Laskowik?|Zenon|Zbigniew|Zdzisław|Zygmunt
+H|2|Jak nazywał się rzymski filozof, wychowawca Nerona?|Seneka Młodszy|Cyceron|Kwintylian|Marek Aureliusz
+H|2|Kto był ostatnim prezydentem Czechosłowacji?|Václav Havel|Gustáv Husák|Alexander Dubček|Václav Klaus
+U|2|Na jakim instrumencie muzycznym gra Bill Clinton?|na saksofonie|na trąbce|na gitarze|na fortepianie
+S|2|Enduro to rajd…|motocyklowy|samochodowy|rowerowy|konny
+H|2|Jak nazywał się w dawnej Grecji wysmukły dzban z pionowymi uchwytami?|amfora|kantharos|krater|kylix
+K|2|Żywot jakiego człowieka jest tytułem jednego z utworów Mikołaja Reja?|poczciwego|szczęśliwego|uczciwego|pobożnego
+K|3|W którym włoskim mieście znajduje się posąg Marka Aureliusza?|w Rzymie|we Florencji|w Wenecji|w Mediolanie
+G|1|W którym włoskim mieście znajduje się tzw. krzywa wieża, dzwonnica miejscowej katedry?|w Pizie|we Florencji|w Bolonii|w Weronie
+Q|2|Jak nazywa się garbaty błazen, bohater opery Verdiego?|Rigoletto|Falstaff|Otello|Nabucco
+C|1|Faworki…|smaży się|piecze się|gotuje się|parzy się
+A|1|Z dziejami którego miasta związana jest legenda o Złotej Kaczce?|z Warszawą|z Krakowem|z Poznaniem|z Gdańskiem
+M|2|Jak nazywała się wieszczka wyroczni Apollina?|Pytia|Kasandra|Sybilla|Hekate
+Q|3|Po którym mieście jeździły niebieskie tramwaje, o których śpiewała Maria Koterbska?|po Wrocławiu|po Krakowie|po Gdańsku|po Warszawie
+F|2|Żoną którego reżysera jest aktorka Emmanuelle Seigner?|Romana Polańskiego|Luca Bessona|Jeana-Luca Godarda|Krzysztofa Kieślowskiego
+J|2|Jak nazywa się bilard bez łuz, a także zderzenie wielu samochodów?|karambol|snooker|kolizja|pool
+H|2|Które miasto było głównym portem starożytnych Aten?|Pireus|Korynt|Megara|Sparta
+M|1|Komu wyrocznia delficka przepowiedziała, że zabije własnego ojca i poślubi matkę?|Edypowi|Tezeuszowi|Orestesowi|Perseuszowi
+W|2|Ile jest języków urzędowych na Białorusi?|2|1|3|4
+M|1|Która bogini została zrodzona z morskiej piany?|Afrodyta|Atena|Hera|Artemida
+A|2|W jakim kolorze jest kubraczek Kubusia Puchatka?|w czerwonym|w żółtym|w niebieskim|w zielonym
+H|2|„Syn Nieba” to tytuł cesarza…|Chin|Japonii|Rzymu|Persji
+J|1|Osoba wyrażająca się kolokwialnie używa języka…|potocznego|literackiego|naukowego|urzędowego
+Q|2|Grupa Pod Budą prosiła w piosence, żeby nie przenosić stolicy do którego miasta?|do Krakowa|do Łodzi|do Gniezna|do Poznania
+F|1|W którym nadmorskim mieście odbywa się Festiwal Polskich Filmów Fabularnych?|w Gdyni|w Sopocie|w Gdańsku|w Kołobrzegu
+E|1|Jak w szachach nazywa się ruch powodujący bezpośrednie zagrożenie króla?|szach|mat|pat|roszada
+J|1|Na kim według powiedzenia czapka gore?|na złodzieju|na głupcu|na kłamcy|na leniu
+H|3|Który stopień jest wyższy: pułkownik czy komandor?|są równe|pułkownik|komandor|zależy od kraju
+K|3|W której komedii Moliera na wieczerzę zaproszono posąg komandora?|w „Don Juanie”|w „Świętoszku”|w „Skąpcu”|w „Mizantropie”
+D|2|Jak nazywa się zewnętrzna warstwa półkul mózgowych?|kora mózgowa|opona twarda|móżdżek|pień mózgu
+O|1|Jutrzenka, Gwiazda Poranna – którego ciała niebieskiego dotyczą te nazwy?|Wenus|Mars|Jowisz|Merkury
+S|2|Jak nazywa się tor wyścigowy F1 w Lombardii?|Monza|Imola|Monako|Spa
+F|2|Kto w serialu „Alternatywy 4” grał żonę gospodarza domu?|Bożena Dykiel|Hanna Bedryńska|Ewa Wiśniewska|Krystyna Tkacz
+G|2|W którym mieście znajduje się fabryka Hipolita Cegielskiego?|w Poznaniu|w Ursusie|we Wrocławiu|w Gdańsku
+N|2|Jak nazywał się rosyjski fizjolog, który wprowadził termin odruchu warunkowego?|Iwan Pawłow|Dmitrij Mendelejew|Iwan Sieczenow|Lew Landau
+R|3|Jak dawniej nazywał się rozgrzany wkład do żelazka?|dusza|serce|rdzeń|żar
+Y|1|Którymi zwierzętami zajmują się ornitolodzy?|ptakami|owadami|rybami|gadami
+V|3|Co mianem „radia z lufcikiem” określił Stefan Wiechecki?|telewizor|radioodbiornik|telefon|mikrofalówkę
+T|2|Która religia dominuje w Rumunii?|prawosławie|katolicyzm|protestantyzm|islam
+M|1|Jak nazywał się król Frygii o oślich uszach?|Midas|Minos|Krezus|Tezeusz
+N|3|Który pierwiastek ma symbol W?|wolfram|wanad|itr|wapń
+G|3|Ile jest w Polsce parków narodowych?|23|13|33|43
+G|1|Jak nazywa się stolica województwa świętokrzyskiego?|Kielce|Radom|Sandomierz|Ostrowiec
+F|3|Który obiekt strategiczny mieli zdobyć bohaterowie filmu „Komandosi z Navarony”?|most|działa|port|lotnisko
+N|1|Ile wynosi suma oczek na sześciu ściankach kostki do gry?|21|18|24|36
+H|2|Jak w XII i XIII wieku nazywał się urzędnik sprawujący władzę nad zamkiem lub grodem i przyległym okręgiem?|kasztelan|wojewoda|starosta|komes
+G|1|Skąd wieje wiatr zachodni?|z zachodu|ze wschodu|z północy|z południa
+T|2|Którego dnia odbywa się tradycyjnie Barbórka?|4 grudnia|6 grudnia|1 grudnia|8 grudnia
+T|1|Synagoga jest miejscem modlitw…|Żydów|muzułmanów|protestantów|buddystów
+A|1|Jak nazywają się niebieskie ludziki z wieczorynki dla dzieci?|Smerfy|Muminki|Gumisie|Krasnale
+H|2|W którym państwie panowała królowa Katarzyna Medycejska?|we Francji|we Włoszech|w Hiszpanii|w Anglii
+G|1|Nad którą rzeką leży Płock?|nad Wisłą|nad Wartą|nad Narwią|nad Bugiem
+V|2|Aerostat to urządzenie…|lżejsze od powietrza|cięższe od powietrza|o napędzie odrzutowym|podwodne
+G|1|W jakim włoskim mieście znajduje się fontanna di Trevi?|w Rzymie|we Florencji|w Neapolu|w Mediolanie
+H|3|Jaką inwestycję dokończyła Anna Jagiellonka po śmierci Zygmunta Augusta?|most w Warszawie|Kaplicę Zygmuntowską|zamek w Niepołomicach|katedrę wileńską
+H|3|Kiedy Cypr uzyskał niepodległość?|po II wojnie światowej|przed I wojną światową|w okresie międzywojennym|w XIX wieku
+T|2|Jakiej narodowości była kobieta, którą Jezus spotkał przy studni Jakuba w Ewangelii według św. Jana?|samarytańskiej|rzymskiej|greckiej|egipskiej
+H|1|Jak miała na imię królowa Egiptu z dynastii Ptolemeuszy, która zmarła w 30 r. p.n.e.?|Kleopatra|Nefretete|Hatszepsut|Berenika
+O|3|Psy Gończe to gwiazdozbiór nieba…|północnego|południowego|równikowego|nie istnieje
+K|1|Jak nazywa się tytułowy bohater powieści Daniela Defoe, który spędza wiele lat samotnie na bezludnej wyspie?|Robinson Crusoe|Guliwer|Kapitan Nemo|Piętaszek
+N|2|Jeśli jutro powiem, że jutro będzie czwartek, to który dzień tygodnia jest dzisiaj?|wtorek|środa|poniedziałek|czwartek
+V|1|Gdzie wynaleziono papier?|w Azji|w Europie|w Afryce|w Ameryce
+K|1|Jaki kształt ma blizna na czole Harry'ego Pottera?|pioruna|gwiazdy|krzyża|księżyca
+G|3|Górski Karabach to największa enklawa ormiańska na terenie którego kraju?|Azerbejdżanu|Armenii|Gruzji|Turcji
+K|2|Kiedy odbyła się premiera „Dziadów” w reżyserii Wyspiańskiego?|w XX wieku|w XIX wieku|w XVIII wieku|w XXI wieku
+H|1|Kto miał powiedzieć: „A jednak się kręci”?|Galileusz|Kopernik|Giordano Bruno|Newton
+N|2|Jak nazywa się krótka alegoryczna opowieść i matematyczna krzywa stożkowa?|parabola|hiperbola|elipsa|alegoria
+Y|2|Jak oficjalnie nazywa się mlecz?|mniszek lekarski|podbiał|jaskier|starzec
+J|1|Kogo według przysłowia Pan Bóg strzeże?|strzeżonego|uczciwego|mądrego|odważnego
