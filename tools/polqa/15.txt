@@ -1,0 +1,117 @@
+O|2|Do oględzin której planety wysłano sondy Galileo?|Jowisza|Saturna|Marsa|Wenus
+H|2|W którym mieście zawarto w 1660 r. pokój kończący wojnę polsko-szwedzką?|w Oliwie|w Wilnie|w Andruszowie|w Sztokholmie
+H|2|Kto wygrał wojnę rosyjsko-japońską z 1904 i 1905 r.?|Japonia|Rosja|Chiny|remis
+H|3|W którym państwie od XVI wieku bito złotą monetę zwaną dublonem?|w Hiszpanii|we Francji|we Włoszech|w Portugalii
+V|3|Jaki tytuł nosi polski magazyn lotniczy założony w 1930 r, istniejący do dziś?|„Skrzydlata Polska”|„Lotnictwo”|„Skrzydła”|„Przegląd Lotniczy”
+G|3|Z czternastu ośmiotysięczników dziesięć znajduje się w Himalajach, a gdzie reszta?|w Karakorum|w Andach|w Hindukuszu|w Pamirze
+N|2|Białka są budulcem organizmów…|zwierząt i roślin|tylko zwierząt|tylko roślin|tylko grzybów
+R|2|Z ilu części składa się garsonka?|z dwóch|z trzech|z jednej|z czterech
+H|2|Kto wprowadził w USA program reform New Deal?|Franklin Delano Roosevelt|Harry Truman|Herbert Hoover|Woodrow Wilson
+G|3|Która rzeka Francji jest najdłuższa?|Loara|Rodan|Sekwana|Garonna
+Q|2|Klezmer to…|muzyk|wędrowny aktor|kupiec|nauczyciel
+L|3|Kto zaprojektował pierwszy stalowy most na Wiśle w Warszawie?|Stanisław Kierbedź|Józef Piłsudski|Stefan Bryła|Gustave Eiffel
+M|1|Który ptak, symbol wiedzy, był też symbolem Ateny?|sowa|orzeł|kruk|paw
+U|1|Kto założył Zgromadzenie Sióstr Misjonarek Miłości?|Matka Teresa z Kalkuty|Siostra Faustyna|Edyta Stein|Urszula Ledóchowska
+H|2|Jak nazywał się podczas II wojny światowej niemiecki obóz jeniecki dla oficerów?|oflag|stalag|gułag|lazaret
+K|2|Czym jest dzięcielina z „Pana Tadeusza”?|rośliną|bielizną|instrumentem|potrawą
+D|1|Jak nazywa się proces zmiany wysokości głosu u nastoletnich chłopców?|mutacja|modulacja|transpozycja|chrypka
+G|1|Nad którym morzem leży Finlandia?|nad Bałtykiem|nad Morzem Białym|nad Morzem Północnym|nad Morzem Norweskim
+C|2|Chablis to wino…|białe|czerwone|różowe|musujące
+G|1|W którym państwie znajdują się ruiny Machu Picchu?|w Peru|w Boliwii|w Chile|w Meksyku
+Q|1|Jak nazywa się polski zespół rockowy, w którym wokalistą był Artur Rojek?|Myslovitz|Coma|Hey|Kult
+F|1|Jak nazywa się aktor, odtwórca roli Neo w filmie „Matrix”?|Keanu Reeves|Laurence Fishburne|Hugo Weaving|Tom Cruise
+N|2|Co jest większe: milion milionów czy tysiąc miliardów?|są równe|milion milionów|tysiąc miliardów|nie da się porównać
+H|3|W którym mieście powstała w 1817 r. pierwsza w Polsce giełda papierów wartościowych?|w Warszawie|w Krakowie|w Gdańsku|w Poznaniu
+N|1|Ile to jest cztery podniesione do sześcianu?|64|12|16|256
+K|1|Z którego państwa pochodzi autorka książek o Muminkach?|z Finlandii|ze Szwecji|z Norwegii|z Danii
+N|2|Jak nazywa się krzywa, która jest wykresem funkcji kwadratowej?|parabola|hiperbola|prosta|sinusoida
+T|2|Jak nazywa się okres sprawowania funkcji przez papieża? Słowo pochodzi z łaciny.|pontyfikat|konklawe|kuria|nuncjatura
+U|2|W którym wieku zmarł Alfred Nobel?|w XIX|w XVIII|w XX|w XVII
+G|2|Nad którą rzeką leży Przemyśl?|nad Sanem|nad Wisłą|nad Wisłokiem|nad Dunajcem
+T|3|W którym wieku II Międzynarodówka ustanowiła 1 Maja świętem pracy?|w XIX|w XX|w XVIII|w XVII
+A|2|Bulandra, Karlik i Zeflik to postacie z baśni…|Gustawa Morcinka|braci Grimm|Andersena|Charles'a Perraulta
+K|1|Jak nazywał się autor powieści „Martwe Dusze”?|Mikołaj Gogol|Lew Tołstoj|Aleksander Puszkin|Iwan Turgieniew
+H|2|W rocznicę wyzwolenia którego obozu koncentracyjnego przypada międzynarodowy dzień pamięci o ofiarach Holocaustu?|Auschwitz-Birkenau|Majdanek|Treblinka|Dachau
+U|3|„Nasza wesoła apokalipsa” to wybór esejów polskiego filozofa. Którego?|Leszka Kołakowskiego|Tadeusza Kotarbińskiego|Józefa Tischnera|Romana Ingardena
+Z|1|Lekarz której specjalności zajmuje się leczeniem chorób serca?|kardiolog|neurolog|nefrolog|gastrolog
+V|2|Jak z francuskiego nazywa się nadwozie samochodu?|karoseria|podwozie|kokpit|zawieszenie
+F|3|Jak brzmi tytuł filmu Joanny i Krzysztofa Krauze opartego na życiu pierwszej polskiej romskiej poetki?|„Papusza”|„Plac Zbawiciela”|„Mój Nikifor”|„Dług”
+F|2|Jak nazywa się reżyser filmów „Wall Street”, „The Doors”, „Urodzeni mordercy”?|Oliver Stone|Martin Scorsese|Brian De Palma|Francis Ford Coppola
+Q|1|Czyje wesele występuję w tytule opery Mozarta?|Figara|Don Juana|Papagena|Almavivy
+R|2|Jak z niemieckiego nakrywa się rzemieślnik zajmujący się naprawą i pokrywaniem dachów?|dekarz|zdun|blacharz|cieśla
+J|2|Jak nazywa się wydział na uczelni wyższej obejmujący studia z języka i literatury Albionu?|filologia angielska|filologia germańska|filologia romańska|filologia klasyczna
+Y|1|Jak nazywa się spotykany w zbożu niebiesko kwitnący chwast?|chaber|mak|rumianek|kąkol
+Y|2|Herbicydy to środki…|chwastobójcze|owadobójcze|grzybobójcze|gryzoniobójcze
+D|1|Migrena to silny i nagły ból której części ciała?|głowy|brzucha|pleców|stawów
+P|2|Jak nazywa się aktorka, odtwórczyni roli Anny German w serialu TV?|Joanna Moro|Joanna Kulig|Agnieszka Grochowska|Magdalena Cielecka
+P|1|Jak nazywa się prawnuk królowej Elżbiety, syn księcia Williama i księżnej Kate?|Jerzy|Ludwik|Karol|Edward
+Y|2|Paź królowej to gatunek których owadów?|motyli|chrząszczy|ważek|pszczół
+S|1|Skąd wywodzi się idea Igrzysk Olimpijskich?|ze starożytnej Grecji|ze starożytnego Rzymu|z Egiptu|z Francji
+K|3|Który utwór Jana Kochanowskiego zawiera słowa: „Wy, którzy pospolitą rzeczą władacie”?|„Odprawa posłów greckich”|„Treny”|„Szachy”|„Psałterz Dawidów”
+N|2|Jak nazywa się podstawowa jednostka temperatury w układzie SI?|kelwin|stopień Celsjusza|stopień Fahrenheita|dżul
+H|3|Która broń została użyta po raz pierwszy w bitwie nad Sommą?|czołg|gaz bojowy|karabin maszynowy|samolot bojowy
+Q|2|Kto jest twórcą Listy Przebojów Programu Trzeciego?|Marek Niedźwiecki|Piotr Kaczkowski|Wojciech Mann|Tomasz Beksiński
+K|1|W wierszu Jana Brzechwy „Entliczek, pentliczek” na stoliczku był koszyczek, a w nim jabłuszko. Kto mieszkał w jabłuszku?|robaczek|ślimaczek|pajączek|biedroneczka
+V|2|Jak nazywa się wynalazca piorunochronu?|Benjamin Franklin|Thomas Edison|Alessandro Volta|Michael Faraday
+H|3|Ile mniej więcej lat panowali w Polsce Jagiellonowie?|ok. 180 lat|ok. 100 lat|ok. 250 lat|ok. 300 lat
+M|2|W jaki sposób Herakles uśmiercił lwa nemejskiego?|udusił go|zastrzelił z łuku|przebił włócznią|zrzucił ze skały
+Z|2|Dysgrafia to zaburzenie której umiejętności?|pisania|czytania|liczenia|mówienia
+H|2|W którym roku Winston Churchill po raz pierwszy został premierem?|w 1940|w 1939|w 1945|w 1951
+G|2|Gdzie leży Wołyń?|na Ukrainie|na Litwie|na Białorusi|w Rosji
+G|1|Jakie miasto jest stolicą województwa małopolskiego?|Kraków|Tarnów|Nowy Sącz|Katowice
+N|2|Ile hektarów ma kilometr kwadratowy?|100|10|1000|1000000
+H|2|W którym mieście do 1990 r. mieścił się Rząd na uchodźstwie?|w Londynie|w Paryżu|w Nowym Jorku|w Rzymie
+N|1|Jeden hektar – ile to arów?|100|10|1000|50
+Q|1|Z którego kraju pochodzi Andrea Bocelli?|z Włoch|z Hiszpanii|z Portugalii|z Francji
+M|2|Kto był twórcą rydwanu Heliosa, zbroi Aresa, strzał Erosa?|Hefajstos|Hermes|Apollo|Dedal
+K|2|Z którego państwa pochodził Remarque, autor powieści „Łuk triumfalny”?|z Niemiec|z Austrii|ze Szwajcarii|z Francji
+G|2|Które miasto jest stolicą Kolumbii?|Bogota|Caracas|Lima|Quito
+Z|1|Jak nazywamy nagły, silny ból głowy?|migrena|nerwica|anemia|arytmia
+G|2|Które państwo UE ma największą powierzchnię?|Francja|Hiszpania|Szwecja|Niemcy
+T|3|Jak nazywa się najstarsza część Talmudu?|Miszna|Gemara|Tora|Kabała
+E|2|Z którym krakowskim kabaretem był związany Piotr Skrzynecki?|z Piwnicą pod Baranami|z Kabaretem Starszych Panów|z Jamą Michalika|z Loch Camelot
+N|1|Co jest większe: √9 czy ∛27?|są równe|√9|∛27|nie da się porównać
+E|1|Jaki termin z francuskiego nosi pierwsze wystąpienie publiczne artysty?|debiut|premiera|bis|tournée
+Q|1|Jak nazywa się w piosenkach powtarzający się po każdej zwrotce fragment tekstu i melodii?|refren|zwrotka|intro|coda
+T|1|W którym mieście trasa drogi krzyżowej przebiega ulicą Via Dolorosa?|w Jerozolimie|w Rzymie|w Betlejem|w Nazarecie
+M|2|Jak miała na imię żona Agamemnona?|Klitajmestra|Penelopa|Helena|Andromacha
+G|1|W którym mieście znajduje się fontanna z siusiającym chłopcem?|w Brukseli|w Amsterdamie|w Paryżu|w Wiedniu
+U|2|Kolarz, trębacz i astronauta noszą samo nazwisko – jakie?|Armstrong|Aldrin|Gagarin|Davis
+K|2|W kim była zakochana Klara z Zemsty?|w Wacławie|w Papkinie|w Cześniku|w Rejencie
+L|2|Jak z greki nazywa się powszechny akt łaski?|amnestia|abolicja|amnezja|ekstradycja
+Q|1|Ciemną stronę którego ciała niebieskiego umieścił w swoim albumie Pink Floyd?|Księżyca|Słońca|Marsa|Ziemi
+K|3|Jak nazywał się pisarz i filozof, autora powiastki „Kubuś Fatalista i jego pan”?|Denis Diderot|Wolter|Jean-Jacques Rousseau|Montesquieu
+T|1|Który święty pomaga w znalezieniu zagubionych przedmiotów?|Antoni|Krzysztof|Józef|Florian
+Q|2|Kto śpiewa piosenkę „Eurydyki tańczące”?|Anna German|Irena Santor|Sława Przybylska|Halina Kunicka
+H|3|Jak podczas II wojny światowej nazywano polskie gazety wydawane za aprobatą okupanta?|gadzinówki|szczekaczki|bibuły|podziemne
+U|2|W którym wieku żył francuski filozof Denis Diderot?|w XVIII|w XVII|w XIX|w XVI
+G|2|Jak nazywa się stolica Wenezueli?|Caracas|Bogota|Lima|Quito
+W|1|Jak nazywa się waluta Kanady?|dolar kanadyjski|funt|euro|dolar amerykański
+J|2|Jak nazywa się dawna uprząż dla bydła, a także niewola?|jarzmo|uprząż|chomąto|kantar
+T|2|W którym wieku żyła św. Bernadetta?|w XIX|w XVIII|w XX|w XVII
+R|3|Serwantka to rodzaj…|szafy|stołu|krzesła|lampy
+C|1|Jak nazywają się ziemniaki pokrojone w paski i smażone na oleju?|frytki|placki|pyzy|kopytka
+T|2|Jakie święto odbywa się w oktawę Bożego Ciała w Krakowie?|Lajkonik|Juwenalia|Wianki|Rękawka
+G|3|W jakim województwie znajduje się Ruciane-Nida?|w warmińsko-mazurskim|w podlaskim|w pomorskim|w kujawsko-pomorskim
+K|2|Jak miała na imię główna bohaterka powieści „Wichrowe wzgórza”?|Katarzyna|Izabela|Emily|Nelly
+K|1|Kto prowadził sklep Wokulskiego?|Ignacy Rzecki|Stanisław Wokulski|Szlangbaum|Mraczewski
+N|2|Którą wielką literą alfabetu oznacza się stałą grawitacji Newtona?|G|g|K|H
+N|1|Dekada – ile to lat?|10|100|5|1000
+G|2|W którym województwie leży Zamość?|w lubelskim|w podkarpackim|w świętokrzyskim|w małopolskim
+Q|2|Kto jest liderem i solistą zespołu Wilki?|Robert Gawliński|Robert Chojnacki|Krzysztof Cugowski|Artur Rojek
+M|1|Kto w mitologii greckiej wykradł ogień bogom olimpijskim?|Prometeusz|Herakles|Hermes|Epimeteusz
+N|2|Promil – jaka to część całości?|jedna tysięczna|jedna setna|jedna dziesiąta|jedna milionowa
+H|1|Czyją żoną była Bona Sforza?|Zygmunta Starego|Zygmunta Augusta|Stefana Batorego|Jana Olbrachta
+S|3|Ile razy Mistrzostwa Świata w piłce nożnej odbywały się we Francji?|2|1|3|4
+Q|3|Fisz i Emade to twórcy muzyki współczesnej, synowie którego artysty?|Wojciecha Waglewskiego|Tomasza Stańki|Marka Grechuty|Zbigniewa Hołdysa
+A|1|Za pomocą ziaren której rośliny można zidentyfikować księżniczkę?|grochu|fasoli|kukurydzy|maku
+G|3|Który kanał łączy morze Egejskie z morzem Jońskim?|Kanał Koryncki|Kanał Sueski|Kanał Kiloński|Kanał Bosfor
+G|2|Na którym oceanie leżą Azory?|na Atlantyku|na Oceanie Indyjskim|na Pacyfiku|na Morzu Śródziemnym
+H|3|Kim dla Konrada Mazowieckiego był Leszek Biały?|bratem|ojcem|synem|wujem
+S|1|Który polski bramkarz zatrzymał Anglię?|Jan Tomaszewski|Józef Młynarczyk|Artur Boruc|Jerzy Dudek
+T|1|Jak nazywa się bożonarodzeniowa msza święta?|pasterka|roraty|rezurekcja|nieszpory
+Q|3|Jak nazywa się pieśń gondolierów?|barkarola|tarantela|serenada|kancona
+G|2|W którym państwie w delcie Padu leży miasto Ferrara?|we Włoszech|w Chorwacji|w Słowenii|w Austrii
+H|3|W którym szwajcarskim mieście ostatnie 20 lat życia spędził Jan Kalwin?|w Genewie|w Zurychu|w Bazylei|w Bernie
+H|3|W którym wieku nastąpiło pierwsze zerwanie Sejmu przez liberum veto?|w XVII|w XVI|w XVIII|w XV
+H|3|Pod jaką nazwą przeszły do historii wydarzenia we Francji w 1871 r.?|Komuna Paryska|Wiosna Ludów|Rewolucja Lipcowa|Restauracja Burbonów
