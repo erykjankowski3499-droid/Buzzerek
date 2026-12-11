@@ -197,6 +197,12 @@ function bet() {
 function banner() {
   const ph = S.phase, t = S.round.type;
   if (ph === 'q' && S.holder) return `<div class="hold">${nm(byId(S.holder))} wcisnął buzzer! Odpowiada… <span id="ht"></span></div>`;
+  if (ph === 'q' && t === 'buzz') {
+    const fs = (S.fals || []).map(byId);
+    const fl = fs.length ? `<div class="hold soft">Falstart! ${fs.map(nm).join(', ')} – bez szansy w tym pytaniu.</div>` : '';
+    if (S.type && Date.now() + offset < S.type.readyUntil) return `<div class="hold soft">Uwaga… Kto wciśnie buzzer, zanim pojawi się pytanie, robi falstart!</div>${fl}`;
+    return fl;
+  }
   if (ph === 'steal') return `<div class="hold thief">${nm(byId(S.thief))} odpowiada pierwszy i wybiera, komu ukraść ${S.steal} pkt… <span id="ht"></span></div>`;
   if (ph === 'aim') return `<div class="hold cake">${nm(byId(S.thrower))} odpowiada najszybciej i celuje tortem… <span id="ht"></span></div>`;
   if (ph === 'q' && t !== 'final') {
@@ -212,15 +218,37 @@ function banner() {
   if (t === 'final') return `<div class="hold">${S.fastest ? `Najszybszy: ${nm(byId(S.fastest))} – dwa szczeble w górę!` : 'Nikt nie odpowiedział dobrze.'}</div>`;
   return '';
 }
+// Kto pierwszy: tekst pisany literka po literce. Niewidoczna reszta trzyma układ, żeby nic nie skakało.
+const tw = (text, u) => `<span class="tw" data-u="${u}" data-t="${esc(text)}"><span></span><span class="gh">${esc(text)}</span></span>`;
+function typedUnits() {
+  const t = S && S.phase === 'q' && S.type; if (!t) return Infinity;
+  const now = Date.now() + offset;
+  return (t.acc + (t.run && now > t.run ? now - t.run : 0)) * t.cps / 1000;
+}
+function typeFrame() {
+  requestAnimationFrame(typeFrame);
+  const els = document.querySelectorAll('#hud .tw'); if (!els.length) return;
+  const n = typedUnits();
+  els.forEach(e => {
+    const t = e.dataset.t, k = Math.max(0, Math.min(t.length, Math.floor(n - +e.dataset.u)));
+    if (e.dataset.k === String(k)) return;
+    e.dataset.k = k; e.firstChild.textContent = t.slice(0, k); e.lastChild.textContent = t.slice(k);
+    const li = e.closest('li'); if (li) li.classList.toggle('pend', k === 0);
+  });
+}
+requestAnimationFrame(typeFrame);
 function question() {
   const q = S.question; if (!q) return '';
   const rev = S.phase === 'reveal' || S.phase === 'steal' || S.phase === 'aim';
   const cat = q.k ? `<span class="cat">${esc(q.k)}</span>` : '';
+  const typing = S.phase === 'q' && S.type;
+  let u = q.q.length + 14;   // musi się zgadzać z typeUnits() w server.js
   return `${top(`${stars(q.d)}${cat}${esc(S.label)}${S.phase === 'q' ? ' · <span id="sec">–</span> s' : ''}`)}${timer()}
-    <h2 class="q">${esc(q.q)}</h2>
+    <h2 class="q">${typing ? tw(q.q, 0) : esc(q.q)}</h2>
     <ol class="ans">${q.a.map((t, k) => {
       const who = rev ? S.players.filter(p => p.ans === k).map(av).join('') : '';
-      return `<li class="${rev ? (k === q.c ? 'ok' : 'dim') : ''}"><b class="dot ${COL[k]}"></b><span>${esc(t)}</span><em class="who">${who}</em></li>`;
+      const txt = typing ? tw(t, u) : esc(t); u += t.length + 6;
+      return `<li class="${rev ? (k === q.c ? 'ok' : 'dim') : typing ? 'pend' : ''}"><b class="dot ${COL[k]}"></b><span>${txt}</span><em class="who">${who}</em></li>`;
     }).join('')}</ol>
     ${banner()}`;
 }
@@ -246,11 +274,12 @@ function end() {
 
 function tick() {
   if (!S) return;
-  const timed = ['q', 'bet', 'steal', 'aim', 'finalists'].includes(S.phase) && S.endAt;
+  const paused = S.phase === 'q' && S.type && S.holder;   // Kto pierwszy: zegar stoi, gdy ktoś odpowiada
+  const timed = ['q', 'bet', 'steal', 'aim', 'finalists'].includes(S.phase) && (S.endAt || paused);
   const bar = $('#bar'), sec = $('#sec'), ht = $('#ht');
   if (!timed) { if (bar) bar.style.width = '0%'; return; }
-  const now = Date.now() + offset, left = Math.max(0, S.endAt - now);
-  const total = S.phase === 'q' ? S.round.time * 1000 : S.phase === 'finalists' ? (S.players.length > S.finalists.length ? 15000 : 8000) : 10000;
+  const now = Date.now() + offset, left = paused ? S.type.left : Math.max(0, S.endAt - now);
+  const total = S.phase === 'q' ? (S.type ? S.type.total : S.round.time * 1000) : S.phase === 'finalists' ? (S.players.length > S.finalists.length ? 15000 : 8000) : 10000;
   if (bar) bar.style.width = Math.min(100, left / total * 100) + '%';
   if (sec) sec.textContent = Math.ceil(left / 1000);
   if (ht) ht.textContent = Math.max(0, Math.ceil(((S.phase === 'steal' || S.phase === 'aim' ? S.endAt : S.holdEnd) - now) / 1000)) + ' s';

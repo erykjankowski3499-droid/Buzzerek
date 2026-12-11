@@ -8,7 +8,7 @@ Od 1 do 10 graczy. Każdy przed grą tworzy na telefonie własną postać 3D: wy
 ## Rundy
 
 1. **Szybkie palce** – pytanie dla wszystkich, 4 odpowiedzi. Liczy się poprawność i czas: 200–1000 pkt.
-2. **Kto pierwszy, ten lepszy** – czerwony buzzer. Dobrze: +500, źle: −250 i szansę ma następny.
+2. **Kto pierwszy, ten lepszy** – czerwony buzzer. Pytanie i odpowiedzi pojawiają się na TV literka po literce. Kto wciśnie buzzer, zatrzymuje pisanie (i zegar) i musi odpowiedzieć z tym, co już widać. Dobrze: +500, źle: −250 i pisanie rusza dalej dla pozostałych. Wciśnięcie w chwili „Uwaga…”, zanim pojawi się pytanie, to falstart – gracz odpada z tego pytania.
 3. **Tortownica** – pytanie dla wszystkich, jedna próba. Dobrze: +300. Najszybszy z dobrą odpowiedzią wybiera na telefonie, w kogo rzuca tortem – na TV celownik krąży po twarzach, zaciska się na celu i tort leci. Trafiony traci 200 pkt, ma krem na twarzy i przy następnym pytaniu musi najpierw zetrzeć krem palcem z ekranu telefonu.
 4. **Zakłady** – najpierw tylko kategoria; każdy stawia 100/250/500/1000 pkt. Dobrze – wygrywasz stawkę, źle – ją tracisz.
 5. **Złodziej** – kto pierwszy dobrze odpowie, kradnie 300 pkt wybranemu graczowi (jedna próba na pytanie).

@@ -29,7 +29,7 @@ const ROUNDS = [
   { type: 'fast', name: 'Szybkie palce', count: 4, time: 15, diff: [1, 1, 1, 2],
     desc: 'Pytanie dla wszystkich. Liczy się dobra odpowiedź i czas – im szybciej, tym więcej punktów.' },
   { type: 'buzz', name: 'Kto pierwszy, ten lepszy', count: 4, time: 20, diff: [1, 2, 2, 2],
-    desc: 'Wciśnij czerwony buzzer i odpowiedz. Dobrze: +500, źle: −250 i szansę ma następny.' },
+    desc: 'Pytanie pojawia się literka po literce. Wciśnij czerwony, gdy znasz odpowiedź – pisanie staje i odpowiadasz z tym, co widać. Dobrze: +500, źle: −250. Buzzer przed pytaniem to falstart!' },
   { type: 'cake', name: 'Tortownica', count: 4, time: 20, diff: [2, 2, 2, 3],
     desc: `Pytanie dla wszystkich, jedna próba. Dobrze: +${CAKE_OK}. Najszybszy z dobrą odpowiedzią rzuca tortem w wybranego gracza – trafiony traci ${CAKE_HIT} pkt, a przy następnym pytaniu musi najpierw zetrzeć krem z ekranu telefonu.` },
   { type: 'bet', name: 'Zakłady', count: 4, time: 15, diff: [2, 2, 3, 3],
@@ -129,6 +129,9 @@ function publicState(room) {
     code: room.code, phase: ph, serverNow: Date.now(),
     round: r ? { type: r.type, name: r.name, desc: r.desc, time: r.time, no: room.plan.rounds.indexOf(r) + 1 } : null, label,
     endAt: room.endAt || 0, holdEnd: room.holdEnd || 0,
+    // Kto pierwszy: postęp pisania (ms pisania przed pauzą + początek bieżącego odcinka, czas serwera)
+    type: room.rv && ph === 'q' ? { acc: room.rv.acc, run: room.rv.run, cps: BUZZ_CPS, readyUntil: room.readyUntil, total: room.qTotal, left: room.qLeft } : null,
+    fals: room.fals ? [...room.fals] : [],
     category: q && r && r.type === 'bet' ? q.k : null,
     diff: q && r ? level(q) : null,
     question: showQ ? { q: q.q, a: q.a, c: rev ? q.c : null, k: q.k, d: level(q) } : null,
@@ -215,7 +218,8 @@ function startGame(room) {
   nextQ(room);
 }
 function resetQ(room) {
-  room.ans = {}; room.gain = {}; room.out = new Set(); room.bets = {};
+  room.ans = {}; room.gain = {}; room.out = new Set(); room.fals = new Set(); room.bets = {};
+  room.readyUntil = 0; room.rv = null; room.qTotal = 0; room.qLeft = 0;
   room.holder = null; room.thief = null; room.victim = null; room.fastest = null;
   room.thrower = null; room.target = null;
   room.endAt = 0; room.holdEnd = 0;
@@ -242,8 +246,23 @@ function begin(room) {
 }
 function startQ(room) {
   clearT(room);
+  if (room.r.type === 'buzz') return startBuzzQ(room);
   room.phase = 'q'; room.endAt = Date.now() + room.r.time * 1000;
   T(room, () => reveal(room), room.r.time * 1000);
+  broadcast(room);
+}
+// Kto pierwszy: najpierw chwila „Uwaga…” (wciśnięcie wtedy to falstart), potem pytanie i odpowiedzi
+// pojawiają się literka po literce. Buzzer zatrzymuje pisanie i zegar – odpowiadasz z tym, co już widać.
+const BUZZ_READY = 1500, BUZZ_CPS = 30, BUZZ_AFTER = 8000;
+const typeUnits = q => q.q.length + 14 + q.a.reduce((s, a) => s + a.length + 6, 0);
+function startBuzzQ(room) {
+  const now = Date.now();
+  room.phase = 'q'; room.readyUntil = now + BUZZ_READY;
+  room.rv = { acc: 0, run: room.readyUntil };
+  room.qTotal = BUZZ_READY + Math.round(typeUnits(room.q) / BUZZ_CPS * 1000) + BUZZ_AFTER;
+  room.endAt = now + room.qTotal;
+  T(room, () => broadcast(room), BUZZ_READY);
+  T(room, () => reveal(room), room.qTotal);
   broadcast(room);
 }
 // Finał: trójka z największą liczbą punktów; reszta obstawia zwycięzcę.
@@ -288,7 +307,15 @@ function answerAll(room, p, k) {
 }
 function buzzIn(room, p) {
   if (room.holder || room.out.has(p.id)) return;
-  room.holder = p.id; room.holdEnd = Date.now() + 6000;
+  const now = Date.now();
+  if (now < room.readyUntil) {   // falstart: odpada z tego pytania
+    room.out.add(p.id); room.fals.add(p.id); broadcast(room); return checkDone(room);
+  }
+  // pauza: pisanie i zegar pytania stoją, dopóki gracz odpowiada
+  clearT(room);
+  room.rv.acc += Math.max(0, now - room.rv.run); room.rv.run = 0;
+  room.qLeft = Math.max(1000, room.endAt - now); room.endAt = 0;
+  room.holder = p.id; room.holdEnd = now + 6000;
   room.holdTimer = setTimeout(() => answerBuzz(room, p, -1), 6000);
   broadcast(room);
 }
@@ -298,6 +325,10 @@ function answerBuzz(room, p, k) {
   room.ans[p.id] = { a: k };
   if (k === room.q.c) { room.gain[p.id] = 500; p.score += 500; return reveal(room); }
   room.gain[p.id] = -250; p.score -= 250; room.out.add(p.id); room.holder = null; room.holdEnd = 0;
+  // pisanie i zegar ruszają dalej
+  const now = Date.now();
+  room.rv.run = Math.max(now, room.readyUntil); room.endAt = now + room.qLeft; room.qLeft = 0;
+  T(room, () => reveal(room), room.endAt - now);
   broadcast(room);
   checkDone(room);
 }

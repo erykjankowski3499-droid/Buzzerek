@@ -156,10 +156,12 @@ function render() {
     else { const g = me.gain; st = g > 0 ? `Dobrze! +${g}` : g < 0 ? `Pudło! −${-g}` : myPick !== null ? 'Niestety źle' : 'Bez punktów'; }
   } else if (ph === 'q') {
     if (type === 'buzz') {
-      if (S.out.includes(pid)) st = 'Odpadasz w tym pytaniu';
-      else if (S.holder === pid) { colOn = true; st = 'Twoja kolej – odpowiadaj!'; }
+      if ((S.fals || []).includes(pid)) st = 'Falstart! Odpadasz w tym pytaniu';
+      else if (S.out.includes(pid)) st = 'Odpadasz w tym pytaniu';
+      else if (S.holder === pid) { colOn = true; st = 'Twoja kolej – odpowiadaj z tym, co widać na TV!'; }
       else if (S.holder) st = `${name(S.holder)} odpowiada…`;
-      else { redOn = true; st = 'Wciśnij czerwony!'; }
+      // przed pytaniem buzzer wygląda tak samo – wciśnięcie to falstart
+      else { redOn = true; st = S.type && Date.now() + offset < S.type.readyUntil ? 'Uwaga… jeszcze nie! Za wcześnie = falstart' : 'Wciśnij czerwony, gdy znasz odpowiedź!'; }
     } else if (type === 'final' && !finalist) {
       st = 'Finał trwa – kibicuj na telewizorze!';
     } else if (type === 'thief' && S.out.includes(pid)) st = 'Źle – czekaj na kolejne pytanie';
