@@ -11,6 +11,12 @@ let pid = store.get('buzz_pid');
 if (!pid) { pid = Math.random().toString(36).slice(2) + Date.now().toString(36); store.set('buzz_pid', pid); }
 let joined = null;            // kod pokoju, do którego dołączyliśmy
 let S = null, myPick = null, qKey = '', offset = 0, wake = null;
+// Zegar serwera: wiadomość, która doszła najszybciej, daje najdokładniejszy pomiar – bierzemy najlepszy z ostatnich.
+const clockSamples = [];
+function clockOffset(serverNow) {
+  clockSamples.push(serverNow - Date.now()); if (clockSamples.length > 30) clockSamples.shift();
+  return Math.max(...clockSamples);
+}
 
 const params = new URLSearchParams(location.search);
 $('#code').value = (params.get('code') || store.get('buzz_code') || '').toUpperCase();
@@ -60,7 +66,7 @@ $('#leave').onclick = () => { socket.emit('player:leave'); store.del('buzz_code'
 
 socket.on('state', st => {
   if (!joined || st.code !== joined) return;
-  offset = st.serverNow - Date.now();
+  offset = clockOffset(st.serverNow);
   const prev = S; S = st;
   const key = st.label + '|' + (st.question ? st.question.q : '');
   if (key !== qKey) { qKey = key; myPick = null; }
@@ -112,17 +118,18 @@ function render() {
   document.body.classList.toggle('lobbyish', lobbyish);
   window.dispatchEvent(new CustomEvent('look:state', { detail: { look: me.look, visible: lobbyish } }));
 
-  // lista celów: komu złodziej kradnie albo w kogo leci tort
+  // lista celów: komu złodziej kradnie; tortem rzuca się czerwonym przyciskiem, gdy celownik na TV jest na kimś
   const vic = $('#victims');
   const stealing = ph === 'steal' && S.thief === pid, aiming = ph === 'aim' && S.thrower === pid;
-  vic.hidden = !stealing && !aiming;
-  $('#pad').hidden = stealing || aiming || lobbyish;
-  if (stealing || aiming) {
+  vic.hidden = !stealing;
+  $('#pad').hidden = stealing || lobbyish;
+  $('#pad').classList.toggle('throw', aiming);
+  if (stealing) {
     const key = ph + S.players.map(p => p.id + p.score).join();
     if (vic.dataset.key !== key) {
       vic.dataset.key = key;
       vic.innerHTML = S.players.filter(p => p.id !== pid).map(p => `<button data-id="${p.id}" style="background:${p.color}">${esc(p.name)} · ${p.score}</button>`).join('');
-      vic.querySelectorAll('button').forEach(b => b.onclick = () => { socket.emit(aiming ? 'throw' : 'steal', b.dataset.id); vib(80); vic.querySelectorAll('button').forEach(x => x.disabled = true); });
+      vic.querySelectorAll('button').forEach(b => b.onclick = () => { socket.emit('steal', b.dataset.id); vib(80); vic.querySelectorAll('button').forEach(x => x.disabled = true); });
     }
   } else vic.dataset.key = '';
   cream(me, ph, lobbyish);
@@ -146,12 +153,14 @@ function render() {
   } else if (ph === 'steal') {
     st = stealing ? `Komu kradniesz ${S.steal} pkt?` : `${name(S.thief)} wybiera, komu ukraść punkty…`;
   } else if (ph === 'aim') {
-    st = aiming ? `Dobrze i najszybciej! W kogo rzucasz tortem? (−${S.cake} pkt dla trafionego)` : `${name(S.thrower)} celuje tortem… uwaga!`;
+    if (aiming) { redOn = true; st = `Celownik skacze po graczach na TV – wciśnij czerwony, by rzucić! Uwaga: trafiając siebie tracisz premię i ${S.cake} pkt`; }
+    else st = `${name(S.thrower)} celuje tortem… uwaga!`;
   } else if (ph === 'reveal') {
     if (inFinal && !finalist) st = S.winner ? `${name(S.winner)} na szczycie!` : 'Kibicuj!';
     else if (S.victim === pid) st = `${name(S.thief)} kradnie Ci ${S.steal} pkt!`;
+    else if (S.target === pid && S.thrower === pid) st = `Ups! Tort we własną twarz! −${S.cake} pkt. Przy następnym pytaniu zetrzesz krem.`;
     else if (S.target === pid) st = `${name(S.thrower)} trafia Cię tortem! −${S.cake} pkt. Przy następnym pytaniu zetrzesz krem.`;
-    else if (S.thrower === pid && S.target) st = `Trafiony ${name(S.target)}! A Ty: +${me.gain}`;
+    else if (S.thrower === pid && S.target) st = `Trafienie: ${name(S.target)}! A Ty: +${me.gain}`;
     else if (inFinal) { const g = me.gain; st = S.winner === pid ? 'Jesteś na szczycie!' : g > 0 ? `Dobrze! +${g} w górę` : g < 0 ? 'Pudło! Szczebel w dół' : 'Bez zmian'; }
     else { const g = me.gain; st = g > 0 ? `Dobrze! +${g}` : g < 0 ? `Pudło! −${-g}` : myPick !== null ? 'Niestety źle' : 'Bez punktów'; }
   } else if (ph === 'q') {
@@ -179,7 +188,11 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 
 $('#red').addEventListener('pointerdown', e => {
   e.preventDefault(); if ($('#red').disabled) return;
-  socket.emit('press', 'red'); vib(80);
+  if (S && S.phase === 'aim' && S.thrower === pid && S.aim) {
+    // rzut tortem: wysyłamy, na kim był celownik w chwili wciśnięcia (ten sam rachunek co na TV)
+    const a = S.aim, t = Date.now() + offset;
+    socket.emit('throw', a.order[(a.start + Math.max(0, Math.floor((t - a.t0) / a.step))) % a.order.length]); vib([40, 30, 120]);
+  } else { socket.emit('press', 'red'); vib(80); }
   $('#red').disabled = true; $('#red').classList.remove('live');
 });
 document.querySelectorAll('.cb').forEach(b => b.addEventListener('pointerdown', e => {

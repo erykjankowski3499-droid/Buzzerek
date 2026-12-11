@@ -31,7 +31,7 @@ const ROUNDS = [
   { type: 'buzz', name: 'Kto pierwszy, ten lepszy', count: 4, time: 20, diff: [1, 2, 2, 2],
     desc: 'Odpowiedzi pojawiają się literka po literce. Wciśnij czerwony, gdy znasz odpowiedź – pisanie staje i odpowiadasz z tym, co widać. Dobrze: +500, źle: −250 i szansę ma następny.' },
   { type: 'cake', name: 'Tortownica', count: 4, time: 20, diff: [2, 2, 2, 3],
-    desc: `Pytanie dla wszystkich, jedna próba. Dobrze: +${CAKE_OK}. Najszybszy z dobrą odpowiedzią rzuca tortem w wybranego gracza – trafiony traci ${CAKE_HIT} pkt, a przy następnym pytaniu musi najpierw zetrzeć krem z ekranu telefonu.` },
+    desc: `Pytanie dla wszystkich, jedna próba. Dobrze: +${CAKE_OK}. Najszybszy z dobrą odpowiedzią rzuca tortem: celownik skacze po graczach, a rzut to czerwony przycisk – uwaga, można trafić siebie! Trafiony traci ${CAKE_HIT} pkt, a przy następnym pytaniu musi najpierw zetrzeć krem z ekranu telefonu.` },
   { type: 'bet', name: 'Zakłady', count: 4, time: 15, diff: [2, 2, 3, 3],
     desc: 'Najpierw widzisz tylko kategorię. Postaw 100, 250, 500 albo 1000 punktów. Dobrze – wygrywasz stawkę, źle – ją tracisz.' },
   { type: 'thief', name: 'Złodziej', count: 4, time: 20, diff: [2, 3, 2, 3],
@@ -149,7 +149,7 @@ function publicState(room) {
     vip: list(room)[0] ? list(room)[0].id : null,
     holder: room.holder || null, out: room.out ? [...room.out] : [],
     thief: room.thief || null, victim: room.victim || null, fastest: room.fastest || null,
-    thrower: room.thrower || null, target: room.target || null, cake: CAKE_HIT, rounds: room.plan.rounds.length,
+    thrower: room.thrower || null, target: room.target || null, aim: ph === 'aim' ? room.aim : null, cake: CAKE_HIT, rounds: room.plan.rounds.length,
     settings: { len: room.set.len, off: room.set.off, minutes: buildPlan(room.set).minutes, questions: buildPlan(room.set).rounds.reduce((s, r) => s + r.count, 0) },
     allRounds: ALL_ROUNDS, lengths: LENGTH_LIST,
     finalists: room.finalists, winner: room.winner, fans: ph === 'end' ? room.fans : [],
@@ -221,7 +221,7 @@ function resetQ(room) {
   room.ans = {}; room.gain = {}; room.out = new Set(); room.bets = {};
   room.rv = null; room.qTotal = 0; room.qLeft = 0;
   room.holder = null; room.thief = null; room.victim = null; room.fastest = null;
-  room.thrower = null; room.target = null;
+  room.thrower = null; room.target = null; room.aim = null;
   room.endAt = 0; room.holdEnd = 0;
 }
 function nextQ(room) {
@@ -383,18 +383,32 @@ function revealCake(room) {
   const good = Object.entries(room.ans).filter(([, x]) => x.a === c).sort((a, b) => a[1].t - b[1].t).map(([id]) => id);
   for (const id of good) { const p = room.players.get(id); if (p) { room.gain[id] = CAKE_OK; p.score += CAKE_OK; } }
   room.thrower = good[0] || null;
-  const targets = list(room).filter(x => x.id !== room.thrower);
-  if (!room.thrower || !targets.length) return showReveal(room);
-  room.phase = 'aim'; room.endAt = Date.now() + 10000;
+  if (!room.thrower) return showReveal(room);
+  // Celownik skacze po kolei po wszystkich graczach – także po rzucającym. Rzut: czerwony przycisk.
+  const now = Date.now();
+  const order = list(room).filter(x => x.connected || x.id === room.thrower).map(x => x.id);
+  room.aim = { order, start: Math.random() * order.length | 0, t0: now + AIM_DELAY, step: AIM_STEP };
+  room.phase = 'aim'; room.endAt = now + AIM_TIME;
   broadcast(room);
-  // Rzucający się nie zdecydował – tort leci w lidera.
-  T(room, () => doThrow(room, targets.slice().sort((a, b) => b.score - a.score)[0].id), 10000);
+  // Rzucający się nie zdecydował – tort leci tam, gdzie akurat jest celownik.
+  T(room, () => doThrow(room, aimAt(room.aim, Date.now())), AIM_TIME);
+}
+const AIM_STEP = 520, AIM_DELAY = 400, AIM_TIME = 10000;
+const aimAt = (a, t) => a.order[(a.start + Math.max(0, Math.floor((t - a.t0) / a.step))) % a.order.length];
+// Telefon podaje, kogo widział pod celownikiem; serwer przyjmuje to, jeśli celownik był tam przed chwilą
+// (opóźnienie sieci), inaczej liczy się bieżąca pozycja.
+function aimTarget(room, claimed) {
+  const now = Date.now();
+  for (let d = 0; d <= 400; d += 20) if (aimAt(room.aim, now - d) === claimed) return claimed;
+  return aimAt(room.aim, now);
 }
 function doThrow(room, tid) {
   const t = room.players.get(tid);
-  if (room.phase !== 'aim' || !t || t.id === room.thrower) return;
+  if (room.phase !== 'aim' || !t) return;   // można trafić też siebie
   clearT(room);
   room.target = t.id;
+  // tort we własną twarz: przepada też premia za dobrą odpowiedź – zostaje sama kara
+  if (t.id === room.thrower && room.gain[t.id] > 0) { t.score -= room.gain[t.id]; room.gain[t.id] = 0; }
   t.score -= CAKE_HIT; room.gain[t.id] = (room.gain[t.id] || 0) - CAKE_HIT;
   t.cream = 1; t.creamQ = room.i + 1;
   showReveal(room, 8000);   // dłużej: celownik, lot tortu, trafienie i śmiech studia
@@ -442,6 +456,7 @@ function press(room, p, btn) {
   const type = room.r.type, ph = room.phase;
   if (btn === 'red') {
     if (ph === 'q' && type === 'buzz') buzzIn(room, p);
+    if (ph === 'aim' && room.thrower === p.id) doThrow(room, aimAt(room.aim, Date.now()));
     return;
   }
   const k = Number(btn);
@@ -574,7 +589,7 @@ io.on('connection', raw => {
   });
   socket.on('throw', tid => {
     const [room, p] = me(); if (!p || room.phase !== 'aim' || room.thrower !== p.id) return;
-    doThrow(room, String(tid));
+    doThrow(room, aimTarget(room, String(tid)));
   });
   // Trafiony ściera krem z ekranu telefonu – TV pokazuje, ile kremu zostało mu na twarzy.
   socket.on('wipe', v => {

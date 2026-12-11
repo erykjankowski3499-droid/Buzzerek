@@ -6,11 +6,18 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const COL = ['blue', 'orange', 'green', 'yellow'];
 let S = null, prev = null, offset = 0, joinUrl = '';
+// Zegar serwera: wiadomość, która doszła najszybciej, daje najdokładniejszy pomiar – bierzemy najlepszy z ostatnich.
+const clockSamples = [];
+function clockOffset(serverNow) {
+  clockSamples.push(serverNow - Date.now()); if (clockSamples.length > 30) clockSamples.shift();
+  return Math.max(...clockSamples);
+}
 
 /* scena 3D albo – gdy przeglądarka nie ma WebGL – zwykłe kafelki */
 // Scena zgłasza moment rzutu i trafienia tortem – wtedy grają dźwięki.
 const stage = createStage($('#stage'), $('#labels'), {
   onThrow: () => noise(.45, 500, .12, 0, 2600),
+  onAimStep: () => beep(1250, .035, 'square', .045),
   onSplat: () => { noise(.32, 700, .45); noise(.5, 260, .25, .03); beep(120, .18, 'sine', .18); }
 });
 if (!stage) { document.body.classList.add('flat'); }
@@ -19,7 +26,7 @@ function drawStage() {
   const hud = $('#hud').getBoundingClientRect();
   const frac = Math.min(0.7, (hud.bottom + 12) / window.innerHeight);
   if (stage) stage.update(S, frac);
-  else $('#labels').innerHTML = S.players.map(p => `<div class="plate">${labelHtml(p, S)}</div>`).join('');
+  else $('#labels').innerHTML = S.players.map(p => `<div class="plate" data-id="${p.id}">${labelHtml(p, S)}</div>`).join('');
 }
 window.addEventListener('resize', drawStage);
 
@@ -103,7 +110,7 @@ async function setJoinUrl(code) {
 }
 
 socket.on('state', st => {
-  offset = st.serverNow - Date.now();
+  offset = clockOffset(st.serverNow);
   prev = S; S = st;
   if (music) music.setMood(moodForState(S));
   sounds(prev, S);
@@ -198,7 +205,7 @@ function banner() {
   const ph = S.phase, t = S.round.type;
   if (ph === 'q' && S.holder) return `<div class="hold">Buzzer! Odpowiada ${nm(byId(S.holder))}… <span id="ht"></span></div>`;
   if (ph === 'steal') return `<div class="hold thief">${nm(byId(S.thief))} odpowiada pierwszy i wybiera, komu ukraść ${S.steal} pkt… <span id="ht"></span></div>`;
-  if (ph === 'aim') return `<div class="hold cake">${nm(byId(S.thrower))} odpowiada najszybciej i celuje tortem… <span id="ht"></span></div>`;
+  if (ph === 'aim') return `<div class="hold cake">${nm(byId(S.thrower))} ma tort! Celownik skacze – rzut czerwonym przyciskiem… <span id="ht"></span></div>`;
   if (ph === 'q' && t !== 'final') {
     const cr = S.players.filter(p => p.cream > 0);
     if (cr.length) return `<div class="hold cake soft">${cr.map(nm).join(', ')} najpierw ściera krem z telefonu!</div>`;
@@ -207,6 +214,7 @@ function banner() {
   if (S.winner) return `<div class="hold win">${nm(byId(S.winner))} jest na szczycie!</div>`;
   if (S.victim) return `<div class="hold thief">${nm(byId(S.thief))} okrada ${nm(byId(S.victim))} z ${S.steal} pkt!</div>`;
   if (t === 'thief') return `<div class="hold">${S.thief ? `${nm(byId(S.thief))} zgarnia ${S.steal} pkt!` : 'Nikt nie odpowiedział dobrze – nikt nie kradnie.'}</div>`;
+  if (S.target && S.target === S.thrower) return `<div class="hold cake">Ups! ${nm(byId(S.thrower))} trafia tortem we własną twarz! −${S.cake} pkt</div>`;
   if (S.target) return `<div class="hold cake">${nm(byId(S.thrower))} trafia tortem ${nm(byId(S.target))}! −${S.cake} pkt</div>`;
   if (t === 'cake') return `<div class="hold">${S.thrower ? `${nm(byId(S.thrower))} zjada tort – nie ma w kogo rzucić!` : 'Nikt nie odpowiedział dobrze – tort zostaje na stole.'}</div>`;
   if (t === 'final') return `<div class="hold">${S.fastest ? `Najszybszy: ${nm(byId(S.fastest))} – dwa szczeble w górę!` : 'Nikt nie odpowiedział dobrze.'}</div>`;
@@ -268,6 +276,10 @@ function end() {
 
 function tick() {
   if (!S) return;
+  if (!stage && S.phase === 'aim' && S.aim) {   // bez 3D: celownik to podświetlony kafelek
+    const a = S.aim, n = Math.max(0, Math.floor((Date.now() + offset - a.t0) / a.step)), id = a.order[(a.start + n) % a.order.length];
+    document.querySelectorAll('#labels .plate').forEach(el => el.classList.toggle('aimed', el.dataset.id === id));
+  }
   const paused = S.phase === 'q' && S.type && S.holder;   // Kto pierwszy: zegar stoi, gdy ktoś odpowiada
   const timed = ['q', 'bet', 'steal', 'aim', 'finalists'].includes(S.phase) && (S.endAt || paused);
   const bar = $('#bar'), sec = $('#sec'), ht = $('#ht');

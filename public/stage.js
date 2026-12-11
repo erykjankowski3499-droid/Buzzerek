@@ -479,6 +479,7 @@ export function createStage(canvas, labelsEl, hooks = {}) {
   const hitAt = () => ck.t0 + (CK.REL + ck.fd) * 1000;
 
   const actors = new Map();   // id gracza -> postać, pulpit, etykieta
+  let srvOff = 0; const offSamples = [];   // zegar serwera (najlepszy z ostatnich pomiarów) względem tej przeglądarki (celownik w Tortownicy)
   let layout = 'studio', hudFrac = 0.5, S = null, prevS = null, ladderN = 10, camReady = false;
   const camGoal = { pos: new THREE.Vector3(0, 3, 14), q: new THREE.Quaternion() };
 
@@ -636,6 +637,7 @@ export function createStage(canvas, labelsEl, hooks = {}) {
   /* ---------- aktualizacja stanu ---------- */
   function update(state, hud) {
     prevS = S; S = state; hudFrac = hud;
+    if (S.serverNow) { offSamples.push(S.serverNow - Date.now()); if (offSamples.length > 30) offSamples.shift(); srvOff = Math.max(...offSamples); }
     const players = S.players, now = performance.now();
     ladderN = S.ladder || 10;
     const seen = new Set();
@@ -752,8 +754,9 @@ export function createStage(canvas, labelsEl, hooks = {}) {
     if (S.phase === 'aim') return a.id === S.thrower ? 'aim' : 'cower';
     if (ck.mode === 'throw' && S.phase === 'reveal') {
       const T = (now - ck.t0) / 1000, h = T - CK.REL - ck.fd;
-      if (a.id === ck.thrower) return T < CK.REL ? 'aim' : h < 3 ? 'laugh' : mood;
-      if (a.id === ck.target) return h < 0 ? 'cower' : 'wipe';
+      if (a.id === ck.thrower && T < CK.REL) return 'aim';
+      if (a.id === ck.target) return h < 0 ? 'cower' : 'wipe';   // także gdy ktoś trafił sam siebie
+      if (a.id === ck.thrower) return h < 3 ? 'laugh' : mood;
       return h > 0 && h < 3.2 ? 'laugh' : mood;
     }
     if (p.cream > 0 && (S.phase === 'q' || S.phase === 'bet')) return 'wipe';
@@ -765,20 +768,23 @@ export function createStage(canvas, labelsEl, hooks = {}) {
     const kf = r => 1 - Math.exp(-dt * r);
     let crossWant = 0, cakeIn = null;
     if (ck.mode === 'aim' && th && th.ch) {
-      // celownik wędruje po twarzach pozostałych graczy, z lekkim drżeniem ręki
-      const cands = [...actors.values()].filter(x => x !== th && x.ch);
-      if (cands.length && (!ck.wander || now > ck.wanderAt || !actors.has(ck.wander))) {
-        const others = cands.filter(x => x.id !== ck.wander);
-        ck.wander = (others.length ? others : cands)[Math.random() * (others.length || cands.length) | 0].id;
-        ck.wanderAt = now + 650 + Math.random() * 600;
+      // celownik przeskakuje po kolei po wszystkich graczach (także po rzucającym) w rytmie z serwera;
+      // rzucający wciska czerwony przycisk, gdy celownik jest na tym, w kogo chce trafić
+      const A = S.aim, st = Date.now() + srvOff;
+      let ph = 1;
+      if (A && A.order.length) {
+        const n = Math.max(0, Math.floor((st - A.t0) / A.step));
+        const id = A.order[(A.start + n) % A.order.length];
+        if (id !== ck.wander) { ck.wander = id; hooks.onAimStep && hooks.onAimStep(); }
+        ph = clamp((st - A.t0 - n * A.step) / 110, 0, 1);   // chwila po przeskoku
       }
       const wa = ck.wander && actors.get(ck.wander);
       if (wa) facePoint(wa, tv1, 0.3); else tv1.copy(ck.crossPos);
-      tv1.x += 0.09 * Math.sin(t * 3.1) + 0.04 * Math.sin(t * 7.3); tv1.y += 0.07 * Math.cos(t * 2.3) + 0.03 * Math.sin(t * 8.1);
-      ck.crossPos.lerp(tv1, kf(4.5));
+      tv1.x += 0.02 * Math.sin(t * 7.3); tv1.y += 0.02 * Math.sin(t * 8.1);
+      ck.crossPos.lerp(tv1, kf(30));
       crossWant = 1;
-      cross.mat.color.set('#ffffff');
-      cross.g.scale.setScalar(1.05 + 0.06 * Math.sin(t * 6));
+      cross.mat.color.set(ck.wander === ck.thrower ? '#ffd12a' : '#ffffff');   // na sobie: żółty, ostrzegawczy
+      cross.g.scale.setScalar(1.05 + 0.35 * (1 - smooth(ph)));
       cross.spin.rotation.z = t * 0.9;
       cakeIn = 'hand';
     } else if (ck.mode === 'throw' && th && tg && th.ch && tg.ch) {
